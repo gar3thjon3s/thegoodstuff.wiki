@@ -13,7 +13,7 @@ Works with spinach, collard greens, chard or kale
 * 2T of olive oil
 * Seasoning
 
-Method
+##Method
 
 # Mix all ingredients in a large pot and bring to full boil
 # Stir thoroughly, cover tightly, reduce heat and simmer for 45 minutes for spinach, 90 mins for kale or collards

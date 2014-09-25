@@ -17,7 +17,7 @@ no sugar in these puppies, but they are awesome
 * 1 teaspoon baking powder
 * 6 - 7 ounces chocolate chips or dark chocolate bar chopped (or raisins or dried cranberries)
 
-Method
+##Method
 
 # Preheat oven to 350 degrees, racks in the top third.
 # In a large bowl combine the bananas, vanilla extract, and coconut oil. Set aside. In another bowl whisk together the oats, almond meal, shredded coconut, cinnamon, salt, and baking powder. Add the dry ingredients to the wet ingredients and stir until combined. Fold in the chocolate chunks/chips.The dough is a bit looser than a standard cookie dough, don't worry about it. Drop dollops of the dough, each about 2 teaspoons in size, an inch apart, onto a parchment (or Silpat) lined baking sheet. Bake for 12 - 14 minutes. I baked these as long as possible without burning the bottoms and they were perfect - just shy of 15 minutes seems to be about right in my oven.

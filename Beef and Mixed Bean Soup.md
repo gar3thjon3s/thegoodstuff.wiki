@@ -17,7 +17,7 @@ makes a TON
 * 1 slightly rounded teaspoon dried thyme
 * pepper to taste
 
-Method
+##Method
 
 # Rinse and sort beans. Place beans in a large pot; add water to cover by 2 in. Bring to a boil; boil for 2 minutes. Remove from the heat; cover and let stand for 1 to 4 hours or until beans are softened.
 # Put the stew meat in the oven at 350 degrees for an hour.

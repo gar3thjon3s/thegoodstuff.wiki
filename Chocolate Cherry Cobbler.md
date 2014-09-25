@@ -17,7 +17,7 @@ Simply decadent
 * 1/2 C nuts, finely chopped
 * 8  oz heavy cream
 
-Method
+##Method
 
 # Preheat oven to 350 degrees
 # In large bowl, combine flour, sugar, baking powder, salt and butter.  Cut with pastry blender until crumbs are the size of large peas

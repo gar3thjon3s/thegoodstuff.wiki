@@ -15,7 +15,7 @@ Unique and delicious
 * 1 T grated parmesan cheese
 * Marinara sauce
 
-Method
+##Method
 
 # Heat marinara sauce over medium heat until bubbling.  Reduce head and simmer.
 # Combine milk and egg in small bowl.

@@ -17,7 +17,7 @@ Get creative with presentation and this can be a fun treat for kids
 * flower pot, gummy worms, plastic flowers for decoration and a trowel for serving (optional)
 
 
-Method
+##Method
 
 # Crush the cookies
 # Cream together butter, cream cheese until smooth and then mix in powdered sugar

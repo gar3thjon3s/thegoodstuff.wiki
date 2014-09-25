@@ -15,7 +15,7 @@ pretty good.  serve with grilled cheese!
 * 1 pint heavy cream (optional)
 * Salt and pepper to taste
 
-Method
+##Method
 
 # In a large, heavy saucepan, heat the olive oil over medium-high heat until shimmering. Add carrots and onion and cook until beginning to soften, 10 minutes, then add basil and cook until vegetables are completely soft, about 5 minutes more.
 # Add tomatoes and broth, bring to a boil, then reduce heat and simmer 20-30 minutes, or up to 45 minutes if time permits.

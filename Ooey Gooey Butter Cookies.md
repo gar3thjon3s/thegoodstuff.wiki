@@ -13,7 +13,7 @@ A more snackable version of the St. Louis favorite
 * 1 box butter recipe yellow cake mix
 * Powdered sugar
 
-Method
+##Method
 
 # Beat butter, vanilla, egg and cream cheese until light and fluffy
 # Mix in dry cake mix and chill for 30 minutes

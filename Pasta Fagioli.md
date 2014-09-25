@@ -25,7 +25,7 @@ Serve with a salad and garlic bread.
 * 8 to 16 oz pasta (based on if you want a soup or sauce and how saucy you want it to be) - shells, elbows, bowties, something small
 * grated Parmesan cheese
 
-Method
+##Method
 
 # In a large pot over medium heat, cook onion (and celery) in olive oil until translucent.  Stir in garlic and cook until tender.  
 # Reduce heat and stir in everything but the pasta and cheese.  Cover and simmer for an hour.

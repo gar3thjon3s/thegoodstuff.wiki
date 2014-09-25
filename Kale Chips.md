@@ -10,7 +10,7 @@ mmm....
 * olive oil
 * salt
 
-Method
+##Method
 
 # preheat oven to 275
 # remove the kale stems and tear, chop into big chunks

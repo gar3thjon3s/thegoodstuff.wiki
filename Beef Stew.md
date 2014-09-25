@@ -30,7 +30,7 @@ Excellent
 
 
 
-Method
+##Method
 
 # In a large pot, heat oil over medium heat
 # Combine flour, garlic and pepper and lightly coat the meat

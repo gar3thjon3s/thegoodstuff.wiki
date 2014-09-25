@@ -20,7 +20,7 @@ mediterranean and indian goodness - side dish or main - serve warm or cold
 * 1/2 cup toasted pecans (crushed) or almonds (slivers)
 * 1/2 cup raisins, soaked in hot water and drained
 
-Method
+##Method
 
 # Prepare the garbanzo beans
 # Stir together the olive oil, onion, and garlic in a saucepan over medium heat until the onion has softened and turned translucent, about 5 minutes. 

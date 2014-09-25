@@ -14,7 +14,7 @@ Excellent on a salad with grilled chicken, seasonal fruit (strawberries or orang
 * 1/2 teaspoon salt
 * 1/8 teaspoon ground white pepper
 
-Method
+##Method
 
 # combine all ingredients in a blender
 # enjoy

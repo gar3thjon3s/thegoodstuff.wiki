@@ -15,7 +15,7 @@ A light but super-tasty pasta dish, with fresh asparagus cooked in broth with sa
 * 1 tsp of garlic
 * Parmesan cheese to taste
 
-Method
+##Method
 
 # Cook pasta, drain set aside
 # Cook chicken with salt, pepper, garlic. Remove and set aside

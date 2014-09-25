@@ -14,7 +14,7 @@ have a holly jolly christmas
 * baileys or amaretto (optional)
 * dash cinnamon (optional)
 
-Method
+##Method
 
 # in a cup, make a slurry with all the ingredients except only use a little of the milk
 # in another cup, heat the milk

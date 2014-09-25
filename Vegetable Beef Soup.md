@@ -22,7 +22,7 @@ Tastes just like cambell's, but it's homemade.  Can add barley or rice if you li
 * 5 to 10 oz tomato sauce
 * 1 to 2 tablespoons minced fresh parsley
 
-Method
+##Method
 
 # Cook the meat in a 300 degree oven in a covered glass dish for 45 minutes to an hour.  Cut into small chunks.
 # In a Dutch oven large pot, combine the broth, Worcestershire sauce, mustard, salt and pepper. Stir in potatoes, carrots, and meat (no juices). Bring to a boil. Reduce heat; cover and simmer for 10 minutes or until carrots are crisp-tender.

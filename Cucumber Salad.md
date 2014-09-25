@@ -13,6 +13,6 @@ it's like a salad with no lettuce for those days when you just don't have all th
 * diced apple
 * honey balsamic vinaigrette 
 
-Method
+##Method
 
 # combine in any ratio you are happy with and toss with the dressing

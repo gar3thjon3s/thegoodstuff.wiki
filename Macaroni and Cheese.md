@@ -17,7 +17,7 @@ This needs a bit of tweaking still to get right, but it's got potential...
 * optional to kick up the spice with some cayenne or nutmeg
 * optional to do a butter and bread crumb crust on top
 
-Method
+##Method
 
 # Preheat the oven to 350
 # Cook the pasta per instructions - pull them when they still have a bit of bite to them and aren't mushy yet

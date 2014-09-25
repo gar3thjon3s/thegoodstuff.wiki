@@ -20,7 +20,7 @@ Takes a long time to make, but it's not complicated
 French bread, cut into 1 inch slices, 1 or 2 slices per bowl
 2/3 cup shredded Swiss cheese
 
-Method
+##Method
 
 # Melt the butter in a large pot over low heat. Add the onions; cook, stirring occasionally for at least 1 1/2 hours.
 # When the onions are ready, add the pepper, salt, paprika and flour. Stir over low heat for 10 minutes. 

@@ -19,7 +19,7 @@ might make Gaz sick because it's too fatty, but it's good and easy!
 * parsley, rounded teaspoon
 * salt and pepper
 
-Method
+##Method
 
 # salt and pepper the meat.  heat oil in the large, deep skillet and brown the meat for about 4 minutes on all sides
 # add everything else to the pan and put in enough water to just cover the meat

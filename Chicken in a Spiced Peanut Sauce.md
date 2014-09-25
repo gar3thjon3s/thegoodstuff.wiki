@@ -19,7 +19,7 @@ Recipe from cookbook from Italy
 * 1/4 tsp chili powder
 * salt and pepper
 
-Method
+##Method
 
 # Saute the onion garlic and pepper in a tablespoon of the oil in a deep skillet over medium heat for about 5 minutes or until softened
 # Remove the vegetables from the skillet and set aside

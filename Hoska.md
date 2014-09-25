@@ -28,7 +28,7 @@ from Josephine Brynda Cuba
 * 1/4 c whole blanched almonds
 
 
-Method
+##Method
 
 # scald milk
 # stir in shortening, sugar and salt

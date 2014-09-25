@@ -13,7 +13,7 @@ Big willie style
 * sirloin steak, sliced thinly
 * provelone cheese
 
-Method
+##Method
 
 # Cook green peppers, beef, onion, and mushrooms
 # Serve on kaiser roll with provelone cheese

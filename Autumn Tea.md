@@ -14,7 +14,7 @@ Perfect flavors for the fall season.  Can serve warm or cold.
 # 1/3 C lemon juice
 # 1/4 t pumpkin pie spice
 
-Method
+##Method
 
 # Combine tea and water, cover, and steep for 8 minutes
 # Discard the tea bags

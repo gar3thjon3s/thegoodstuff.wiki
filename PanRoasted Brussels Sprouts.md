@@ -11,7 +11,7 @@ from Heidi
 * fine-grain sea salt and freshly ground black pepper
 * 1/4 cup grated cheese of your choice
 
-Method
+##Method
 
 # Wash the brussels sprouts well. Trim the stem ends and remove any raggy outer leaves. Cut in half from stem to top and gently rub each half with olive oil, keeping it intact (or if you are lazy just toss them in a bowl with a glug of olive oil).
 # Heat 1 tablespoon of olive oil in your largest skillet over medium heat. Don't overheat the skillet, or the outsides of the brussels sprouts will cook too quickly. Place the brussels sprouts in the pan flat side down (single-layer), sprinkle with a couple pinches of salt, cover, and cook for roughly 5 minutes; the bottoms of the sprouts should only show a hint of browning. Cut into or taste one of the sprouts to gauge whether they're tender throughout. If not, cover and cook for a few more minutes.

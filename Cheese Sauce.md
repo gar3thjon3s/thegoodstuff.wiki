@@ -13,7 +13,7 @@ nice on vegetables and jacket potatoes and pasta for mac n cheese
 * 1/2 to 3/4 cup shredded cheese, such as cheddar or swiss
 * Salt and pepper to taste
 
-Method
+##Method
 
 # Melt the butter in a small saucepan over medium heat. 
 # Stir in the flour, being sure to combine it with the butter very well, to make a roux. 

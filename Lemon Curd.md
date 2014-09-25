@@ -12,7 +12,7 @@ from Jane Cuba
 * 1/2 cup fresh lemon juice
 * grated peel of 3 lemons
 
-Method
+##Method
 
 # melt butter
 # in a separate bowl, whish together the eggs, sugar, lemon juice and peel until well combined

@@ -1,6 +1,5 @@
 # Recipes
 
-
 ## A
 
 * [Amaretto & Almond Milk](Amaretto  Almond Milk)

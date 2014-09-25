@@ -15,7 +15,7 @@ Mmmm.....
 * dash cumin
 
 
-Method
+##Method
 
 # soak beans overnight in 8 cups water 
 # drain beans

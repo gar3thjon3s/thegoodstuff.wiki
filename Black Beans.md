@@ -15,7 +15,7 @@ perfect for taco night
 * juice of one lime
 * salt to taste
 
-Method
+##Method
 
 # soak beans overnight.  drain and rinse.  cover with water and boil for 90 minutes to 2 hours.  drain and rinse.
 # soften the onion in a frying pan

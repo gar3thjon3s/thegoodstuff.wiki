@@ -15,7 +15,7 @@ I didn't think I liked them, but I actually do :)
 * teaspoon of brown sugar
 * salt and pepper
 
-Method
+##Method
 
 # Heat oil in a medium pot over medium-high heat. 
 # Add onion, and cook until tender, about 5 minutes. Add garlic, and cook until just fragrant. Add collard greens, and fry until they start to wilt.

@@ -9,7 +9,7 @@ simply delicious
 * apples
 * lemon juice and water
 
-Method
+##Method
 
 # core and slice the apples about 1/4 inch thick
 # soak them in a bowl of water with lemon juice in it to prevent browning for a couple minutes

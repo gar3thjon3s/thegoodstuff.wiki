@@ -17,7 +17,7 @@
 
 
 
-Method
+##Method
 
 # Preheat oven to 350 degrees
 # Lightly grease bottom (not sides) of 10-inch spring form pan.  Wrap outside of pan with foil to prevent leakage

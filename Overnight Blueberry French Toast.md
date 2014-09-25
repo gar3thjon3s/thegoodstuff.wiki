@@ -16,7 +16,7 @@ Sweet addition to a brunch for lots of people
 * 1/4 C butter
 * 1/4 C firmly packed brown sugar
 
-Method
+##Method
 
 # Arrange bread in a greased 9 by 13 inch baking dish.
 # In large bowl, whisk together eggs, milk, 1/2 C brown sugar, vanilla, and cinnamon.

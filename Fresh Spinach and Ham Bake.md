@@ -14,7 +14,7 @@ similar to a crustless quiche and cheesy ham cups
 # 2 cups chopped fresh spinach
 # 1 cup shredded cheddar
 
-Method
+##Method
 
 # preheat oven to 350
 # lay ham in bottom of glass pie plate - tear it up if you need to to make it fit

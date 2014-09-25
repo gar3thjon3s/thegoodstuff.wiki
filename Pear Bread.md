@@ -22,7 +22,7 @@ the pear flavor is very slight though
 * 1 teaspoon ground cinnamon
 * 1/2 teaspoon ground nutmeg
 
-Method
+##Method
 
 # Preheat oven to 350 degrees F (175 degrees C). Lightly grease two 8x4 inch loaf pans.
 # In large mixing bowl combine oil, sugar and eggs, beat well. Stir in pears, pecans and vanilla. 

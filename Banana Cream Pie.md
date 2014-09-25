@@ -14,7 +14,7 @@ Cool and rich with extra banana flavor
 * 1 9-inch pie shell, baked
 * 1 C heavy cream
 
-Method
+##Method
 
 # Using electric mixer, whip 3 C of heavy cream on low speed until it starts to thicken.  Add crushed ice and continue to whip another 4 minutes.  Increase speed and add vanilla and banana pudding mixes, whipping until pudding mixes are blended fully with the cream and the mixture thickens.  Increase speed to high and beat until mixture is stiff.
 # Line the bottom and half way up the sides of pie crust with banana slices.  Cover bananas with half of the cream mixture and top completely with banana slices.  Top with the remaining banana cream mixture.

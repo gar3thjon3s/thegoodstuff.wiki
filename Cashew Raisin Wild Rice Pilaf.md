@@ -19,7 +19,7 @@ makes a TON
 * 1 cup cashews
 
 
-Method
+##Method
 
 # In a small saucepan bring 3 cups salted water to a boil. Add wild rice, reduce heat, cover and simmer for 45 minutes. Drain and set aside.
 # In a large saucepan over medium-high heat, saute the long grain rice, onion, carrot and raisins for 3 to 5 minutes or until onion is tender in the olive oil. 

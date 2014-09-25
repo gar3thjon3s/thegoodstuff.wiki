@@ -22,7 +22,7 @@ nice with sour cream
 * 1 teaspoon ground cumin (or 1/2 t chipotle chili powder)
 * salt and pepper to taste
 
-Method
+##Method
 
 # In a large, deep skillet with a lid, brown the meat for 4 or 5 minutes, add the garlic and the rest of the veggies and cook for 4 or 5 minutes 
 # Pour off any excess grease from the sausage, then add the lentils and water/broth. Season with turmeric, curry powder, and cumin. 

@@ -11,7 +11,7 @@ Easy treat that kids can help to make for a kids party
 * 6 frozen ice cream sandwiches - chocolate or vanilla
 * 1/2 cup hot fudge sauce or chocolate sauce
 
-Method
+##Method
 
 # Place malted milk balls in a plastic bag and coarsely crush them.  Reserve 1/3 cup of the mixture.  Mix 3 cups of malted milk balls with cool whip.
 # Unwrap ice cream sandwiches and line bottom of rectangular pan - cutting as needed to cover the bottom of the pan with a single layer.

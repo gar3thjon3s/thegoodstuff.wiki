@@ -18,7 +18,7 @@ Not really sure what to call this one, but it's kinda like an italian version of
 * light dusting of garlic powder
 * salt, to taste
 
-Method
+##Method
 
 # cook the rice with the turmeric
 # break the sausage into little meatballs and brown it

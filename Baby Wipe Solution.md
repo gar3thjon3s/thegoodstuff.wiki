@@ -12,7 +12,7 @@ can get all the ingredients from drugstore.com
 * 1 cup water
 * 1 drop tea tree oil
 
-Method
+##Method
 
 # Combine the ingredients in a squirt bottle.  
 # Make in small batches so it doesn't go bad.  The tea tree oil should help prevent it going bad.

@@ -9,7 +9,7 @@ from how to go 'poo free
 * Shampoo - Use one tablespoon of baking soda per one cup of warm or hot water. 
 * Conditioner - For a typical rinse, make up a solution of one to two tablespoons of Apple Cider Vinegar (ACV) per cup of water. 
 
-Method
+##Method
 
 SHAMPOO
 # You can put this mix in a recycled shampoo bottle or spray bottle, and apply to your hair with warm water. The mix should not feel gritty, and should be a liquid. 

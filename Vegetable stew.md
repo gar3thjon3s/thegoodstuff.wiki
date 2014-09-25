@@ -26,7 +26,7 @@ half a pound of dried beans (pinto, kidney or northern are good), cooked
 2 jalapenos, remove seeds and diced finely
 
 
-Method
+##Method
 
 # Soak and cook the beans.  Keep the cooking water and add it later if you need to.
 # Heat olive oil in a large pot over medium-high heat. Add garlic, onion, carrots, celery, potatoes, chili powder, paprika, salt, and pepper. Cook, stirring occasionally, until potatoes are golden brown, about 10 minutes.

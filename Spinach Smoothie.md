@@ -12,7 +12,7 @@ shockingly good
 * can add pineapple or orange juice if you like
 * can add flax seed 
 
-Method
+##Method
 
 # put it all in the blender and whip it up
 # give it some fun name to make the color more appealing

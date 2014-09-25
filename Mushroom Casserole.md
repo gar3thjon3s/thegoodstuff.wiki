@@ -18,7 +18,7 @@ Use any cooked grain you like.
 * 1/3 cup freshly grated Parmesan cheese
 * a bit of fresh tarragon, chopped
 
-Method
+##Method
 
 # Preheat oven to 350F degrees. Rub a medium-large baking dish with a bit of olive oil or butte and set aside
 # In a large skillet over medium-high heat saute the mushrooms in a glug of olive oil sprinkled with a couple pinches of salt.

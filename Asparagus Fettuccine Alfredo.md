@@ -17,7 +17,7 @@ Nice pasta dish to accompany some chicken or steak
 * 1/4 t ground white pepper
 * 1/2 C grated parmesan cheese
 
-Method
+##Method
 
 # In 3-qt saucepan, bring water and salt to a boil.
 # Stir in fettuccine; cover loosely and gently boil for 5 minutes, stirring occasionally.

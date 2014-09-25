@@ -15,7 +15,7 @@ Everyone loves this soup!
 * 1 cup uncooked pasta, any shape
 * chopped fresh parsley
 
-Method
+##Method
 
 # Heat broth, carrots, celery and onion to boiling.  
 # Reduce heat to low.  Cover and simmer about 15 minutes or until carrots are tender.

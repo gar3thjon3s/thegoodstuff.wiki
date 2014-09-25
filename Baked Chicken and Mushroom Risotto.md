@@ -19,7 +19,7 @@ invented this one and it turned out alright
 * 2 T butter
 * 1/2 cup shredded parmesan cheese
 
-Method
+##Method
 
 # Preheat oven to 425.
 # Put the olive oil, onion, mushrooms, and white wine (optional) in a rectangular stone baker.  Roast for 20-25 minutes.

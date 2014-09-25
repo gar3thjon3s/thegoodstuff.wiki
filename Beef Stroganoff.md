@@ -20,7 +20,7 @@ not light on the calories :)  could use beef stew meat slowly cooked in the oven
 * 8 oz sour cream
  
 
-Method
+##Method
 
 # Cook the pasta per package instructions
 # In a large saucepan, brown the meat, mushrooms, and onion in the butter until the mushrooms and onions are soft and the meat is cooked

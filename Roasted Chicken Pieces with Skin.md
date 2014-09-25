@@ -10,7 +10,7 @@ Crunchy skin is the best
 * 2 chicken legs (not split)
 * salt, pepper, and belize spice
 
-Method
+##Method
 
 # Preheat oven to 400
 # line the bottom of a broiler pan with foil

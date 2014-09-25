@@ -15,7 +15,7 @@ Great alternative to burgers
 * 2 Tbsp grated parmesan cheese
 
 
-Method
+##Method
 
 # Trim any separable fat from pork.  Cut pork crosswise into 4 slices.  Place each slice of pork between 2 sheets of plastic wrap.  Working from center to edges, pound with the flat side of a meat mallet to 1/4-inch thickness.
 # Place seasoned breadcrumbs in a shallow bowl.  Dip each pork slice into the bread crumbs, coating lightly.

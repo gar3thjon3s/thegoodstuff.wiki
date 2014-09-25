@@ -13,7 +13,7 @@ when you don't have a grill, it's the next best thing
 * Pepper
 * Sweet Baby Ray's BBQ Sauce
 
-Method
+##Method
 
 # set oven to broil at 400 degrees F (175 degrees C).
 # Place chicken on a broiler pan and sprinkle with garlic powder, salt and pepper. bake 8 minutes and turn and bake 5 min more.  

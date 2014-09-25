@@ -17,7 +17,7 @@ not too sweet, but addictive
 * 1/2 teaspoon vanilla extract
 * 1/2 to 1 cup frozen blueberries, unthawed
 
-Method
+##Method
 
 # Preheat oven to 375.
 # In a mixing bowl, cream butter and sugar. Add eggs, milk and vanilla; mix well. 

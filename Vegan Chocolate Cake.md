@@ -16,7 +16,7 @@ adapted from Chef Chloe's cupcakes.  can make an icing from coconut oil shorteni
 * 2 tablespoons white or apple cider vinegar
 * 2 teaspoons pure vanilla extract
 
-Method
+##Method
 
 # Preheat the oven to 350 degrees F. Line 2 (12-cup) cupcake pans with 14 cupcake liners.  Or, grease the bottom and sides of an 8 inch round cake pan liberally.
 # In a large bowl, whisk together flour, sugar, cocoa, baking soda, and salt. In a separate bowl, whisk together coffee, oil, vinegar, and vanilla. Pour the wet mixture into the dry mixture and whisk until just combined. Do not over mix.

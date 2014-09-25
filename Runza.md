@@ -17,7 +17,7 @@ Similar to a meat pie.  Tasty treat I learned about in Nebraska.
 * brown sauce (optional)
 * mustard (optional)
 
-Method
+##Method
 
 # Prepare filling.  Brown beef, onions and garlic in skillet.  Add cabbage mix, salt and pepper; cook until cabbage is wilted.
 # Preheat oven to 350 degrees 

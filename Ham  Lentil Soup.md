@@ -14,7 +14,7 @@ recipe from Joan
 * 1 idaho baking potato, diced
 * black pepper
 
-Method
+##Method
 
 # Cover the ham bones with cold water and bring them to a boil.  Simmer them for several hours until the meat falls off the bones clean.  Let it cool down a bit, then strain out the meat and bones and put the stock in the fridge to separate.  Pick the meat from the bones and fat and chop it up and set it aside.
 # Strain the stock and get rid of all of the fat.  You should end up with about 8 cups of stock.  

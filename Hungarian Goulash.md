@@ -17,7 +17,7 @@ Joan's recipe
 * 5 oz sour cream
 * salt and pepper
 
-Method
+##Method
 
 # preheat oven to 275
 # on the stove, heat the oil in a casserole till sizzling 

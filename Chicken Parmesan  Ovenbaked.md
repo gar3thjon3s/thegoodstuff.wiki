@@ -13,7 +13,7 @@ Serve with pasta for the win.
 * 1 cup shredded mozzarella 
 
 
-Method
+##Method
 
 # Preheat oven to 400F
 # Pound chicken to 1/4 - 1/2" thickness

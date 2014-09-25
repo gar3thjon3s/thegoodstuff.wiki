@@ -9,7 +9,7 @@ easier and creamier
 * eggs
 * ice water
 
-Method
+##Method
 
 # Preheat oven to 325
 # Put the eggs in the preheated oven in the cups of a muffin pan

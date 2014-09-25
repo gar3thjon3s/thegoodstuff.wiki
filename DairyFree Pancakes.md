@@ -16,7 +16,7 @@ surprisingly good
 * 1 ½ t. canola oil
 * (optional) dash of cinnamon, blueberries, banana, dark chocolate chunks, vanilla, pumpkin pie spice, whatever
 
-Method
+##Method
 
 In a medium-sized mixing bowl, sift together the flour, sugar, baking powder and salt, making a well in the center.
 

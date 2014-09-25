@@ -15,7 +15,7 @@ Sweetened condensed milk version
 * 1/2 t salt
 * 9-inch unbaked pie shell or deep dish pie shell
 
-Method
+##Method
 
 # Preheat oven to 425 degrees
 # Whisk together pumpkin, milk, eggs, spices and salt

@@ -19,7 +19,7 @@ for a larger crowd, use a whole wheat pizza crust instead.
 * black pepper
 * some crumbled, grated or shredded cheese - feta, mozzarella, parmesan
 
-Method
+##Method
 
 # preheat oven to 350 degrees
 # place pita on a baking sheet

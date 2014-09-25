@@ -15,7 +15,7 @@ fab
 * whole peppercorns
 * couple of bay leaves
 
-Method
+##Method
 
 # Put the bones, onion and carrot into a large stock pot and roast for an hour or so at about 400 degrees.
 # Put the pan on the stove, add the rest of the ingredients.  Bring to a boil and let it simmer for up to 24 hours.

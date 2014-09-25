@@ -10,7 +10,7 @@ So good
 * oil salt pepper
 * 10 whole mushrooms
 
-Method
+##Method
 
 # preheat oven to 450
 # pull skin off chicken. Rinse and pat dry. 

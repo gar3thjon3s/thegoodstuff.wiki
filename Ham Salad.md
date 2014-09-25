@@ -20,6 +20,6 @@ versatile
 * black olives
 * balsamic or honey mustard dressing
 
-Method
+##Method
 
 # assemble what you got and enjoy

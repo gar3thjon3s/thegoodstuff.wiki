@@ -15,7 +15,7 @@ from Jane Cuba
 * 2 T butter, softened
 * 3/4 t cinnamon
 
-Method
+##Method
 
 # preheat oven to 375
 # grease 8 or 9 inch glass dish

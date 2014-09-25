@@ -13,7 +13,7 @@ Perfect for any holiday shapes and decorations
 * 1 tsp vanilla
 * 2 3/4 C flour
 
-Method
+##Method
 
 # Preheat oven to 400 degrees
 # In a large bowl, cream butter and sugar with mixer

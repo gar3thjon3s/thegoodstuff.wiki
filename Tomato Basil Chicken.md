@@ -19,7 +19,7 @@ yep, you guessed it.  tomatoes, basil, and chicken.  simple and healthy.
 * pinch of dried oregano
 * could add some zucchini or green peppers to this as well
 
-Method
+##Method
 
 # Heat oil in a 10-inch skillet and cook garlic, onion and chicken for a couple minutes
 # Meanwhile, heat the water to dissolve the bouillon

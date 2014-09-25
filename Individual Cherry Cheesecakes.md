@@ -14,7 +14,7 @@ Great dessert for pot luck parties
 * 2 eggs
 * 1lb 5oz can cherry pie filling
 
-Method
+##Method
 
 # In 2 dozen small muffin cups, place paper liners and lay a nilla wafer in the bottom of each
 # In bowl, soften cream cheese then gradually add sugar.  Mix in juice and vanilla.  Beat in eggs one at a time until light and fluffy.  Spoon into liners until 1/2 to 3/4 full.

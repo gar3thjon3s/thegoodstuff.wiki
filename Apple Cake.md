@@ -17,7 +17,7 @@ Simply great.  Toss in the oven just before you sit for dinner and serve warm wi
 
 
 
-Method
+##Method
 
 # Grease and flour a 13 by 9-inch glass baking dish
 # Preheat oven to 350 degrees

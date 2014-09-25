@@ -20,7 +20,7 @@ a little salt
 1/4 cup raisins
 handful of slivered or sliced almonds
 
-Method
+##Method
 
 # In a large bowl, whisk together the vinegar, olive oil, honey, and garlic. Season with cumin, cinnamon, ginger, salt, and cayenne pepper. 
 # Stir in carrots, raisins, and almonds and toss with dressing. 

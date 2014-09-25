@@ -10,7 +10,7 @@ Tasty alternative to fries.
 * 1 T olive oil
 * Salt and pepper
 
-Method
+##Method
 
 # Preheat oven to 400 degrees
 # Slice potatoes into 1/4-inch thick slices

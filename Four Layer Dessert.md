@@ -20,7 +20,7 @@ Something along the lines of a cheesecake bar dessert
 * Layer 4 - Cream 
    * 2 C whipped topping
 
-Method
+##Method
 
 # Mix Layer 1 ingredients and pat down in a 13 by 9 inch glass baking dish.  Bake 15 minutes at 375 degrees or until browned.
 # Mix Layer 2 and Layer 3 ingredients separately

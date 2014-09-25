@@ -14,7 +14,7 @@ Keep pesto on hand to toss with pasta or spread on sandwiches.
 * 1/4 c pine nuts
 
 
-Method
+##Method
 
 # Place all ingredients in blender
 # Cover and blend on medium speed about 3 minutes, stopping occasionally to scrape sides, until smooth

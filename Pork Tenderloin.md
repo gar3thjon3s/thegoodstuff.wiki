@@ -10,7 +10,7 @@ super easy and good
 * salt and pepper
 * dry seasoning, of your choice	 (thyme, savory, rosemary, garlic powder, onion powder, Italian seasoning, or a mixture)
 
-Method
+##Method
 
 # Determine the EXACT weight of roast from the meat wrapper. Weight will determine how long to cook the roast.
 # Preheat oven to 500-550 degrees. Remove tenderloin from refrigerator.  Season meat as desired.  Place seasoned meat in an uncovered roasting pan (or iron skillet) on a shelf in the bottom 1/3 of your oven.

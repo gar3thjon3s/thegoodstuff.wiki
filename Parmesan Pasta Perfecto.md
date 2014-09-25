@@ -16,7 +16,7 @@ from Amy
 * 8 oz pasta
 * 1 tbsp parsley
 
-Method
+##Method
 
 # put noodle water on to boil
 # salt and pepper the chicken with half the salt and pepper

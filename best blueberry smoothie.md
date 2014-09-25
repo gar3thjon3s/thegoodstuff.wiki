@@ -11,7 +11,7 @@ easy, healthy, tasty - perfect trifecta
 * banana
 * orange juice
 
-Method
+##Method
 
 # combine ingredients in blender and mix it up
 # enjoy

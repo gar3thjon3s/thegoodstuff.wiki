@@ -16,7 +16,7 @@ Mmmm
 * parsley
 * water
 
-Method
+##Method
 
 # boil everything for about 2 hours
 # cool and strain out the chunks

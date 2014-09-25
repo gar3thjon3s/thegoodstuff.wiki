@@ -16,7 +16,7 @@ easy way to use up lots of healthy kale
 * 1 red onion
 * jack cheese, shredded, 4oz
 
-Method
+##Method
 
 # preheat the oven per the pizza package
 # slice the onion into rings and caramelize in a pan over medium heat

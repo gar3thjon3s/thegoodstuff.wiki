@@ -13,7 +13,7 @@ Great when served with pasta
 * 28 oz pasta sauce
 * 1/4 C mozzarella cheese
 
-Method
+##Method
 
 # Preheat oven to 375 degrees
 # Pound chicken thin

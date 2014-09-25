@@ -17,6 +17,6 @@ Sweet and tangy!
 * 1 mashed garlic clove
 * 1 tsp chili powder. 
 
-Method
+##Method
 
 This marinade has to simmer on the stove for about 5 minutes to let the butter melt and flavors incorporate. Then you can add 1 lb or 1.5 lb of meat. Marinade overnight in a ziplock bag if possible. 

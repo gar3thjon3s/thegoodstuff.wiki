@@ -19,7 +19,7 @@ actually gets better after a day or two
 * 1 teaspoon baking soda	
 * 2 teaspoons hot water
 
-Method
+##Method
 
 # In a medium-size sauce pan, mix together the brown sugar, hot water, shortening, raisins, salt, cinnamon and cloves. 
 # Boil for 5 minutes after the mixture begins to bubble. 

@@ -15,7 +15,7 @@ Nice and healthy
 * 2 T vegetable oil
 * 1/2-1 C blueberries, fresh or frozen
 
-Method
+##Method
 
 # Prheat oven to 425 degrees
 # In a medium bowl, mix all the ingredients

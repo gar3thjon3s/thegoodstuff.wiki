@@ -20,7 +20,7 @@ low fat, but good
 * nuts or chocolate chips or other chunks you might want (optional)
 
 
-Method
+##Method
 
 # Preheat oven to 350.
 # Combine all the dry ingredients.

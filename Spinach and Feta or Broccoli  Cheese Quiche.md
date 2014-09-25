@@ -18,7 +18,7 @@ Made in individual servings that can be frozen
 * 4 eggs, beaten
 * 1 C milk
 
-Method
+##Method
 
 # Preheat oven to 375 degrees
 # In a medium skillet, heat oil over medium heat.  Saute garlic, mushrooms, and onion until lightly browned, about 7 minutes.  Stir in spinach, feta, and 1/2 C cheddar cheese.

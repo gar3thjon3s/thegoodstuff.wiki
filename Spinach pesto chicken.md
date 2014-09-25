@@ -15,7 +15,7 @@ Quick, healthy, tasty
 * 1oz mozzarella
 * Parmesan cheese
 
-Method
+##Method
 
 # mix up all but the chicken into a spinachy pesto
 # put half in the bottom of a glass dish, lay the chicken in there, and top with second half

@@ -15,7 +15,7 @@ mmmm....
 * 1/2 t baking soda
 * 1/2 C chocolate bits or candies 
 
-Method
+##Method
 
 # Cream sugar and butter
 # Beat in egg and vanilla

@@ -14,6 +14,6 @@ Decadent, creamy pudding for less than 150 calories--and it helps you lose weigh
 * molly likes it with a bit of brown sugar too
 * ground up flax seed goes nicely in it also
 
-Method
+##Method
 
 # Combine and enjoy!

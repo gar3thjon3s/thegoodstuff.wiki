@@ -29,7 +29,7 @@ can do this vegan, vegetarian, or even add meat if you like.  the vegan version 
 
 * paprika and parsley to top
 
-Method
+##Method
 
 # Peel, cube, and boil the potatoes until tender.  Drain and mash with garlic, nutritional yeast, and alt milk.  You might need some extra milk to get the mash the desired consistency.  Add more yeast to get the right flavor if you like. Set aside.
 # Heat a large skillet to medium and add the cooking oil. Sauté the garlic, onions, mushrooms, and carrots.  Don't cook them a ton so they still have a little bite at the end. 

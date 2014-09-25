@@ -15,7 +15,7 @@ Jamie Oliver's
 * 1 T cocoa powder
 * 100g sour dried cherries
 
-Method
+##Method
 
 # Heat the chocolate and a tiny pinch of salt in a double boiler over a pan of gently simmering water.  leave to slowly melt, stirring occasionally.  when melted, remove the bowl from the boiler and set aside.
 # Whisk the sugar and egg yolks until silky smooth and lighter in color

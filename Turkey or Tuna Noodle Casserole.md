@@ -23,7 +23,7 @@ From scratch - no canned soups
 * 3 T bread crumbs
 * 1 C shredded cheddar cheese
 
-Method
+##Method
 
 # Preheat oven to 375 degrees
 # Spray a glass baking dish

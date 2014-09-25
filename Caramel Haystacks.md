@@ -13,7 +13,7 @@ Easy, no bake, cookie alternative
 * 1 Tbsp cold water
 * 2 Tbsp peanut butter
 
-Method
+##Method
 
 # Melt butter with marshmallows over low heat - stir until smooth
 # Add noodles - toss until coated

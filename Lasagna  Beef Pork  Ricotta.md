@@ -29,7 +29,7 @@ Our interpretation of Paula Deen's recipe
 9-12 oven-ready lasagna noodles
 16 oz shredded mozzarella
 
-Method
+##Method
 
 # Preheat oven to 350 degrees F.
 # In a large saucepan, combine meats, onion, pepper, carrot, celery, mushrooms and garlic. Cook over medium heat until meat is browned and crumbled; drain.

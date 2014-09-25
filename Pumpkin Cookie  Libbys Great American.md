@@ -25,7 +25,7 @@ Perfect for Halloween - makes a ton of cookies, but the batter can be frozen and
 * 1 C chopped walnuts or pecans or raisins
 
 
-Method
+##Method
 
 # Preheat oven to 375 degreess
 # Cream butter and add sugars.  Beat until light and fluffy.

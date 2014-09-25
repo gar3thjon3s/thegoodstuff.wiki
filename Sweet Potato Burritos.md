@@ -22,7 +22,7 @@ excellent combination - serve with cilantro lime rice
 * 4 ounces shredded Cheddar cheese
 * sour cream and salsa as garnish
 
-Method
+##Method
 
 # soak the beans overnight.  drain and rinse and cover with water and boil for 90 minutes to an hour until they are mashable.  drain and mash with potato masher.
 # chop the potato and steam it until it's mashable.  mash into the beans.

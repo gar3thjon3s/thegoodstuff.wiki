@@ -16,7 +16,7 @@ Quick recipe that is good for a weeknight
 * 14.5 oz can cajun-style stewed tomatoes
 * 1 tsp hot sauce
 
-Method
+##Method
 
 # Prepare rice
 # Heat oil in large skillet over medium-high heat until hot.  Slice chicken and brown. Add vegetable blend and garlic, cook 5 minutes, stirring often.

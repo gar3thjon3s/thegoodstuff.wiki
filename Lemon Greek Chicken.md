@@ -20,7 +20,7 @@ A hearty one-dish meal tastes like it's straight from the Mediterranean.
 * 8 oz fresh whole mushrooms
 * 4 chicken breasts
 
-Method
+##Method
 
 # Preheat oven to 400 degrees 
 # Combine lemon zest, juice, oil, garlic, oregano, salt, and black pepper

@@ -17,7 +17,7 @@ Choppy goodness.
 * 3 tablespoons flour
 
 
-Method
+##Method
 
 # Season both sides of meat with salt and pepper
 # Heat oil in large nonstick skillet over medium-high heat

@@ -11,7 +11,7 @@ fabulously simple - favorite snack
 * salt
 * honey - optional
 
-Method
+##Method
 
 # Add the oil and popcorn to a large stock pot
 # Cover with a lid with vents in it, or stick the handle of a metal measuring cup under the lid to allow the steam to vent

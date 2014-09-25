@@ -9,7 +9,7 @@ Baking a cake in a glass bowl gives you all sorts of decorating options
 * 1 cake mix - any flavor
 * Icing
 
-Method
+##Method
 
 # Preheat oven to 350 degrees
 # Prepare cake mix according to package or recipe

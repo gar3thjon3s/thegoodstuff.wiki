@@ -9,7 +9,7 @@ Seasonal favorite
 * pumpkin seeds
 * olive oil, honey, brown sugar, salt, or whatever spices you are in the mood for
 
-Method
+##Method
 
 # rinse the seeds and separate them from the pulp
 # let them dry completely - probably overnight is best

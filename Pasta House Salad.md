@@ -23,7 +23,7 @@ DRESSING
 * 1/4 tsp black pepper
 * 1/3 C provel cheese, grated (can use Mozzarella and Provelone mixture) 
 
-Method
+##Method
 
 # Prepare Iceberg and Romaine lettuce by tearing into bits
 # Prepare and store all salad ingredients separately

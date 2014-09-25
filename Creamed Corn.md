@@ -16,6 +16,6 @@ Liz made this for Thanksgiving and it was a hit
 * 2 tablespoons all-purpose flour
 * 1/4 cup freshly grated Parmesan cheese
 
-Method
+##Method
 
 # In a skillet over medium heat, combine the corn, cream, salt, sugar, pepper and butter. Whisk together the milk and flour, and stir into the corn mixture. Cook stirring over medium heat until the mixture is thickened, and corn is cooked through. Remove from heat, and stir in the Parmesan cheese until melted. Serve hot.

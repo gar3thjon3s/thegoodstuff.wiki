@@ -19,7 +19,7 @@ spicy goodness
 * jar of enchilada sauce
 * sour cream
 
-Method
+##Method
 
 # boil the chicken in the stock with the garlic and jalapeno for about 15 minutes or until cooked.
 # preheat the oven to 425

@@ -12,7 +12,7 @@ nature's pasta dish
 * parmesan cheese
 * black olives, green peppers, and/or onions (optional)
 
-Method
+##Method
 
 # Preheat oven to 325 degrees
 # Cut the squash in half lengthwise and scoop out the seeds

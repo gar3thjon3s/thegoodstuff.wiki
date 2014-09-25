@@ -11,7 +11,7 @@ They are festive enough for a holiday party and a nice snow day treat with a cup
 * 6 oz coconut (I got the Bob's Red Mill kind that had big flakes in it and it worked very well.)
 
 
-Method
+##Method
 
 # Set oven to 325.
 # Line a baking sheet with parchment or a silpat.

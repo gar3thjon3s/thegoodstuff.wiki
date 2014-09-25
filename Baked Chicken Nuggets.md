@@ -11,7 +11,7 @@ still working on the right breading for this...
 * some breading of some kind
 * olive oil
 
-Method
+##Method
 
 # preheat oven to 350
 # cut the chicken breasts into about 6 pieces each

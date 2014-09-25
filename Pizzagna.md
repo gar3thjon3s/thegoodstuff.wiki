@@ -18,7 +18,7 @@ It's a pizza casserole that ends up a bit like lasagna.
 * 4 T milk or cottage cheese
 * 8 oz shredded mozzarella and parmesan cheese blend
 
-Method
+##Method
 
 # Preheat oven to 350 degrees
 # Cook the pasta according to instructions

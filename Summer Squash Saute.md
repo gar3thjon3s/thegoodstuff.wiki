@@ -13,7 +13,7 @@ Spicy squash tastes great in summer.
 * 3 lb assorted summer squash (zucchini and yellow squash), sliced 1/4-inch thick
 * 1/2 t salt
 
-Method
+##Method
 
 # Heat garlic, oil and red pepper flakes in a large saute pan over medium heat 2-3 minutes or until garlic begins to turn golden
 # Add squash and salt

@@ -13,7 +13,7 @@ crock pot easy and good.  charlie only liked it when we served it on toast with 
 * 3-4 cups cauliflower rice
 * 1/4 cup raisins
 
-Method
+##Method
 
 # Preheat oven to 225 degrees (we are faking a slow cooker with this recipe)
 # Dump the coconut milk, mango, chicken and curry powder into a dutch oven pot.  Include the mango pits and chicken bones for additional flavor if you have them.

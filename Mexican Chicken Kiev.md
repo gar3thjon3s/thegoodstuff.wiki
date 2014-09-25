@@ -15,7 +15,7 @@ This is a wonderful slightly spicy version of the classic Chicken Kiev.
 * 1/4 teaspoon ground cumin
 * 1/4 teaspoon ground black pepper
 
-Method
+##Method
 
 # Place 1 chicken breast between 2 sheets of wax paper. Working from the center to the edges, pound with a meat mallet until flat and rectangular shaped. Repeat with remaining breasts.
 # Wrap the chicken around the cheese.

@@ -20,7 +20,7 @@
 * Topping
   * 21 oz can cherry pie filling
 
-Method
+##Method
 
 # Combine crumbs, sugar and margarine.  Press onto bottom of 9-inch spring form pan
 # Bake at 325 degrees 10 minutes

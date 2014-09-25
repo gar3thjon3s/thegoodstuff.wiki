@@ -17,6 +17,6 @@ Seasoning for meat to be used in tacos.  Makes enough for just over a pound of m
 * 1 teaspoon sea salt
 * 1 teaspoon black pepper
 
-Method
+##Method
 
 # Mix it all together, store in an airtight container... done!

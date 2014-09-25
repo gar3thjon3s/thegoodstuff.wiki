@@ -18,7 +18,7 @@ mmmm
 * pinch of sugar
 * salt and pepper
 
-Method
+##Method
 
 # Steam the corn for 3 minutes (microwave, steamer, or blanch in saltwater)
 # Add butter to large skillet and heat garlic for 1 minute

@@ -12,7 +12,7 @@ An alternative to the fried version
 * Parmesan cheese
 * Marinara sauce
 
-Method
+##Method
 
 # Heat marinara sauce until bubbling.
 # Preheat oven to 400 degrees

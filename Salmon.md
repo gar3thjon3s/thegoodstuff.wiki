@@ -8,7 +8,7 @@ basic
 
 * filet of salmon - ideally boneless skinless
 
-Method
+##Method
 
 # Preheat oven to 350
 # Place salmon filet on a sheet of lightly oiled foil on a roasting pan.  Brush the top with oil and salt and pepper.

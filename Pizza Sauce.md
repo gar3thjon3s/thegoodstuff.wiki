@@ -17,7 +17,7 @@ Can add onion, pepper, carrot, mushrooms, etc to make it chunkier
 * 1/4 t pepper
 * 1/4 t garlic powder
 
-Method
+##Method
 
 # Mix ingredients and heat through
 # Use it as a dipping sauce, pizza sauce or in a casserole or calzone

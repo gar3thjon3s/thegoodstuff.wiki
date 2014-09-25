@@ -16,7 +16,7 @@ Perfect for holiday parties.  Great way to get the party goin!
 * 2 1/2 cups brandy
 
 
-Method
+##Method
 
 # Mix all
 # Simmer for 10 mins

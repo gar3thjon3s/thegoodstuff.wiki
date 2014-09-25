@@ -20,7 +20,7 @@ Cinnamon and feta add a Greek twist to this one-dish macaroni meal
 * 1/2 cup crumbled feta cheese
 
 
-Method
+##Method
 
 # In large skillet, cook ground beef and onion until meat is no longer pink.  Drain.  Stir in tomatoes, tomato juice, water, bouillon, cinnamon, and garlic powder.  Bring to boil.
 # Stir in pasta and green beans.  Return to boil; reduce heat.  Cover and simmer about 15 minutes until pasta is tender. 

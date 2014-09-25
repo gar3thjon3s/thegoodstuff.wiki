@@ -18,7 +18,7 @@ Hearty winter soup
 * 2 large handfuls chopped cabbage
 * 1 cup bowtie pasta
 
-Method
+##Method
 
 # in a soup pot cook the meat and first 3 veg until meat is cooked and veg is soft
 # add the remaining ingredients and bring to boil

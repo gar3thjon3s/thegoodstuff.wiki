@@ -16,7 +16,7 @@ a very flexible recipe that's super tasty!  all you have to have is the tortilla
 * 2 chicken breasts, shredded
 * 2 ounces chopped black olives
 
-Method
+##Method
 
 # Prepare the salsa verde (recipe on this site)
 # Roast the peppers and onions in the oven at 400 until soft and slightly caramelized

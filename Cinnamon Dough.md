@@ -11,7 +11,7 @@ Fun way to make ornaments or other stuff
 * 4 tbsp. white glue
 * glitter, optional
 
-Method
+##Method
 
 # Combine water, glue and cinnamon in a ziploc bag.  Squish it to combine it until it forms into a dough ball.  Add some glitter if you want.
 # Refrigerate dough for at least 2 hours.

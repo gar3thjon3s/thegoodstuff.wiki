@@ -16,7 +16,7 @@ Apple butter lends its fruity flavor to this harvest pie.
 * 5 oz evaporated milk (2/3 C)
 * 1/2 C milk
 
-Method
+##Method
 
 # Preheat oven to 375 degrees
 # Combine pumpkin, apple butter, sugar, cinnamon, ginger, and nutmeg

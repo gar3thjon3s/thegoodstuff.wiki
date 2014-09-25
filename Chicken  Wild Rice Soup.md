@@ -14,7 +14,7 @@ Filled with chunks of tender chicken and savory wild rice, this creamy soup is r
 * 2 cups half-and-half
 
 
-Method
+##Method
 
 # Set 1/2 cup of the broth aside. In large saucepan, stir together remaining broth and rice with its seasonings; cover and bring to a boil
 # Reduce heat; simmer for 10 minutes, stirring occasionally

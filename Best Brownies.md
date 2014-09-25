@@ -27,7 +27,7 @@ Icing:
 * 1 teaspoon vanilla extract
 * 1 cup confectioners' sugar
 
-Method
+##Method
 
 # Set out the butter and eggs for a couple hours so they are at room temperature.
 # Preheat oven to 350 degrees F (175 degrees C). Grease and flour an 8 inch square pan.

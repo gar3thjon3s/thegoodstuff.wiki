@@ -15,7 +15,7 @@ classic
 salt and pepper to taste
 1 cup chicken broth
 
-Method
+##Method
 
 Let bread cubes air dry for 1 to 2 days.
 In a Dutch oven, melt butter or margarine over medium heat. Cook onion and celery until soft. Season with poultry seasoning, salt, and pepper. Stir in bread cubes until evenly coated. Moisten with chicken broth; mix well.

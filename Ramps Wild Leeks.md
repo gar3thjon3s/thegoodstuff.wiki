@@ -8,6 +8,6 @@ what to do with this brief spring ingredient?
 
 * mince the bulbs and use it in place of garlic or scallions in a stir fry or any other dish
 
-Method
+##Method
 
 # cut off the roots, cut off the leaves, mince the bulbs

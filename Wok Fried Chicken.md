@@ -17,7 +17,7 @@ Nice recipe we had at christmas in Cumbria.
 * Handful of chopped coriander
 * Creme fraiche
 
-Method
+##Method
 
 # Heat the oil
 # Add the chicken, cook till golden brown (3 mins)

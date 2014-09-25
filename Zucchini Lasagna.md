@@ -16,7 +16,7 @@ random combo of recipes that turned out good
 * parmesan cheese
 * mozzarella cheese
 
-Method
+##Method
 
 # Preheat the oven to 375
 # Cook the pasta and drain it.  Butter a 9 x 12 pan and stir the cooked pasta into the rest of the butter.  Sprinkle some parmesan on.

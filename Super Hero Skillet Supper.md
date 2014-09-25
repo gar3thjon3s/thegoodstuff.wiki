@@ -14,7 +14,7 @@ Super heroes will love this quick and satisfying skillet supper.
 * 10 oz star-shaped pasta
 * 1/2 C shredded mozzarella cheese
 
-Method
+##Method
 
 # Brown beef and drain
 # Stir in remaining ingredients except cheese

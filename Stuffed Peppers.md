@@ -21,7 +21,7 @@ lovely
 * 8 ounce can tomato sauce
 * 1-1/3 cups finely shredded mozzarella cheese
 
-Method
+##Method
 
 # In a medium saucepan, bring water to a boil. Add rice and stir. Reduce heat, cover and simmer for 20 minutes.
 # Preheat oven to 350 degrees F (175 degrees C).

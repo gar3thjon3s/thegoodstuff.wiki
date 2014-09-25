@@ -19,7 +19,7 @@ with chocolate chips and walnuts
 * 6 oz chocolate chips
 * 1 C chopped walnuts
 
-Method
+##Method
 
 # Preheat oven to 350 degrees
 # In a large bowl, combine egg, oil, yogurt, and vanilla.  Stir in dry ingredients, just until moistened.

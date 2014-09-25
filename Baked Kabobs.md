@@ -16,7 +16,7 @@ no sticks, but still good.  can serve with rice.  gaz likes it with hot sauce.
 * 3 T soy sauce
 * 3 T honey
 
-Method
+##Method
 
 # cut all the veggies and meat into big evenly sized chunks
 # combine the oil, honey and soy sauce and marinate the meat and veggies for several hours

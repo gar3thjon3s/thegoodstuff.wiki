@@ -14,7 +14,7 @@ A St. Louis favorite
 * 1 1/2 tsp vanilla
 
 
-Method
+##Method
 
 # Mix the butter, eggs, and cake mix together to make moist crumbs
 # Pat the mixture evenly over the bottom of a lightly greased 9 by 12 inch pan

@@ -12,7 +12,7 @@ nice way to use up turkey dinner leftovers!
 * 1 cup water
 * salt and pepper
 
-Method
+##Method
 
 # Cook the onion in a large skillet for about 10 minutes in oil
 # Add the squash and cover and cook for a couple minutes

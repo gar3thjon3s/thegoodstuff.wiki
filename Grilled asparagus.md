@@ -9,7 +9,7 @@ Quick and great
 * half lb asparagus
 * oil salt pepper
 
-Method
+##Method
 
 # turn on broiler to 500
 # spread asparagus on broiler pan and coat with oil salt and pepper

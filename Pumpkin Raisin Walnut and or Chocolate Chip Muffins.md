@@ -20,7 +20,7 @@ very forgiving recipe - feel free to experiment with quantities and substitute i
 * handful of raisins, walnuts, and/or chocolate chips
 * 2 teaspoon cinnamon & sugar mix
 
-Method
+##Method
 
 # Put oven in middle position and preheat oven to 350°F. Put liners in muffin cups.
 # Whisk together pumpkin, oil, eggs, sugar and spices in a large bowl until smooth, then stir the in flour, baking powder, baking soda, and salt until just combined.  Fold in your extra bits - raisins, walnuts, and/or chips.

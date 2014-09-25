@@ -14,7 +14,7 @@ Inspired by a favorite seasonal treat, this holiday cake is topped with a rich c
 • 1 package (4.6 oz) cook and serve vanilla pudding mix (not instant)
 * 8 oz cool whip topping
 
-Method
+##Method
 
 # Prepare French Vanilla cake adding vanilla extract, rum extract and 1/4 tsp of nutmeg to the batter before baking
 # Bake in 9 by 13 inch pan per recipe or mix instructions

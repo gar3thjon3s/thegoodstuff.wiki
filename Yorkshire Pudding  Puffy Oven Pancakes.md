@@ -14,7 +14,7 @@ This pastry can be served either savory for dinner or sweet for breakfast.
 * 1/4 t salt
 * powdered sugar, syrup, fresh sliced strawberries or fruit topping (for Puffy Oven Pancake version)
 
-Method
+##Method
 
 # Heat oven to 400 degrees.  Melt butter in a glass, 9-inch pie plate, in oven.  Once melted, brush butter to coat pan.
 # Beat eggs lightly in medium bowl.  Beat in remaining ingredients just until mixed.  Do not over-mix.  Pour into the center of the pie plate.

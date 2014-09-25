@@ -12,7 +12,7 @@ Comfort food
 * 1 thick slice ham (optional)
 
 
-Method
+##Method
 
 # preheat oven to 400
 # make cheese sauce

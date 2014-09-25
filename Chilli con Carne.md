@@ -23,7 +23,7 @@ Serve over white rice and maybe sprinkle the top with some cheese.
 * roughly chopped fresh coriander (cilantro), to garnish
 
 
-Method
+##Method
 
 # If you're using dried beans, put them in a bowl, cover with plenty of cold water and leave them to soak for at least 8 hours, or overnight. 
 # Drain the beans, tip into a pan and cover with fresh water. Bring to a boil and boil rapidly for 10 minutes. Drain and reserve.  

@@ -10,7 +10,7 @@ recipe from Joan
 * butter
 * salt
 
-Method
+##Method
 
 # Chop up the cabbage into shreds or bits
 # Melt the butter and salt over medium-low heat

@@ -13,7 +13,7 @@ spicy
 * 1/4 t cumin
 * 1/2 t chili powder
 
-Method
+##Method
 
 # cook the onion and peppers a little bit, add the meat and cook until it's browned.  drain if you want.
 # add the tomatoes and spices and cook until warmed through.

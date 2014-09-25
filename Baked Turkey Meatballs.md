@@ -14,7 +14,7 @@ You can eat these solo or have them with marinara sauce (or ketchup) or any othe
 * olive oil
 * poultry seasoning, salt, and pepper
 
-Method
+##Method
 
 # Preheat the oven to 350 degrees.
 # Grate the onion and apple.  Put them in a paper towel and squeeze out the extra liquid.  Grate the carrot.  Combine all the ingredients until you have a mixture you think will hold together.  I'm guessing about a quarter to a half a cup of the panko, 1-3 tablespoons of olive oil, a teaspoon or two of the poultry seasoning and a good shake of salt and pepper.

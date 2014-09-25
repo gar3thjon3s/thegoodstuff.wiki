@@ -10,7 +10,7 @@ One dish version makes clean-up easy
 * 5 C mini marshmallows or 40 large marshmallows
 * 5 C rice crispy cereal
 
-Method
+##Method
 
 # Place butter in 12 by 7 glass baking dish
 # Microwave 1 to 1 1/2 minutes on medium-high or until melted

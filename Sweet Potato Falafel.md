@@ -15,7 +15,7 @@ baked tastiness
 * 3/4 cup of dried chickpeas, ground up in spice blender 
 * salt and pepper
 
-Method
+##Method
 
 # Preheat the oven to 425F degrees (220C) and roast the sweet potatoes whole until just tender - 45 minutes to 1 hour. Turn off the oven, leave the potatoes to cool, then peel.
 # Grind up the chickpeas in the spice blender - warning it will be LOUD!

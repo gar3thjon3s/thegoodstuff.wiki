@@ -11,7 +11,7 @@ the secret
 * Olive oil
 * Salt
 
-Method
+##Method
 
 # Preheat the oven to 425-450 degrees
 # Cut the potato in half, then use the chopper (as seen on TV) to cut into perfect fries.  Can use an apple corer for bigger fries.

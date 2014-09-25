@@ -12,7 +12,7 @@ what to eat when you don't like avocados :)
 * 1/2 cup raisins
 * sprinkling of slivered or sliced almonds
 
-Method
+##Method
 
 # combine the ingredients and gently fold to coat the fruit in the honey
 # probably doesn't keep well, so eat it all up 

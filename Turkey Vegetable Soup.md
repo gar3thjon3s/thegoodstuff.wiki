@@ -18,7 +18,7 @@ hearty goodness
 * 1 zucchini, diced
 
 
-Method
+##Method
 
 # In a large soup pot, cook the celery, onion, potato, mushrooms, and carrots until they are starting to soften.  Add the seasoning, salt and pepper and keep cooking.
 # Add the turkey, cover the veggies with broth/water about an inch or two.  Bring to a boil and simmer.

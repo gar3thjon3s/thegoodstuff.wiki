@@ -10,7 +10,7 @@ Alternative to hash browns
 * Oil
 * Spices to taste
 
-Method
+##Method
 
 # Preheat the oven and pan to 375 degrees
 # Cube the potatoes

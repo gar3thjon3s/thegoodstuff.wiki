@@ -14,7 +14,7 @@ Serve with honey mustard sauce
 * 1 C vegetable oil
 * honey mustard
 
-Method
+##Method
 
 # Cut chicken into 1/2 by 2 inch strips.
 # Mix flour, salt, and pepper in a shallow bowl.  Dip chicken in milk.  Roll in flour mixture to coat well. 

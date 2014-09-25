@@ -12,7 +12,7 @@ Light dessert that is perfect for summer
 * 10 oz angel food cake (store bought, made from box, or made from scratch)
 * 10 small strawberries
 
-Method
+##Method
 
 # Mix pudding mix and pineapple with juice in medium bowl.  Gently stir in cool whip topping.
 # Cut cake horizontally into three layers

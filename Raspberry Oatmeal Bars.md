@@ -15,7 +15,7 @@ simple ingredient list.  delicious
 * 1 egg
 * 12 oz seedless raspberry jam (or any other flavor you want)
 
-Method
+##Method
 
 # Preheat oven to 350 degrees F (175 degrees C). Grease one 9 x 12 inch pan.
 # Combine brown sugar, flour, baking soda, salt, and rolled oats. Rub in the butter and egg using your hands or a pastry blender to form a crumbly mixture. 

@@ -10,6 +10,6 @@ lovely on summer salads
 * 2 tablespoons honey
 * 1/2 cup olive oil
 
-Method
+##Method
 
 # Stir the balsamic vinegar and honey together in a bowl; slowly stream the olive oil into the mixture while whisking continuously. Season with salt and pepper. 

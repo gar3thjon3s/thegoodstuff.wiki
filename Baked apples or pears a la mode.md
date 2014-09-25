@@ -13,7 +13,7 @@ Yum
 * brandy
 * ice cream
 
-Method
+##Method
 
 # slice fruit in half and cut out core
 # top with other ingredients 

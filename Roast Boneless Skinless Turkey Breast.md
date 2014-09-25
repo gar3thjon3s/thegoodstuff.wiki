@@ -9,7 +9,7 @@
 * boneless, skinless turkey breast
 * options - honey/maple syrup, paprika, onion powder, poultry seasoning, thyme, parsley, salt, pepper, garlic powder, whatever you want
 
-Method
+##Method
 
 # preheat oven to 325
 # put the turkey breast in a square glass pan or whatever pan is barely larger than it

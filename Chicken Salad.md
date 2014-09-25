@@ -16,7 +16,7 @@ Who is Becky?
 * 3/4 cup heavy whipping cream
 
 
-Method
+##Method
 
 # In a medium bowl, whip cream to soft peaks
 # Combine all ingredients

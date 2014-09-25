@@ -18,7 +18,7 @@ easy and good
 * cooked rice
 
 
-Method
+##Method
 
 # Marinate the chicken pieces in the soy, lime, ginger and garlic for a couple hours
 # Get the rice started

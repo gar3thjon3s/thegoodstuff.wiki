@@ -14,7 +14,7 @@ delightful combination
 * romaine lettuce
 * balsamic vinaigrette
 
-Method
+##Method
 
 * slice and saute the mushrooms in olive oil and sprinkle a little salt on them
 * assemble and enjoy

@@ -9,7 +9,7 @@ works for turnips too
 
 * potatoes
 
-Method
+##Method
 
 # Cut the potatoes into chunks.  If you need to cook at 400 degrees, the chunks should be a little bigger (like an inch cube) and if you are cooking at 375 for 45 minutes the chunks should be a little smaller
 # Put them in a glass pan with olive oil, salt, and pepper - shake them around to coat - be sure that they are in a single layer and every potato is touching the pan

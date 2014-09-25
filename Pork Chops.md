@@ -9,7 +9,7 @@ simply delicious
 * pork chops about an inch thick
 * salt and pepper
 
-Method
+##Method
 
 # preheat oven to 375 degrees
 # put chops on a foil lined cookie sheet

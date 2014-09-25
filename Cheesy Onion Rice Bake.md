@@ -16,7 +16,7 @@ Nice casserole for a pot luck
 * 3 C cooked brown or white rice
 * 8 oz shredded colby jack cheese
 
-Method
+##Method
 
 # In large skillet over medium-high heat, melt butter
 # Add onions, dill, salt, and pepper; cook until soft and translucent (6 minutes)

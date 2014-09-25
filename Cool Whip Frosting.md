@@ -10,7 +10,7 @@ Easy way to make flavored icing
 * 4 oz box of instant pudding, any flavor
 * 8 oz cool whip topping
 
-Method
+##Method
 
 # Beat milk and pudding mix for at least 2 minutes with whisk until smooth
 # Fold in whipped topping

@@ -18,7 +18,7 @@ nice, simple, cake - nice with tea
 * small handful of raisins
 
 
-Method
+##Method
 
 # Preheat oven to 350 degrees
 # Put all ingredients except raisins in a bowl and stir to combine - super simple

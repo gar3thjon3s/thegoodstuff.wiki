@@ -25,7 +25,7 @@ adapted from alton brown's recipe
 * puff pastry dough
 * 1 egg and 1 T of water for an eggwash
 
-Method
+##Method
 
 # Position an oven rack in the middle of the oven and preheat to 425 degrees F.
 # Place 1 tablespoon oil into a 12-inch skillet and set over medium-high heat until it shimmers. Add the chicken and cook, stirring occasionally, until the chicken is no longer pink on the outside but not dry, 4 to 6 minutes. Remove the chicken from the skillet and set aside in a medium bowl.

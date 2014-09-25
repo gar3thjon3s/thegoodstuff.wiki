@@ -13,7 +13,7 @@ Refreshing summer dessert for an adult gathering
 * 4 oz fresh lime juice (about 2 limes)
 * 1.5 C heavy cream, stiffly beaten, not sweetened
 
-Method
+##Method
 
 # Combine condensed milk, tequila, and triple sec.
 # Add lime juice.  Fold in whipped cream. (Can add few drops of green food coloring to make it more appetizing)

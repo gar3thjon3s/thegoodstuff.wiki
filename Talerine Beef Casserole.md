@@ -21,7 +21,7 @@ tasty, easy to make, hearty, can feed a lot of people (but uses a lot of dishes 
 * 4 oz cheddar cheese, grated
 * couple of chopped jalapenos for spice (optional)
 
-Method
+##Method
 
 # Pre-heat the oven to 350 degrees and bring a large pot of salted water to a boil for the egg noodles.
 # Heat oil on medium high heat in a large, heavy bottomed pot. Add the onions and bell pepper and sauté until softened. Add garlic and cook for a minute more. Add the tomatoes, breaking them up with your fingers or a knife, if you are using whole canned tomatoes. Bring to a simmer and let cook for 10 minutes. Lower the heat to warm.

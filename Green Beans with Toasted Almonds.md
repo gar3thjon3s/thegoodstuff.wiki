@@ -13,7 +13,7 @@ Recipe courtesy Rachael Ray
 * Toasted slivered or slived almonds, for garnish
 
 
-Method
+##Method
 
 # Cook green beans 5 minutes in 1-inch boiling water, covered. Drain beans and return pan to heat.
 # Add oil and butter pat to the pan. Toss beans in oil and melted butter. Season beans with a  little salt and transfer to a serving plate.

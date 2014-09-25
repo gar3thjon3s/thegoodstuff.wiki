@@ -17,7 +17,7 @@ Lightly breaded chicken in a lemon-herb sauce
 * 1 T white wine (optional)
 * 1/8 t salt
 
-Method
+##Method
 
 # Rinse chicken and pat dry
 # Combine flour, seasoning and lemon peel

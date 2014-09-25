@@ -24,7 +24,7 @@ TOPPING:
 * 1 cup boiling water
 * 1/2 teaspoon ground cinnamon
 
-Method
+##Method
 
 # Preheat oven to 350 degrees
 # Place rhubarb and fruit in a greased 8-in. square baking pan. There should be enough to cover the bottom of the pan in a single layer.

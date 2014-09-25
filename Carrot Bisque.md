@@ -19,7 +19,7 @@ spicy and sweet and very low calorie
 * 2.5 T lime juice
 * 4.25 cups water
 
-Method
+##Method
 
 # Heat oil in a saucepan over medium heat. Add onion and a pinch of salt, saute 5 min until onion is soft. 
 # Stir in ginger, cook 1-2 min. 

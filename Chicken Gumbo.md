@@ -22,7 +22,7 @@ Quick and easy gumbo
 *  cayenne pepper
 * 2 bay leafs
 
-Method
+##Method
 
 # Cook chicken breasts in a frying pan in 1 cup od stock for 20 minutes, then chop/shred
 # Cook onion, pepper, celery in large skillet over medium heat, until softened

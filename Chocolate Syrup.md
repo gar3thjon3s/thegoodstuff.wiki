@@ -12,7 +12,7 @@ deliciously simple. use about a tsp in a cup of milk.
 * 1/8 teaspoon salt
 * 1/4 teaspoon vanilla
 
-Method
+##Method
 
 # Mix the cocoa powder, salt and the water in a saucepan. Heat and stir to dissolve the cocoa. 
 # Add the sugar, and stir to dissolve. 

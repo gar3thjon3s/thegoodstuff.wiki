@@ -17,7 +17,7 @@ If you like individual eclairs, you will love this easy recipe.  All the flavor,
 * 8 oz cool whip topping
 * chocolate syrup
 
-Method
+##Method
 
 # In saucepan over medium heat, bring water, butter and salt to a boil.
 # Add flour and stir into a ball.

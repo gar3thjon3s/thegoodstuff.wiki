@@ -19,7 +19,7 @@ Make the "libby's pumpkin pie" recipe but...
 of coconut (or almond) milk or water and let sit for 8 hours 
 * use 3/4 cup of coconut milk or almond milk instead of the evaporated milk
 
-Method
+##Method
 
 Crust - 
 # bake it at 350 for a while until it's a little brown.  Or, just skip the crust.

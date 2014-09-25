@@ -17,7 +17,7 @@ from Amy
 * 9 buns
 * 10 oz frozen spinach
 
-Method
+##Method
 
 # mix cheese, onion, egg, ketchup, worce sauce, salt and pepper
 # crumble in the ground beef and mix by hand

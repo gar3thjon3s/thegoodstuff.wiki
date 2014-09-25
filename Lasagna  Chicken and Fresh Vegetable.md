@@ -23,7 +23,7 @@ a white lasagna with chicken, alfredo sauce, mushrooms, carrots, and spinach
 * 8 oz shredded mozzarella and provelone cheese mixture
 
 
-Method
+##Method
 
 # Cook pasta according to directions (or use no-cook noodles)
 # In large skillet, heat oil over medium heat.  Add mushrooms and garlic and cook 5 minutes.  Add carrots and cook 1 more minute.  Remove from heat, set aside to cool.  Stir in the diced chicken pieces.  (Be sure mushrooms are cooked enough - they won't cook much more in the oven)

@@ -17,7 +17,7 @@ serve with ketchup
 * 1/2 t salt
 * pepper
 
-Method
+##Method
 
 # Preheat oven to 375.
 # Mix everything but the chicken together first, then mix in the chicken.  Fill greased mini muffin tins with the mixture.  They will shrink a bit, so don't be too shy about filling them full.

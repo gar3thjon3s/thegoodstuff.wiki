@@ -14,7 +14,7 @@ super easy - great for a weeknight
 * 1 bell pepper, cut into thin strips
 * 1 cup or big handful of snow peas or sugar snap peas
 
-Method
+##Method
 
 # prepare the rice
 # heat oil in a skillet over medium heat

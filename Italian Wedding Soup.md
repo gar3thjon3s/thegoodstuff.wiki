@@ -17,7 +17,7 @@ tasty little meatballs in an otherwise healthy soup
 * 2 C shell pasta
 * 3/4 C diced carrots
 
-Method
+##Method
 
 # Preheat oven to 350 degrees
 # Combine beef, egg, bread crumbs, cheese, basil and onion.  Shape into tiny meatballs about 3/4 inch in diameter.  Place on a baking sheet in the oven for about 15 minutes.

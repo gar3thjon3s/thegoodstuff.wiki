@@ -25,7 +25,7 @@ Strawberry version (optional)
 * fresh strawberries, sliced
 * strawberry liqueur
 
-Method
+##Method
 
 # Bake cake per package instructions in a single layer
 # Poke holes in cake with knife or fork

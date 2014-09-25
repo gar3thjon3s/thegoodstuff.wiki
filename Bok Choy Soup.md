@@ -25,7 +25,7 @@ cook it up with or without the chicken or turkey and with whatever other good "v
 * frozen peas or corn (optional)
 * some cooked rice (optional)
 
-Method
+##Method
 
 # Chop the onion and garlic and other vegetables.
 # Fry the onion, garlic, and any other veggies that need a pre-cook in the oil in a large soup pot.

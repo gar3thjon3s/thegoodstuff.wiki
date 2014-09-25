@@ -17,7 +17,7 @@ yummy
 * spices - paprika, ginger, cinnamon, cumin, oregano, nutmeg, tarragon
 
 
-Method
+##Method
 
 # preheat oven to 400
 # beat the eggs, salt, pepper, and spices

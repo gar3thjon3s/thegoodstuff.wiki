@@ -8,7 +8,7 @@ unique, holiday-ish, forgiving, delish
 
 * http://allrecipes.com/recipe/easy-chicken-stew-with-apple/detail.aspx
 
-Method
+##Method
 
 i used sweet potato instead of white potato and omitted the onions.  
 i scaled it down to 4 servings and put in about a quarter teaspoon of

@@ -14,7 +14,7 @@ Tea snacks
 * 1 t baking soda
 * 1 rounded teaspoon ground ginger
 
-Method
+##Method
 
 # Preheat oven to 350
 # Grease baking tray

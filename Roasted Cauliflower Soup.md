@@ -17,7 +17,7 @@ For less rich flavor, don't roast the cauliflower first.
 * 1 cup milk or cream
 
 
-Method
+##Method
 
 # Preheat oven to 400
 # Combine the oil, garlic, cauliflower, carrot, salt and pepper in a roasting dish

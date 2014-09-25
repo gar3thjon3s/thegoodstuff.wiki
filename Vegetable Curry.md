@@ -27,7 +27,7 @@ makes a TON.  serve with rice or couscous
 * 1 cup orange juice
 * 10 ounces spinach
 
-Method
+##Method
 
 # prepare the beans
 # chop all the vegetables

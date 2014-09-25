@@ -18,7 +18,7 @@ Adapted from recipe from the bbc website which included prawns (do not want).
 * 1 litre / 1 3/4 pints of hot chicken stock
 * salt and freshly ground black pepper
 
-Method
+##Method
 
 # Preheat the oven to 220C/425F/Gaz 7. Place the cherry tomatoes in a roasting tin and sprinkle over the red onion, garlic and olive oil. Roast for 20 minutes until the tomatoes are softened.
 # Stir in the rice, chicken, chorizo, rosemary, chicken stock, and some salt and pepper, mixing well together. Return to the oven for 20 mins.

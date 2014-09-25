@@ -12,7 +12,7 @@ Sweet alternative to French Fries
 * 1/4 t Salt
 * 1/4 t Black Pepper
 
-Method
+##Method
 
 # Preheat oven to 450 degrees
 # Slice sweet potatoes into 1/4 inch thick slices (can be rounds or more like fries, but try not to have any thick bits and try to keep sizes even)

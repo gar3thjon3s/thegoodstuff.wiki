@@ -26,7 +26,7 @@ adapted from Cowboy Rocco and mixed with the BBC Chili con Carne recipe
 * 1 tbsp lime juice
 * 1/2 cup chopped cilantro
 
-Method
+##Method
 
 # Soak and cook the beans per the instructions.
 # In a large stock pot, heat the oil and add the onions, carrots, celery and peppers with the chili, paprika, cumin and sugar and fry very gently for 8-10 minutes until deep golden, caramelised, and everything is soft.  At the very end add the garlic and cook it a few minutes.

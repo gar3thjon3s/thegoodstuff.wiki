@@ -17,7 +17,7 @@ Chicken breasts draped with prosciutto ham and fontina cheese and capped with sa
 * 6 slices of thinly sliced prosciutto
 * 6 slices fontina or provelone cheese
 
-Method
+##Method
 
 # Preheat oven to 350 degrees
 # Rinse chicken and pat dry

@@ -15,7 +15,7 @@ from Jane Cuba
 * salt and pepper
 * extra butter
 
-Method
+##Method
 
 # boil and mash potatoes
 # mix potatoes, cream cheese, sour cream and butter 

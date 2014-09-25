@@ -16,6 +16,6 @@ strange, but good.  partially raw which is also good.
 * salt to taste
 * dash of hot sauce
 
-Method
+##Method
 
 In a large bowl, stir together corn, beans, onion, red pepper, and sugar. Stir in rice wine vinegar, and season with salt

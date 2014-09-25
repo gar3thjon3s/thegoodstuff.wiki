@@ -13,7 +13,7 @@ Great for brunch.  A cross between a ham and cheese omelet and a crustless quich
 * 8 oz plain yogurt (or milk)
 * 2 T fresh parsley
 
-Method
+##Method
 
 # Place each ham slice in a greased 10 oz ramekin or custard cup.  Sprinkle with onions and half the cheddar cheese.  
 # In a bowl, beat eggs and yogurt until blended; pour into cups.

@@ -16,7 +16,7 @@ Because the flesh of Empire apples breaks down easily, they're perfect for makin
 * 1/8 tsp ground cinnamon
 
 
-Method
+##Method
 
 # Place apples, water, sugar, lemon juice, ginger, lemon zest, and cinnamon in 2-quart saucepan and bring to a boil
 # Lower heat to a simmer, partially cover, and cook 20 minutes

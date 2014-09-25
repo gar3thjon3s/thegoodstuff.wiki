@@ -16,7 +16,7 @@ the marinade tastes just like PF Chang's ginger chicken.  great with brown rice 
 * 1.5 teaspoons minced fresh ginger
 
 
-Method
+##Method
 
 # Mix together marinade ingredients 
 # Smear the paste onto the pork tenderloin, wrap in plastic, and refrigerate overnight

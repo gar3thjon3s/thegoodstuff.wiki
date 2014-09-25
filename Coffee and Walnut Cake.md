@@ -21,7 +21,7 @@ Icing
 * 2 oz strong espresso coffee
 * walnuts, to decorate
 
-Method
+##Method
 
 # Preheat oven to 350 degrees
 # In a bowl, beat the butter and sugar together until very light and pale

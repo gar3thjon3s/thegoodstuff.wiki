@@ -9,6 +9,6 @@ lovely
 * Amaretto
 * Vanilla Almond Milk
 
-Method
+##Method
 
 Combine in whatever ratio you like, and enjoy!

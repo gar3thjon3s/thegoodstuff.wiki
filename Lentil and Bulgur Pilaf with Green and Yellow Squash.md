@@ -22,7 +22,7 @@ Doesn't look appetizing, but tastes nice
 * 2 T chopped fresh parsley (or 1 T dried)
 * 2 T chopped fresh cilantro or dill (or 1 T dried)
 
-Method
+##Method
 
 # Combine broth, lentils, onion, salt, allspice and pepper in a 3 qt saucepan.  Bring to boil over medium heat.  Reduce heat to low, cover, and cook for 20 minutes.
 # Add bulger and cook until the lentils and bulger are tender and the liquid is absorbed, 15-20 minutes more.  Remove from heat, and stir in lemon juice.

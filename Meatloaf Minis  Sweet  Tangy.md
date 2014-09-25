@@ -28,7 +28,7 @@ Topping Recipe
 * 1.5 T packed brown sugar
 * 3/4 t yellow or honey mustard with a little stone ground mustard, if you want
 
-Method
+##Method
 
 # Preheat oven to 350 degrees F (175 degrees C).
 # MINI - In a large bowl, combine the egg, milk, cheese, oats and salt. Add the ground beef, mixing well, and form this mixture into four miniature meatloaves. Place these in a glass baking dish.

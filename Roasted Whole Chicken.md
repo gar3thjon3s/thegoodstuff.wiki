@@ -13,7 +13,7 @@ Even though I don't like chicken on the bone...
 * 1 stalk celery, leaves removed
 * 1/2 C butter (1 stick)
 
-Method
+##Method
 
 Try these instructions next time... because the old way always comes out a little chewy:
 Roast for 15 minutes at 425 degrees F, then reduce the heat to 350 degrees, baste the chicken, and roast for 15 minutes. Add the chopped onion and carrot to the pan, basting them and the chicken. Continue roasting the chicken until the juices run clear, for a total of 45 minutes plus an additional 7 minutes for each pound. (In other words, a 3 1/2 pound chicken would take a basic 45 minutes plus an additional 25 minutes, for a total 70 minutes or 1 hour and 10 minutes of cooking time.)

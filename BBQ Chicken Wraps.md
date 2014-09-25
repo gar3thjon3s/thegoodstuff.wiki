@@ -14,7 +14,7 @@ Chicken, peppers, tortillas... oh my!
 * 4 to 6 8-inch flour tortillas
 
 
-Method
+##Method
 
 # Toss chicken and vegetables in bbq sauce
 # Cook in skillet over medium-high heat until vegetables are tender and chicken is cooked

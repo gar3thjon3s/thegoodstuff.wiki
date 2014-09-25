@@ -22,7 +22,7 @@ Low calorie and super great flavor
 * Corn tortilla chips
 * Sour cream, garnish
 
-Method
+##Method
 
 # Steam carrots, celery and bell pepper in microwave 5 minutes or until just tender
 # Heat oil in pot over medium heat

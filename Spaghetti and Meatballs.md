@@ -30,7 +30,7 @@ Sauce
 
 
 
-Method
+##Method
 
 # In a large stock pot over medium heat, saute onion and garlic (and peppers and mushrooms) in olive oil until onion is translucent.  Stir in tomatoes, salt, and sugar/carrot.  Cover, reduce heat to low, and simmer 90 minutes.
 # In the meantime, prepare the meatballs.  In a large bowl, combine meatball ingredients.  Mix well and form into 12 large balls or 18 medium balls.  

@@ -19,7 +19,7 @@ Almost as simple to prepare as chili from a can, but tastes much better!
 * Saltines or Oyster crackers
 
 
-Method
+##Method
 
 # In a large pot over medium-high heat, cook ground beef and onion until evenly browned, stirring frequently to crumble. Drain grease. 
 # Pour in the hominy, stewed tomatoes, corn, kidney beans, ranch-style beans, and green chilies. Cover, and cook over medium heat for 1 hour, stirring occasionally.

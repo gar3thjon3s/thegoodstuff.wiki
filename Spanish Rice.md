@@ -16,7 +16,7 @@ for taco night...
 * 1 1/3 cups chicken broth (or water and bouillon)
 
 
-Method
+##Method
 
 # heat the oil over medium heat
 # add the onion, peppers, dry rice and taco spice and brown it up a bit

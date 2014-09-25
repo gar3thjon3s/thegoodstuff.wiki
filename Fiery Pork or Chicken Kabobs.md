@@ -17,7 +17,7 @@ so freakin good
 * 10 to 20 fresh pineapple chunks
 * 1 onion, cut into big chunks
 
-Method
+##Method
 
 # Combine the ingredients for the marinade
 # Marinate pork chunks for a couple hours and soak wooden skewers

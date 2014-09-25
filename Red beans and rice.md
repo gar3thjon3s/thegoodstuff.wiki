@@ -23,7 +23,7 @@ Cajun magic
 * 4 cups water
 * 2 cups long grain white rice
 
-Method
+##Method
 
 # Rinse beans, and then soak in a large pot of water overnight.
 # In a skillet, heat oil over medium heat. Cook onion, bell pepper, garlic, and celery in olive oil for 3 to 4 minutes.

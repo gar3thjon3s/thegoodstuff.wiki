@@ -14,7 +14,7 @@
 * 1 bottle(4/5 quart) rum or vodka (optional)
 
 
-Method
+##Method
 
 # In 10-quart punch bowl, dissolve sugar and drink mix in cold water
 # Stir in pineapple juice

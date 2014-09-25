@@ -12,6 +12,6 @@ better than buying the bottled stuff in the shop
 * 1 teaspoon fresh ginger, minced
 * 1 clove garlic, minced
 
-Method
+##Method
 
 Combine ingredients.  Done.

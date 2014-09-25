@@ -22,7 +22,7 @@ Gaz approves of this one.  Can make veggie or non.  Serve over white or brown ri
 * 1 (14.5 ounce) can whole peeled tomatoes with liquid, chopped
 * 1 1/2 cups white rice & 3 cups water
 
-Method
+##Method
 
 # Place the beef in a glass dish, covered, in a 300 degree oven for about 45 minutes to an hour to slowly cook it so it's tender.
 # Heat oil in a large skillet over medium-low heat, add meat (including juices), mushrooms, peppers, garlic and onion.  Cook for about 10 minutes, stirring occasionally.  Add salt part way through cooking.
