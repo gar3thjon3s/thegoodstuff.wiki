@@ -1,4 +1,4 @@
-* 1 servings
+* 1 serving
 
 it's like a salad with no lettuce for those days when you just don't have all the stuff you need :)
 

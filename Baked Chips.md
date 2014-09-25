@@ -1,5 +1,5 @@
 * 200 calories per serving
-* 1 servings
+* 1 serving
 
 the secret
 

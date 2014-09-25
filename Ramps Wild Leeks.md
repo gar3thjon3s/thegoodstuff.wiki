@@ -1,4 +1,4 @@
-* 1 servings
+* 1 serving
 
 what to do with this brief spring ingredient?
 

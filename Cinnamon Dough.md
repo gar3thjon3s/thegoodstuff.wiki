@@ -1,4 +1,4 @@
-* 1 servings
+* 1 serving
 
 Fun way to make ornaments or other stuff
 

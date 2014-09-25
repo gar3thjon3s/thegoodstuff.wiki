@@ -1,5 +1,5 @@
 * 250 calories per serving
-* 1 servings
+* 1 serving
 
 easy, healthy, tasty - perfect trifecta
 

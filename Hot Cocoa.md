@@ -1,4 +1,4 @@
-* 1 servings
+* 1 serving
 
 have a holly jolly christmas
 

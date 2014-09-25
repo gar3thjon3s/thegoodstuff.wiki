@@ -1,4 +1,4 @@
-* 1 servings
+* 1 serving
 
 love it
 

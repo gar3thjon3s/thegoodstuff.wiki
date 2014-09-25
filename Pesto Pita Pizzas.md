@@ -1,5 +1,5 @@
 * 300 calories per serving
-* 1 servings
+* 1 serving
 
 simply wondemous!  possibilities are endless.  
 for a larger crowd, use a whole wheat pizza crust instead.

@@ -1,4 +1,4 @@
-* 1 servings
+* 1 serving
 
 Perfect for holiday parties.  Great way to get the party goin!
 
