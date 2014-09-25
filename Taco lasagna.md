@@ -1,5 +1,3 @@
-# Taco lasagna
-
 * 400 calories per serving
 * 8 servings
 
@@ -24,6 +22,6 @@ can preassemble and freeze also so make 2 at a time
 
 ##Method
 
-# cook beef onion pepper and add taco spice
-# in a deep 9 inch round pan, spray with oil. Layer tortilla, third of beans, fourth of salsa chiles olive sour cream mix, third of meat, fourth of cheese, repeat twice and top with tortilla then top with remaining salsa and cheese
-# bake at 375 for 45 minutes
+* cook beef onion pepper and add taco spice
+* in a deep 9 inch round pan, spray with oil. Layer tortilla, third of beans, fourth of salsa chiles olive sour cream mix, third of meat, fourth of cheese, repeat twice and top with tortilla then top with remaining salsa and cheese
+* bake at 375 for 45 minutes

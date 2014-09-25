@@ -1,5 +1,3 @@
-# Vegetable Broth
-
 * 10 servings
 
 lovely way to get life out of scraps before they enter the bin
@@ -22,6 +20,6 @@ keep scraps in the freezer until you have enough to make a good stock
 
 ##Method
 
-# Chop scrubbed vegetables into 1-inch chunks. Remember, the greater the surface area, the more quickly vegetables will yield their flavor.
-# Heat oil in a soup pot. Add onion, celery, carrots, garlic, parsley, thyme, and bay leaves. Cook over high heat for 5 to 10 minutes, stirring frequently.
-# Add salt and water and bring to a boil. Lower heat and simmer, uncovered, for 30 minutes. Strain. Discard vegetables.
+* Chop scrubbed vegetables into 1-inch chunks. Remember, the greater the surface area, the more quickly vegetables will yield their flavor.
+* Heat oil in a soup pot. Add onion, celery, carrots, garlic, parsley, thyme, and bay leaves. Cook over high heat for 5 to 10 minutes, stirring frequently.
+* Add salt and water and bring to a boil. Lower heat and simmer, uncovered, for 30 minutes. Strain. Discard vegetables.

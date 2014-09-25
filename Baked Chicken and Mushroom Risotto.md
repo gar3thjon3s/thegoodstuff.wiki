@@ -1,5 +1,3 @@
-# Baked Chicken and Mushroom Risotto
-
 * 6 servings
 
 invented this one and it turned out alright
@@ -21,7 +19,7 @@ invented this one and it turned out alright
 
 ##Method
 
-# Preheat oven to 425.
-# Put the olive oil, onion, mushrooms, and white wine (optional) in a rectangular stone baker.  Roast for 20-25 minutes.
-# Add the peas, chicken, rice, parsley, pepper, and stock and cook another 20-25 minutes until the liquid is mostly absorbed.  You can cover it to bake if you want.
-# Stir in the butter and cheese, add salt and pepper to taste, and serve.  You might need to add a little more water to make it "creamy."
+* Preheat oven to 425.
+* Put the olive oil, onion, mushrooms, and white wine (optional) in a rectangular stone baker.  Roast for 20-25 minutes.
+* Add the peas, chicken, rice, parsley, pepper, and stock and cook another 20-25 minutes until the liquid is mostly absorbed.  You can cover it to bake if you want.
+* Stir in the butter and cheese, add salt and pepper to taste, and serve.  You might need to add a little more water to make it "creamy."

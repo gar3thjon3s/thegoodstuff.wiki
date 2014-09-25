@@ -1,5 +1,3 @@
-# Taco Spice
-
 * 5 calories per serving
 * 10 servings
 
@@ -19,4 +17,4 @@ Seasoning for meat to be used in tacos.  Makes enough for just over a pound of m
 
 ##Method
 
-# Mix it all together, store in an airtight container... done!
+* Mix it all together, store in an airtight container... done!

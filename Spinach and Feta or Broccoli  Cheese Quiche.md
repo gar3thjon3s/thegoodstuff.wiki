@@ -1,5 +1,3 @@
-# Spinach and Feta (or Broccoli & Cheese) Quiche
-
 * 300 calories per serving
 * 6 servings
 
@@ -20,10 +18,10 @@ Made in individual servings that can be frozen
 
 ##Method
 
-# Preheat oven to 375 degrees
-# In a medium skillet, heat oil over medium heat.  Saute garlic, mushrooms, and onion until lightly browned, about 7 minutes.  Stir in spinach, feta, and 1/2 C cheddar cheese.
-# Grease one glass pie plate (or four to six 6 inch glass bowls) with cooking spray and place on a cookie sheet
-# Spoon the mixture into the bowls
-# In a medium bowl, whisk together eggs and milk.  Season with pepper.  Pour into the glass bowls
-# Bake for 15 minutes
-# Sprinkle top with remaining cheese, and bake an additional 30 minutes, until set in center.  Allow to stand 10 minutes before serving.  Can be served cold.
+* Preheat oven to 375 degrees
+* In a medium skillet, heat oil over medium heat.  Saute garlic, mushrooms, and onion until lightly browned, about 7 minutes.  Stir in spinach, feta, and 1/2 C cheddar cheese.
+* Grease one glass pie plate (or four to six 6 inch glass bowls) with cooking spray and place on a cookie sheet
+* Spoon the mixture into the bowls
+* In a medium bowl, whisk together eggs and milk.  Season with pepper.  Pour into the glass bowls
+* Bake for 15 minutes
+* Sprinkle top with remaining cheese, and bake an additional 30 minutes, until set in center.  Allow to stand 10 minutes before serving.  Can be served cold.

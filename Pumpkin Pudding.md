@@ -1,5 +1,3 @@
-# Pumpkin Pudding
-
 * 150 calories per serving
 * 2 servings
 
@@ -16,4 +14,4 @@ Decadent, creamy pudding for less than 150 calories--and it helps you lose weigh
 
 ##Method
 
-# Combine and enjoy!
+* Combine and enjoy!

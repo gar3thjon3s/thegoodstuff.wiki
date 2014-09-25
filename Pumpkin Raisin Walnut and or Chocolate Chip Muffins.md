@@ -1,5 +1,3 @@
-# Pumpkin (Raisin, Walnut, and or Chocolate Chip) Muffins
-
 * 12 servings
 
 very forgiving recipe - feel free to experiment with quantities and substitute ingredients
@@ -22,7 +20,7 @@ very forgiving recipe - feel free to experiment with quantities and substitute i
 
 ##Method
 
-# Put oven in middle position and preheat oven to 350°F. Put liners in muffin cups.
-# Whisk together pumpkin, oil, eggs, sugar and spices in a large bowl until smooth, then stir the in flour, baking powder, baking soda, and salt until just combined.  Fold in your extra bits - raisins, walnuts, and/or chips.
-# Divide batter among 12 muffin cups (each should be about three-fourths full), then sprinkle tops with cinnamon-sugar mixture. Bake until puffed and golden brown and wooden pick or skewer inserted into the center of a muffin comes out clean, 25 to 30 minutes.
-# Cool in pan on a rack five minutes, then transfer muffins from pan to rack and cool to warm or room temperature.
+* Put oven in middle position and preheat oven to 350°F. Put liners in muffin cups.
+* Whisk together pumpkin, oil, eggs, sugar and spices in a large bowl until smooth, then stir the in flour, baking powder, baking soda, and salt until just combined.  Fold in your extra bits - raisins, walnuts, and/or chips.
+* Divide batter among 12 muffin cups (each should be about three-fourths full), then sprinkle tops with cinnamon-sugar mixture. Bake until puffed and golden brown and wooden pick or skewer inserted into the center of a muffin comes out clean, 25 to 30 minutes.
+* Cool in pan on a rack five minutes, then transfer muffins from pan to rack and cool to warm or room temperature.

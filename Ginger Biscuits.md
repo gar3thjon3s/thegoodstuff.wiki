@@ -1,5 +1,3 @@
-# Ginger Biscuits
-
 * 24 servings
 
 Tea snacks
@@ -16,11 +14,11 @@ Tea snacks
 
 ##Method
 
-# Preheat oven to 350
-# Grease baking tray
-# Cream together butter and sugar
-# And add golden syrup, flour and all other ingredients
-# Mix well to form a firm dough
-# Drop about a teaspoon size bit of dough 3 inches apart from one another on baking sheets
-# Cook 7 to 8 minutes until golden brown
-# Cool slightly before transferring to wire rack
+* Preheat oven to 350
+* Grease baking tray
+* Cream together butter and sugar
+* And add golden syrup, flour and all other ingredients
+* Mix well to form a firm dough
+* Drop about a teaspoon size bit of dough 3 inches apart from one another on baking sheets
+* Cook 7 to 8 minutes until golden brown
+* Cool slightly before transferring to wire rack

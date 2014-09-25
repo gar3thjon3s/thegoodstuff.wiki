@@ -1,5 +1,3 @@
-# Dairy-Free Pancakes
-
 * 4 servings
 
 surprisingly good

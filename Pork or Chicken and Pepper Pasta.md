@@ -1,5 +1,3 @@
-# Pork (or Chicken) and Pepper Pasta
-
 * 350 calories per serving
 * 4 servings
 
@@ -20,8 +18,8 @@ Very flexible, simple, and tasty
 
 ##Method
 
-# Cook the pasta
-# Cook the pork and peppers in olive oil on medium heat until no longer pink
-# Add the broth and black pepper and allow it to reduce a couple minutes
-# Toss with pasta
-# Top with cheese
+* Cook the pasta
+* Cook the pork and peppers in olive oil on medium heat until no longer pink
+* Add the broth and black pepper and allow it to reduce a couple minutes
+* Toss with pasta
+* Top with cheese

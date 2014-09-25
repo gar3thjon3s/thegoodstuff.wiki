@@ -1,5 +1,3 @@
-# Baked Spanish Risotto
-
 * 400 calories per serving
 * 8 servings
 
@@ -20,6 +18,6 @@ Adapted from recipe from the bbc website which included prawns (do not want).
 
 ##Method
 
-# Preheat the oven to 220C/425F/Gaz 7. Place the cherry tomatoes in a roasting tin and sprinkle over the red onion, garlic and olive oil. Roast for 20 minutes until the tomatoes are softened.
-# Stir in the rice, chicken, chorizo, rosemary, chicken stock, and some salt and pepper, mixing well together. Return to the oven for 20 mins.
-# Stir and return to the oven for a further 10 minutes until the rice is tender and the chicken is cooked through.
+* Preheat the oven to 220C/425F/Gaz 7. Place the cherry tomatoes in a roasting tin and sprinkle over the red onion, garlic and olive oil. Roast for 20 minutes until the tomatoes are softened.
+* Stir in the rice, chicken, chorizo, rosemary, chicken stock, and some salt and pepper, mixing well together. Return to the oven for 20 mins.
+* Stir and return to the oven for a further 10 minutes until the rice is tender and the chicken is cooked through.

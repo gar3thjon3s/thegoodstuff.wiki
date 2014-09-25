@@ -1,5 +1,3 @@
-# BBQ Chicken Wraps
-
 * 3 servings
 
 Chicken, peppers, tortillas... oh my!
@@ -16,6 +14,6 @@ Chicken, peppers, tortillas... oh my!
 
 ##Method
 
-# Toss chicken and vegetables in bbq sauce
-# Cook in skillet over medium-high heat until vegetables are tender and chicken is cooked
-# Divide filling among warmed tortillas and roll up
+* Toss chicken and vegetables in bbq sauce
+* Cook in skillet over medium-high heat until vegetables are tender and chicken is cooked
+* Divide filling among warmed tortillas and roll up

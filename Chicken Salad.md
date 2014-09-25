@@ -1,5 +1,3 @@
-# Chicken Salad
-
 * 30 servings
 
 Who is Becky?
@@ -18,6 +16,6 @@ Who is Becky?
 
 ##Method
 
-# In a medium bowl, whip cream to soft peaks
-# Combine all ingredients
-# Chill
+* In a medium bowl, whip cream to soft peaks
+* Combine all ingredients
+* Chill

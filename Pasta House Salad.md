@@ -1,5 +1,3 @@
-# Pasta House Salad
-
 * 8 servings
 
 Just like they make it at the Pasta House.  Goes well with pasta meals.
@@ -25,7 +23,7 @@ DRESSING
 
 ##Method
 
-# Prepare Iceberg and Romaine lettuce by tearing into bits
-# Prepare and store all salad ingredients separately
-# Prepare dressing and store
-# Toss all ingredients and dressing together just before serving
+* Prepare Iceberg and Romaine lettuce by tearing into bits
+* Prepare and store all salad ingredients separately
+* Prepare dressing and store
+* Toss all ingredients and dressing together just before serving

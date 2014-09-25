@@ -1,5 +1,3 @@
-# Stuffing
-
 * 10 servings
 
 classic

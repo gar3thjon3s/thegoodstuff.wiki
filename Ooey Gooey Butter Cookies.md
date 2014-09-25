@@ -1,5 +1,3 @@
-# Ooey Gooey Butter Cookies
-
 * 4 servings
 
 A more snackable version of the St. Louis favorite
@@ -15,9 +13,9 @@ A more snackable version of the St. Louis favorite
 
 ##Method
 
-# Beat butter, vanilla, egg and cream cheese until light and fluffy
-# Mix in dry cake mix and chill for 30 minutes
-# Preheat oven to 350 degrees
-# Lightly grease cookie sheet
-# Drop dough by teaspoonfuls into bowl of powdered sugar and roll into balls
-# Bake for 12 minutes or until golden brown
+* Beat butter, vanilla, egg and cream cheese until light and fluffy
+* Mix in dry cake mix and chill for 30 minutes
+* Preheat oven to 350 degrees
+* Lightly grease cookie sheet
+* Drop dough by teaspoonfuls into bowl of powdered sugar and roll into balls
+* Bake for 12 minutes or until golden brown

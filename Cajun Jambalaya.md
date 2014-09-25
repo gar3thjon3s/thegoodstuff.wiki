@@ -1,5 +1,3 @@
-# Cajun Jambalaya
-
 * 249 calories per serving
 * 4 servings
 
@@ -18,7 +16,7 @@ Quick recipe that is good for a weeknight
 
 ##Method
 
-# Prepare rice
-# Heat oil in large skillet over medium-high heat until hot.  Slice chicken and brown. Add vegetable blend and garlic, cook 5 minutes, stirring often.
-# Add sausage, tomatoes, and hot sauce.  Bring to a boil; cover, reduce heat, and simmer 10 minutes or until thoroughly heated, stirring occasionally.
-# Spoon 1 cup rice into each bowl and spoon mixture over rice.
+* Prepare rice
+* Heat oil in large skillet over medium-high heat until hot.  Slice chicken and brown. Add vegetable blend and garlic, cook 5 minutes, stirring often.
+* Add sausage, tomatoes, and hot sauce.  Bring to a boil; cover, reduce heat, and simmer 10 minutes or until thoroughly heated, stirring occasionally.
+* Spoon 1 cup rice into each bowl and spoon mixture over rice.

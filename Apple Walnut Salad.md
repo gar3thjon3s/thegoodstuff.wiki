@@ -1,5 +1,3 @@
-# Apple Walnut Salad
-
 * 1 servings
 
 love it

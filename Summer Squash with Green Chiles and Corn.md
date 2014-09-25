@@ -1,5 +1,3 @@
-# Summer Squash with Green Chiles and Corn
-
 * 6 servings
 
 mmmm
@@ -20,9 +18,9 @@ mmmm
 
 ##Method
 
-# Steam the corn for 3 minutes (microwave, steamer, or blanch in saltwater)
-# Add butter to large skillet and heat garlic for 1 minute
-# Add tomato, chile, and spices to skillet and heat for a couple minutes
-# Add the steamed vegetables and heat through
-# Serve immediately
-# Leftovers?  Add a lot of stock, some fresh herbs, and you have soup!
+* Steam the corn for 3 minutes (microwave, steamer, or blanch in saltwater)
+* Add butter to large skillet and heat garlic for 1 minute
+* Add tomato, chile, and spices to skillet and heat for a couple minutes
+* Add the steamed vegetables and heat through
+* Serve immediately
+* Leftovers?  Add a lot of stock, some fresh herbs, and you have soup!

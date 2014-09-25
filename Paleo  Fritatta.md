@@ -1,5 +1,3 @@
-# Paleo - Fritatta
-
 * 4 servings
 
 yummy
@@ -19,8 +17,8 @@ yummy
 
 ##Method
 
-# preheat oven to 400
-# beat the eggs, salt, pepper, and spices
-# heat the oil in an ovenproof skillet.  add the protein and veggies and coat with the fat.  add the eggs.  stir gently to make large curds for about 2 minutes.  shake the pan to settle it all and let it cook to set the bottom for about 30 seconds.
-# transfer the pan to the oven and cook until it's puffy and starting to brown for about 15 minutes.
-# allow it to set for 5 minutes before slicing and serving.
+* preheat oven to 400
+* beat the eggs, salt, pepper, and spices
+* heat the oil in an ovenproof skillet.  add the protein and veggies and coat with the fat.  add the eggs.  stir gently to make large curds for about 2 minutes.  shake the pan to settle it all and let it cook to set the bottom for about 30 seconds.
+* transfer the pan to the oven and cook until it's puffy and starting to brown for about 15 minutes.
+* allow it to set for 5 minutes before slicing and serving.

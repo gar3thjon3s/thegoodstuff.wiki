@@ -1,5 +1,3 @@
-# Pumpkin Pie - Non-Dairy
-
 * 8 servings
 
 it has no dairy, but it does have nuts.  it's pretty freakin' good.
@@ -22,7 +20,7 @@ of coconut (or almond) milk or water and let sit for 8 hours
 ##Method
 
 Crust - 
-# bake it at 350 for a while until it's a little brown.  Or, just skip the crust.
+* bake it at 350 for a while until it's a little brown.  Or, just skip the crust.
 
 Pie - 
 Make the "libby's pumpkin pie" recipe with the above substitutions.

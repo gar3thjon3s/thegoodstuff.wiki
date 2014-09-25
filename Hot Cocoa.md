@@ -1,5 +1,3 @@
-# Hot Cocoa
-
 * 1 servings
 
 have a holly jolly christmas
@@ -16,7 +14,7 @@ have a holly jolly christmas
 
 ##Method
 
-# in a cup, make a slurry with all the ingredients except only use a little of the milk
-# in another cup, heat the milk
-# if using regular milk, you can froth it, but it doesn't work with coconut milk.  add the hot milk to the slurry while stirring.  add a shot of alcohol if you want.
-# enjoy!
+* in a cup, make a slurry with all the ingredients except only use a little of the milk
+* in another cup, heat the milk
+* if using regular milk, you can froth it, but it doesn't work with coconut milk.  add the hot milk to the slurry while stirring.  add a shot of alcohol if you want.
+* enjoy!

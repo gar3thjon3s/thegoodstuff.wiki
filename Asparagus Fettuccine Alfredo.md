@@ -1,5 +1,3 @@
-# Asparagus Fettuccine Alfredo
-
 * 4 servings
 
 Nice pasta dish to accompany some chicken or steak
@@ -19,9 +17,9 @@ Nice pasta dish to accompany some chicken or steak
 
 ##Method
 
-# In 3-qt saucepan, bring water and salt to a boil.
-# Stir in fettuccine; cover loosely and gently boil for 5 minutes, stirring occasionally.
-# Add asparagus, and cook stirring occasionally for 5 minutes, or until most of the water has been absorbed.
-# Add cream, mushrooms, green onion, garlic, and pepper.
-# Cook over medium heat stirring frequently until creamy, about 8 to 10 minutes.
-# Toss in parmesan cheese.  Serve immediately.
+* In 3-qt saucepan, bring water and salt to a boil.
+* Stir in fettuccine; cover loosely and gently boil for 5 minutes, stirring occasionally.
+* Add asparagus, and cook stirring occasionally for 5 minutes, or until most of the water has been absorbed.
+* Add cream, mushrooms, green onion, garlic, and pepper.
+* Cook over medium heat stirring frequently until creamy, about 8 to 10 minutes.
+* Toss in parmesan cheese.  Serve immediately.

@@ -1,5 +1,3 @@
-# Ramps (Wild Leeks)
-
 * 1 servings
 
 what to do with this brief spring ingredient?
@@ -10,4 +8,4 @@ what to do with this brief spring ingredient?
 
 ##Method
 
-# cut off the roots, cut off the leaves, mince the bulbs
+* cut off the roots, cut off the leaves, mince the bulbs

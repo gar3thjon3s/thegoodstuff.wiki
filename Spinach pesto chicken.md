@@ -1,5 +1,3 @@
-# Spinach pesto chicken
-
 * 2 servings
 
 Quick, healthy, tasty
@@ -17,8 +15,8 @@ Quick, healthy, tasty
 
 ##Method
 
-# mix up all but the chicken into a spinachy pesto
-# put half in the bottom of a glass dish, lay the chicken in there, and top with second half
-# put in fridge to marinate if you have time
-# bake 30 minutes at 375 covered
-# add cheese and bake 15 more minutes
+* mix up all but the chicken into a spinachy pesto
+* put half in the bottom of a glass dish, lay the chicken in there, and top with second half
+* put in fridge to marinate if you have time
+* bake 30 minutes at 375 covered
+* add cheese and bake 15 more minutes

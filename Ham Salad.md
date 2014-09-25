@@ -1,5 +1,3 @@
-# Ham Salad
-
 * 2 servings
 
 versatile
@@ -22,4 +20,4 @@ versatile
 
 ##Method
 
-# assemble what you got and enjoy
+* assemble what you got and enjoy

@@ -1,5 +1,3 @@
-# Pasta con Broccoli
-
 * 4 servings
 
 Just like they make it at the Pasta House.
@@ -21,8 +19,8 @@ Just like they make it at the Pasta House.
 
 ##Method
 
-# Cook noodles until half done; strain off water and put noodles back in pot
-# Add cream, butter, garlic, tomato sauce, and broccoli; bring to a hard boil
-# When noodles are fully cooked, add mushrooms and stir into noodles
-# Remove from heat; add parmesan cheese
-# Toss and serve
+* Cook noodles until half done; strain off water and put noodles back in pot
+* Add cream, butter, garlic, tomato sauce, and broccoli; bring to a hard boil
+* When noodles are fully cooked, add mushrooms and stir into noodles
+* Remove from heat; add parmesan cheese
+* Toss and serve

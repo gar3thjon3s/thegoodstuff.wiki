@@ -1,5 +1,3 @@
-# Paleo - Turkey Hash
-
 * 2 servings
 
 nice way to use up turkey dinner leftovers!
@@ -14,7 +12,7 @@ nice way to use up turkey dinner leftovers!
 
 ##Method
 
-# Cook the onion in a large skillet for about 10 minutes in oil
-# Add the squash and cover and cook for a couple minutes
-# Add the water when it starts to brown and stick and cover and cook for about 15-20 minutes until mushy, stirring occasionally.
-# Add the diced turkey and seasonings and cook another 10 minutes or so, covered.
+* Cook the onion in a large skillet for about 10 minutes in oil
+* Add the squash and cover and cook for a couple minutes
+* Add the water when it starts to brown and stick and cover and cook for about 15-20 minutes until mushy, stirring occasionally.
+* Add the diced turkey and seasonings and cook another 10 minutes or so, covered.

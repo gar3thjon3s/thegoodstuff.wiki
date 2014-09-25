@@ -1,5 +1,3 @@
-# Blueberry Muffins
-
 * 12 servings
 
 not too sweet, but addictive
@@ -19,10 +17,10 @@ not too sweet, but addictive
 
 ##Method
 
-# Preheat oven to 375.
-# In a mixing bowl, cream butter and sugar. Add eggs, milk and vanilla; mix well. 
-# Stir in dry ingredients just until moistened.  Do not overmix or your muffins will be hard.
-# Fold in frozen blueberries. 
-# Fill greased or paper-lined muffin cups two-thirds full. 
-# Bake for 20-25 minutes or until muffins test done and are browned.  If using a mini muffin pan, about 15-20 minutes.
-# Cool in pan for 10 minutes before removing to a wire rack.
+* Preheat oven to 375.
+* In a mixing bowl, cream butter and sugar. Add eggs, milk and vanilla; mix well. 
+* Stir in dry ingredients just until moistened.  Do not overmix or your muffins will be hard.
+* Fold in frozen blueberries. 
+* Fill greased or paper-lined muffin cups two-thirds full. 
+* Bake for 20-25 minutes or until muffins test done and are browned.  If using a mini muffin pan, about 15-20 minutes.
+* Cool in pan for 10 minutes before removing to a wire rack.

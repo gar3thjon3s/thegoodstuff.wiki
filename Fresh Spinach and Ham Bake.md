@@ -1,5 +1,3 @@
-# Fresh Spinach and Ham Bake
-
 * 4 servings
 
 can be breakfast or dinner
@@ -16,11 +14,11 @@ similar to a crustless quiche and cheesy ham cups
 
 ##Method
 
-# preheat oven to 350
-# lay ham in bottom of glass pie plate - tear it up if you need to to make it fit
-# beat eggs milk and Parmesan with some salt n pepper
-# stir in chopped spinach
-# pour over ham and top with cheddar
-# bake about 30 minutes until center is firm
-# let cool 5 minutes and serve
-# some like with hot sauce or salsa. Also good with ketchup
+* preheat oven to 350
+* lay ham in bottom of glass pie plate - tear it up if you need to to make it fit
+* beat eggs milk and Parmesan with some salt n pepper
+* stir in chopped spinach
+* pour over ham and top with cheddar
+* bake about 30 minutes until center is firm
+* let cool 5 minutes and serve
+* some like with hot sauce or salsa. Also good with ketchup

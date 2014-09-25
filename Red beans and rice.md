@@ -1,5 +1,3 @@
-# Red beans and rice
-
 * 8 servings
 
 Cajun magic
@@ -25,8 +23,8 @@ Cajun magic
 
 ##Method
 
-# Rinse beans, and then soak in a large pot of water overnight.
-# In a skillet, heat oil over medium heat. Cook onion, bell pepper, garlic, and celery in olive oil for 3 to 4 minutes.
-# Rinse beans, and transfer to a large pot with 6 cups water. Stir cooked vegetables into beans. Season with bay leaves, cayenne pepper, thyme, sage, parsley, and Cajun seasoning. Bring to a boil, and then reduce heat to medium-low. Simmer for 2 1/2 hours.
-# Stir sausage into beans, and continue to simmer for 30 minutes.
-# Meanwhile, prepare the rice. In a saucepan, bring water and rice to a boil. Reduce heat, cover, and simmer for 20 minutes. Serve beans over steamed white rice.
+* Rinse beans, and then soak in a large pot of water overnight.
+* In a skillet, heat oil over medium heat. Cook onion, bell pepper, garlic, and celery in olive oil for 3 to 4 minutes.
+* Rinse beans, and transfer to a large pot with 6 cups water. Stir cooked vegetables into beans. Season with bay leaves, cayenne pepper, thyme, sage, parsley, and Cajun seasoning. Bring to a boil, and then reduce heat to medium-low. Simmer for 2 1/2 hours.
+* Stir sausage into beans, and continue to simmer for 30 minutes.
+* Meanwhile, prepare the rice. In a saucepan, bring water and rice to a boil. Reduce heat, cover, and simmer for 20 minutes. Serve beans over steamed white rice.

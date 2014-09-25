@@ -1,5 +1,3 @@
-# St. Louis Toasted Ravioli - Fried
-
 * 6 servings
 
 Unique and delicious
@@ -17,9 +15,9 @@ Unique and delicious
 
 ##Method
 
-# Heat marinara sauce over medium heat until bubbling.  Reduce head and simmer.
-# Combine milk and egg in small bowl.
-# Dip ravioli in egg mixture, and coat with bread crumbs.
-# Pour oil in a large pan to depth of 2 inches.  Heat over medium heat until a small amount of breading sizzles and turns brown.
-# Fry ravioli, a few at a time, 1 minute on each side or until golden.
-# Drain on paper towels.  Sprinkle with parmesan cheese and serve immediately with hot marinara sauce.
+* Heat marinara sauce over medium heat until bubbling.  Reduce head and simmer.
+* Combine milk and egg in small bowl.
+* Dip ravioli in egg mixture, and coat with bread crumbs.
+* Pour oil in a large pan to depth of 2 inches.  Heat over medium heat until a small amount of breading sizzles and turns brown.
+* Fry ravioli, a few at a time, 1 minute on each side or until golden.
+* Drain on paper towels.  Sprinkle with parmesan cheese and serve immediately with hot marinara sauce.

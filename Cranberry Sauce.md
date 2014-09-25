@@ -1,5 +1,3 @@
-# Cranberry Sauce
-
 * 11 servings
 
 for turkey sammies

@@ -1,5 +1,3 @@
-# Pizzagna
-
 * 6 servings
 
 It's a pizza casserole that ends up a bit like lasagna.
@@ -20,9 +18,9 @@ It's a pizza casserole that ends up a bit like lasagna.
 
 ##Method
 
-# Preheat oven to 350 degrees
-# Cook the pasta according to instructions
-# In a medium skillet, over medium-high heat, brown the beef with the onion, garlic, green pepper, and mushrooms.  Drain excess fat.
-# Stir in the pasta, pepperoni, pizza sauce, milk, and olives and mix well.
-# Pour this mixture into a 9 by 13 baking dish.
-# Bake at 350 degrees for 15 minutes, top with cheese, then bake 5-10 more minutes
+* Preheat oven to 350 degrees
+* Cook the pasta according to instructions
+* In a medium skillet, over medium-high heat, brown the beef with the onion, garlic, green pepper, and mushrooms.  Drain excess fat.
+* Stir in the pasta, pepperoni, pizza sauce, milk, and olives and mix well.
+* Pour this mixture into a 9 by 13 baking dish.
+* Bake at 350 degrees for 15 minutes, top with cheese, then bake 5-10 more minutes

@@ -1,5 +1,3 @@
-# Caramel Haystacks
-
 * 24 servings
 
 Easy, no bake, cookie alternative
@@ -15,7 +13,7 @@ Easy, no bake, cookie alternative
 
 ##Method
 
-# Melt butter with marshmallows over low heat - stir until smooth
-# Add noodles - toss until coated
-# Drop spoonfuls of mixture onto a greased baking sheet or waxed paper
-# Melt caramels with water over low heat - stir until smooth.  Add peanut butter; mix well.  Drizzle over treats.  Chill.
+* Melt butter with marshmallows over low heat - stir until smooth
+* Add noodles - toss until coated
+* Drop spoonfuls of mixture onto a greased baking sheet or waxed paper
+* Melt caramels with water over low heat - stir until smooth.  Add peanut butter; mix well.  Drizzle over treats.  Chill.

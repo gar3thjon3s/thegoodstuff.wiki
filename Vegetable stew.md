@@ -1,5 +1,3 @@
-# Vegetable stew
-
 * 193 calories per serving
 * 8 servings
 
@@ -28,7 +26,7 @@ half a pound of dried beans (pinto, kidney or northern are good), cooked
 
 ##Method
 
-# Soak and cook the beans.  Keep the cooking water and add it later if you need to.
-# Heat olive oil in a large pot over medium-high heat. Add garlic, onion, carrots, celery, potatoes, chili powder, paprika, salt, and pepper. Cook, stirring occasionally, until potatoes are golden brown, about 10 minutes.
-# Toss yellow squash, spinach leaves, corn, and pinto beans into the pot. Continue to stir until spinach leaves have wilted, 1 to 2 minutes.
-# Pour vegetable broth, water, and jalapenos into the mixture. If necessary, add more water to make sure vegetables are covered. You can use the bean cooking water if you like.  Bring stew to a boil, then reduce heat to medium low, cover, and simmer until the vegetables are tender, about 45 minutes.
+* Soak and cook the beans.  Keep the cooking water and add it later if you need to.
+* Heat olive oil in a large pot over medium-high heat. Add garlic, onion, carrots, celery, potatoes, chili powder, paprika, salt, and pepper. Cook, stirring occasionally, until potatoes are golden brown, about 10 minutes.
+* Toss yellow squash, spinach leaves, corn, and pinto beans into the pot. Continue to stir until spinach leaves have wilted, 1 to 2 minutes.
+* Pour vegetable broth, water, and jalapenos into the mixture. If necessary, add more water to make sure vegetables are covered. You can use the bean cooking water if you like.  Bring stew to a boil, then reduce heat to medium low, cover, and simmer until the vegetables are tender, about 45 minutes.

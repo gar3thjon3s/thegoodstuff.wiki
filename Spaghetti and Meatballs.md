@@ -1,5 +1,3 @@
-# Spaghetti and Meatballs
-
 * 320 calories per serving
 * 6 servings
 
@@ -32,8 +30,8 @@ Sauce
 
 ##Method
 
-# In a large stock pot over medium heat, saute onion and garlic (and peppers and mushrooms) in olive oil until onion is translucent.  Stir in tomatoes, salt, and sugar/carrot.  Cover, reduce heat to low, and simmer 90 minutes.
-# In the meantime, prepare the meatballs.  In a large bowl, combine meatball ingredients.  Mix well and form into 12 large balls or 18 medium balls.  
-# Preheat the oven to 400 degrees.  Put the meatballs in the iron skillet, drizzle with olive oil, sprinkle with salt and cook for 20 minutes.  Give them a shake after 10 minutes.
-# After the sauce has simmered 90 minutes, stir in tomato paste, basil, pepper, and  meatballs. 
-# Serve over pasta.  (calories does not include pasta)
+* In a large stock pot over medium heat, saute onion and garlic (and peppers and mushrooms) in olive oil until onion is translucent.  Stir in tomatoes, salt, and sugar/carrot.  Cover, reduce heat to low, and simmer 90 minutes.
+* In the meantime, prepare the meatballs.  In a large bowl, combine meatball ingredients.  Mix well and form into 12 large balls or 18 medium balls.  
+* Preheat the oven to 400 degrees.  Put the meatballs in the iron skillet, drizzle with olive oil, sprinkle with salt and cook for 20 minutes.  Give them a shake after 10 minutes.
+* After the sauce has simmered 90 minutes, stir in tomato paste, basil, pepper, and  meatballs. 
+* Serve over pasta.  (calories does not include pasta)

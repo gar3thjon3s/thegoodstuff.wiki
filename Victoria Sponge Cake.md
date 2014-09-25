@@ -1,5 +1,3 @@
-# Victoria Sponge Cake
-
 * 8 servings
 
 Nice cake served with cream and jam.

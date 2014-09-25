@@ -1,5 +1,3 @@
-# Macaroni and Cheese
-
 * 360 calories per serving
 * 6 servings
 
@@ -19,7 +17,7 @@ This needs a bit of tweaking still to get right, but it's got potential...
 
 ##Method
 
-# Preheat the oven to 350
-# Cook the pasta per instructions - pull them when they still have a bit of bite to them and aren't mushy yet
-# Stir all the rest of the ingredients together in a rectangular glass baking dish.  Add the pasta and stir.
-# Bake for 30-35 minutes, stirring once at about 20 minutes to get the melted goodness to combine better
+* Preheat the oven to 350
+* Cook the pasta per instructions - pull them when they still have a bit of bite to them and aren't mushy yet
+* Stir all the rest of the ingredients together in a rectangular glass baking dish.  Add the pasta and stir.
+* Bake for 30-35 minutes, stirring once at about 20 minutes to get the melted goodness to combine better

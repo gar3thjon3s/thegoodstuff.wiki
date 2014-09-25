@@ -1,5 +1,3 @@
-# Teriyaki Sauce
-
 * 6 servings
 
 better than buying the bottled stuff in the shop

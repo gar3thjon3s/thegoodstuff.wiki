@@ -1,5 +1,3 @@
-# Ambrosia
-
 * 8 servings
 
 Nice fruit salad.
@@ -18,4 +16,4 @@ Nice fruit salad.
 
 ##Method
 
-# Mix all BAM
+* Mix all BAM

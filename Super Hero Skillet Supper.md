@@ -1,5 +1,3 @@
-# Super Hero Skillet Supper
-
 * 6 servings
 
 Super heroes will love this quick and satisfying skillet supper. 
@@ -16,8 +14,8 @@ Super heroes will love this quick and satisfying skillet supper.
 
 ##Method
 
-# Brown beef and drain
-# Stir in remaining ingredients except cheese
-# Bring to boil
-# Reduce heat; cover and simmer 15 minutes until pasta is tender
-# Garnish with cheese
+* Brown beef and drain
+* Stir in remaining ingredients except cheese
+* Bring to boil
+* Reduce heat; cover and simmer 15 minutes until pasta is tender
+* Garnish with cheese

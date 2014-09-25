@@ -1,5 +1,3 @@
-# Banana Bread
-
 * 8 servings
 
 low fat, but good
@@ -22,7 +20,7 @@ low fat, but good
 
 ##Method
 
-# Preheat oven to 350.
-# Combine all the dry ingredients.
-# Mash the bananas and lightly beat the egg.  Add the rest of the wet ingredients to the wet bowl and slowly mix it into the dry mixture.  Only mix until combined.  Don't overmix or it will be rubbery.
-# Grease a glass loaf pan.  Pour the batter into the pan.  Sprinkle the top with cinnamon and sugar if you want.  Bake for 55 minutes until a knife in the center comes out clean.
+* Preheat oven to 350.
+* Combine all the dry ingredients.
+* Mash the bananas and lightly beat the egg.  Add the rest of the wet ingredients to the wet bowl and slowly mix it into the dry mixture.  Only mix until combined.  Don't overmix or it will be rubbery.
+* Grease a glass loaf pan.  Pour the batter into the pan.  Sprinkle the top with cinnamon and sugar if you want.  Bake for 55 minutes until a knife in the center comes out clean.

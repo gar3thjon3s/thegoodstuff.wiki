@@ -1,5 +1,3 @@
-# Italian Wedding Soup
-
 * 10 servings
 
 tasty little meatballs in an otherwise healthy soup
@@ -19,7 +17,7 @@ tasty little meatballs in an otherwise healthy soup
 
 ##Method
 
-# Preheat oven to 350 degrees
-# Combine beef, egg, bread crumbs, cheese, basil and onion.  Shape into tiny meatballs about 3/4 inch in diameter.  Place on a baking sheet in the oven for about 15 minutes.
-# Meanwhile, in a large stock pot, heat the chicken broth to boiling.  Stir in the spinach, pasta and carrots.  Return to boil, reduce heat to medium.  Cook, stirring frequently, at a slow boil for 5 minutes.  Add the meatballs to the soup and continue to cook until pasta is done.
-# Serve hot with parmesan cheese and pepper sprinkled on top.
+* Preheat oven to 350 degrees
+* Combine beef, egg, bread crumbs, cheese, basil and onion.  Shape into tiny meatballs about 3/4 inch in diameter.  Place on a baking sheet in the oven for about 15 minutes.
+* Meanwhile, in a large stock pot, heat the chicken broth to boiling.  Stir in the spinach, pasta and carrots.  Return to boil, reduce heat to medium.  Cook, stirring frequently, at a slow boil for 5 minutes.  Add the meatballs to the soup and continue to cook until pasta is done.
+* Serve hot with parmesan cheese and pepper sprinkled on top.

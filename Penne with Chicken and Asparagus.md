@@ -1,5 +1,3 @@
-# Penne with Chicken and Asparagus
-
 * 321 calories per serving
 * 4 servings
 
@@ -17,9 +15,9 @@ A light but super-tasty pasta dish, with fresh asparagus cooked in broth with sa
 
 ##Method
 
-# Cook pasta, drain set aside
-# Cook chicken with salt, pepper, garlic. Remove and set aside
-# Pour chicken broth into pan, stir in asparagus, cover and steam until tender.
-# Return chicken to pan and warm through.
-# Stir chicken mixture into pasta and let sit for around 5 mins. 
-# Drizzle with olive oil, stir in parmesan cheese and serve.
+* Cook pasta, drain set aside
+* Cook chicken with salt, pepper, garlic. Remove and set aside
+* Pour chicken broth into pan, stir in asparagus, cover and steam until tender.
+* Return chicken to pan and warm through.
+* Stir chicken mixture into pasta and let sit for around 5 mins. 
+* Drizzle with olive oil, stir in parmesan cheese and serve.

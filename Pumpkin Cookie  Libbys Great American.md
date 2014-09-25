@@ -1,5 +1,3 @@
-# Pumpkin Cookie - Libby's Great American
-
 * 12 servings
 
 Perfect for Halloween - makes a ton of cookies, but the batter can be frozen and baked later.
@@ -27,11 +25,11 @@ Perfect for Halloween - makes a ton of cookies, but the batter can be frozen and
 
 ##Method
 
-# Preheat oven to 375 degreess
-# Cream butter and add sugars.  Beat until light and fluffy.
-# Add eggs and vanilla and mix well
-# In separate bowl, combine all dry ingredients except chocolate chips 
-# Alternate additions of dry ingredients and pumpkin until all well mixed
-# Stir in chocolate chips and nuts or raisins
-# Drop 1 teaspoon of dough onto lightly greased cookie sheet
-# Bake 18-20 minutes until cookies are firm and lightly browned
+* Preheat oven to 375 degreess
+* Cream butter and add sugars.  Beat until light and fluffy.
+* Add eggs and vanilla and mix well
+* In separate bowl, combine all dry ingredients except chocolate chips 
+* Alternate additions of dry ingredients and pumpkin until all well mixed
+* Stir in chocolate chips and nuts or raisins
+* Drop 1 teaspoon of dough onto lightly greased cookie sheet
+* Bake 18-20 minutes until cookies are firm and lightly browned

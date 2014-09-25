@@ -1,5 +1,3 @@
-# Vegetable Curry
-
 * 330 calories per serving
 * 6 servings
 
@@ -29,10 +27,10 @@ makes a TON.  serve with rice or couscous
 
 ##Method
 
-# prepare the beans
-# chop all the vegetables
-# In a large Dutch oven place sweet potato, eggplant, peppers, carrots, onion, and three tablespoons oil. Saute over medium heat for 5 minutes.
-# In a small saucepan place 3 tablespoons olive oil, garlic, turmeric, curry powder, cinnamon, salt and pepper and saute over medium heat for 3 minutes.
-# Pour garlic and spice mixture into the Dutch oven with vegetables in it. 
-# Add the garbanzo beans, almonds, zucchini, raisins, and orange juice. Simmer 20 minutes, covered.
-# Add spinach to pot and cook for 5 more minutes. Serve!
+* prepare the beans
+* chop all the vegetables
+* In a large Dutch oven place sweet potato, eggplant, peppers, carrots, onion, and three tablespoons oil. Saute over medium heat for 5 minutes.
+* In a small saucepan place 3 tablespoons olive oil, garlic, turmeric, curry powder, cinnamon, salt and pepper and saute over medium heat for 3 minutes.
+* Pour garlic and spice mixture into the Dutch oven with vegetables in it. 
+* Add the garbanzo beans, almonds, zucchini, raisins, and orange juice. Simmer 20 minutes, covered.
+* Add spinach to pot and cook for 5 more minutes. Serve!

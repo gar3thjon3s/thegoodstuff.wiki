@@ -1,5 +1,3 @@
-# Sweet Potato Burritos
-
 * 6 servings
 
 excellent combination - serve with cilantro lime rice
@@ -24,10 +22,10 @@ excellent combination - serve with cilantro lime rice
 
 ##Method
 
-# soak the beans overnight.  drain and rinse and cover with water and boil for 90 minutes to an hour until they are mashable.  drain and mash with potato masher.
-# chop the potato and steam it until it's mashable.  mash into the beans.
-# saute the onion and garlic.  add the spices, water/broth, and mustards and combine with the mash.
-# fill and roll the tortillas with the mash and put them in a glass baking dish with the seams down. 
-# preheat the oven to 350 and sprinkle the cheese on top.  bake for 10 to 15 minutes until it all seems hot.  
-# serve with sour cream and salsa and rice
-# they freeze really well.  you can freeze just the filling or freeze a pan of them all rolled and ready to go.
+* soak the beans overnight.  drain and rinse and cover with water and boil for 90 minutes to an hour until they are mashable.  drain and mash with potato masher.
+* chop the potato and steam it until it's mashable.  mash into the beans.
+* saute the onion and garlic.  add the spices, water/broth, and mustards and combine with the mash.
+* fill and roll the tortillas with the mash and put them in a glass baking dish with the seams down. 
+* preheat the oven to 350 and sprinkle the cheese on top.  bake for 10 to 15 minutes until it all seems hot.  
+* serve with sour cream and salsa and rice
+* they freeze really well.  you can freeze just the filling or freeze a pan of them all rolled and ready to go.

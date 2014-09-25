@@ -1,5 +1,3 @@
-# Paleo - Ground Beef Dinner
-
 * 4 servings
 
 spicy
@@ -15,5 +13,5 @@ spicy
 
 ##Method
 
-# cook the onion and peppers a little bit, add the meat and cook until it's browned.  drain if you want.
-# add the tomatoes and spices and cook until warmed through.
+* cook the onion and peppers a little bit, add the meat and cook until it's browned.  drain if you want.
+* add the tomatoes and spices and cook until warmed through.

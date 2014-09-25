@@ -1,5 +1,3 @@
-# Amaretto & Almond Milk
-
 * 1 servings
 
 lovely

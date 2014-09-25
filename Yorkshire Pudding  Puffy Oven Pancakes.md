@@ -1,5 +1,3 @@
-# Yorkshire Pudding / Puffy Oven Pancakes
-
 * 315 calories per serving
 * 2 servings
 
@@ -16,6 +14,6 @@ This pastry can be served either savory for dinner or sweet for breakfast.
 
 ##Method
 
-# Heat oven to 400 degrees.  Melt butter in a glass, 9-inch pie plate, in oven.  Once melted, brush butter to coat pan.
-# Beat eggs lightly in medium bowl.  Beat in remaining ingredients just until mixed.  Do not over-mix.  Pour into the center of the pie plate.
-# Bake 25 to 30 minutes or until puffy and deep golden brown.  Serve immediately with sweet toppings or with gravy for savory meal.
+* Heat oven to 400 degrees.  Melt butter in a glass, 9-inch pie plate, in oven.  Once melted, brush butter to coat pan.
+* Beat eggs lightly in medium bowl.  Beat in remaining ingredients just until mixed.  Do not over-mix.  Pour into the center of the pie plate.
+* Bake 25 to 30 minutes or until puffy and deep golden brown.  Serve immediately with sweet toppings or with gravy for savory meal.

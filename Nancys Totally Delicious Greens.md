@@ -1,5 +1,3 @@
-# Nancy's Totally Delicious Greens
-
 * 20 calories per serving
 * 3 servings
 
@@ -15,5 +13,5 @@ Works with spinach, collard greens, chard or kale
 
 ##Method
 
-# Mix all ingredients in a large pot and bring to full boil
-# Stir thoroughly, cover tightly, reduce heat and simmer for 45 minutes for spinach, 90 mins for kale or collards
+* Mix all ingredients in a large pot and bring to full boil
+* Stir thoroughly, cover tightly, reduce heat and simmer for 45 minutes for spinach, 90 mins for kale or collards

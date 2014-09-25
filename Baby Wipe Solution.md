@@ -1,5 +1,3 @@
-# Baby Wipe Solution
-
 * 8 servings
 
 can get all the ingredients from drugstore.com
@@ -14,6 +12,6 @@ can get all the ingredients from drugstore.com
 
 ##Method
 
-# Combine the ingredients in a squirt bottle.  
-# Make in small batches so it doesn't go bad.  The tea tree oil should help prevent it going bad.
-# Spray it onto a cloth wipe and wipe the baby.
+* Combine the ingredients in a squirt bottle.  
+* Make in small batches so it doesn't go bad.  The tea tree oil should help prevent it going bad.
+* Spray it onto a cloth wipe and wipe the baby.

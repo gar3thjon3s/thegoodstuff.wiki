@@ -1,5 +1,3 @@
-# Beef Stock
-
 * 12 servings
 
 fab
@@ -17,6 +15,6 @@ fab
 
 ##Method
 
-# Put the bones, onion and carrot into a large stock pot and roast for an hour or so at about 400 degrees.
-# Put the pan on the stove, add the rest of the ingredients.  Bring to a boil and let it simmer for up to 24 hours.
-# Filter it through a coffee filter and enjoy!
+* Put the bones, onion and carrot into a large stock pot and roast for an hour or so at about 400 degrees.
+* Put the pan on the stove, add the rest of the ingredients.  Bring to a boil and let it simmer for up to 24 hours.
+* Filter it through a coffee filter and enjoy!

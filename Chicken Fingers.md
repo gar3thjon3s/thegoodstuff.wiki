@@ -1,5 +1,3 @@
-# Chicken Fingers
-
 * 6 servings
 
 Serve with honey mustard sauce
@@ -16,9 +14,9 @@ Serve with honey mustard sauce
 
 ##Method
 
-# Cut chicken into 1/2 by 2 inch strips.
-# Mix flour, salt, and pepper in a shallow bowl.  Dip chicken in milk.  Roll in flour mixture to coat well. 
-# Pour 1/4 inch oil into a large heavy skillet.  Heat over medium heat.
-# Place chicken (in small batches) into hot oil.  Fry, turning once, for a couple minutes on each side or until golden brown and crisp.
-# Drain on paper towels
-# Serve with honey mustard
+* Cut chicken into 1/2 by 2 inch strips.
+* Mix flour, salt, and pepper in a shallow bowl.  Dip chicken in milk.  Roll in flour mixture to coat well. 
+* Pour 1/4 inch oil into a large heavy skillet.  Heat over medium heat.
+* Place chicken (in small batches) into hot oil.  Fry, turning once, for a couple minutes on each side or until golden brown and crisp.
+* Drain on paper towels
+* Serve with honey mustard

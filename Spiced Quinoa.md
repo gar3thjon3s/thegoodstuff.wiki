@@ -1,5 +1,3 @@
-# Spiced Quinoa
-
 * 4 servings
 
 mediterranean and indian goodness - side dish or main - serve warm or cold
@@ -22,10 +20,10 @@ mediterranean and indian goodness - side dish or main - serve warm or cold
 
 ##Method
 
-# Prepare the garbanzo beans
-# Stir together the olive oil, onion, and garlic in a saucepan over medium heat until the onion has softened and turned translucent, about 5 minutes. 
-# Stir in the quinoa, curry powder, salt, pepper, cumin, cinnamon, and chicken stock.
-# Bring to a boil, then reduce heat to medium-low, cover, and simmer 20 minutes until the quinoa is tender.
-# Prepare the raisins
-# Toast the nuts at 350 for about 10 minutes
-# Once the quinoa has finished cooking, stir in the drained garbanzo beans, toasted pine nuts, and raisins. 
+* Prepare the garbanzo beans
+* Stir together the olive oil, onion, and garlic in a saucepan over medium heat until the onion has softened and turned translucent, about 5 minutes. 
+* Stir in the quinoa, curry powder, salt, pepper, cumin, cinnamon, and chicken stock.
+* Bring to a boil, then reduce heat to medium-low, cover, and simmer 20 minutes until the quinoa is tender.
+* Prepare the raisins
+* Toast the nuts at 350 for about 10 minutes
+* Once the quinoa has finished cooking, stir in the drained garbanzo beans, toasted pine nuts, and raisins. 

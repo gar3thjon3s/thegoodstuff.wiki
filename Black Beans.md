@@ -1,5 +1,3 @@
-# Black Beans
-
 * 6 servings
 
 perfect for taco night
@@ -17,8 +15,8 @@ perfect for taco night
 
 ##Method
 
-# soak beans overnight.  drain and rinse.  cover with water and boil for 90 minutes to 2 hours.  drain and rinse.
-# soften the onion in a frying pan
-# add the stock/water to the beans, then add the onion, salt, garlic and cayenne.  bring to a boil and simmer for 5 to 30 minutes
-# mash with a potato masher if you want
-# stir in the cilantro and lime and serve
+* soak beans overnight.  drain and rinse.  cover with water and boil for 90 minutes to 2 hours.  drain and rinse.
+* soften the onion in a frying pan
+* add the stock/water to the beans, then add the onion, salt, garlic and cayenne.  bring to a boil and simmer for 5 to 30 minutes
+* mash with a potato masher if you want
+* stir in the cilantro and lime and serve

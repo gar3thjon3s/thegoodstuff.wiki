@@ -1,5 +1,3 @@
-# Pumpkin Seeds
-
 * 1 servings
 
 Seasonal favorite
@@ -11,7 +9,7 @@ Seasonal favorite
 
 ##Method
 
-# rinse the seeds and separate them from the pulp
-# let them dry completely - probably overnight is best
-# preheat oven to 250 degrees, coat with oil and whatever else you want and bake for an hour or so until they are lightly golden brown
-# ENJOY
+* rinse the seeds and separate them from the pulp
+* let them dry completely - probably overnight is best
+* preheat oven to 250 degrees, coat with oil and whatever else you want and bake for an hour or so until they are lightly golden brown
+* ENJOY

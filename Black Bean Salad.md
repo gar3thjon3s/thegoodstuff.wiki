@@ -1,5 +1,3 @@
-# Black Bean Salad
-
 * 175 calories per serving
 * 6 servings
 

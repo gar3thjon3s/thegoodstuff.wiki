@@ -1,5 +1,3 @@
-# Best Brownies
-
 * 160 calories per serving
 * 9 servings
 
@@ -29,9 +27,9 @@ Icing:
 
 ##Method
 
-# Set out the butter and eggs for a couple hours so they are at room temperature.
-# Preheat oven to 350 degrees F (175 degrees C). Grease and flour an 8 inch square pan.
-# Stir the butter, sugar, eggs, and 1 teaspoon vanilla together.  
-# Mix in 1/3 cup cocoa, 1/2 cup flour, salt, and baking powder.  Just combine, don't over-mix. Spread batter into prepared pan.
-# Bake in preheated oven for 25 to 30 minutes. Do not overcook.
-# To Make Frosting: Combine 3 tablespoons butter, 3 tablespoons cocoa, 1 tablespoon honey, 1 teaspoon vanilla, and 1 cup confectioners' sugar. Frost brownies while they are still warm.
+* Set out the butter and eggs for a couple hours so they are at room temperature.
+* Preheat oven to 350 degrees F (175 degrees C). Grease and flour an 8 inch square pan.
+* Stir the butter, sugar, eggs, and 1 teaspoon vanilla together.  
+* Mix in 1/3 cup cocoa, 1/2 cup flour, salt, and baking powder.  Just combine, don't over-mix. Spread batter into prepared pan.
+* Bake in preheated oven for 25 to 30 minutes. Do not overcook.
+* To Make Frosting: Combine 3 tablespoons butter, 3 tablespoons cocoa, 1 tablespoon honey, 1 teaspoon vanilla, and 1 cup confectioners' sugar. Frost brownies while they are still warm.

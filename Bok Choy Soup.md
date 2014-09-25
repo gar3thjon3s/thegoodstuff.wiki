@@ -1,5 +1,3 @@
-# Bok Choy Soup
-
 * 4 servings
 
 this ingredient doesn't last long in the fridge, so this is a good way to cook it up and freeze it before it goes to waste.  
@@ -27,12 +25,12 @@ cook it up with or without the chicken or turkey and with whatever other good "v
 
 ##Method
 
-# Chop the onion and garlic and other vegetables.
-# Fry the onion, garlic, and any other veggies that need a pre-cook in the oil in a large soup pot.
-# Add the stock, a good pinch of salt, grind of pepper and the soy sauce.
-# Twist the leaves off the Bok Choy.
-# Rinse any dirt off the ribs and chop coarsely. Add to the soup.
-# Simmer for 10 minutes.  Add the chicken and/or rice if you are using those and any other veggies that didn't need a pre-cook.
-# Roughly chop the bok choy leaves and add to the soup.
-# Simmer for another 2 minutes.
-# Serve.
+* Chop the onion and garlic and other vegetables.
+* Fry the onion, garlic, and any other veggies that need a pre-cook in the oil in a large soup pot.
+* Add the stock, a good pinch of salt, grind of pepper and the soy sauce.
+* Twist the leaves off the Bok Choy.
+* Rinse any dirt off the ribs and chop coarsely. Add to the soup.
+* Simmer for 10 minutes.  Add the chicken and/or rice if you are using those and any other veggies that didn't need a pre-cook.
+* Roughly chop the bok choy leaves and add to the soup.
+* Simmer for another 2 minutes.
+* Serve.

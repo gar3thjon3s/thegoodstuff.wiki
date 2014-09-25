@@ -1,5 +1,3 @@
-# Wassail Punch
-
 * 1 servings
 
 Perfect for holiday parties.  Great way to get the party goin!
@@ -18,6 +16,6 @@ Perfect for holiday parties.  Great way to get the party goin!
 
 ##Method
 
-# Mix all
-# Simmer for 10 mins
-# Serve hot
+* Mix all
+* Simmer for 10 mins
+* Serve hot

@@ -1,5 +1,3 @@
-# Hoska
-
 * 12 servings
 
 from Josephine Brynda Cuba
@@ -30,17 +28,17 @@ from Josephine Brynda Cuba
 
 ##Method
 
-# scald milk
-# stir in shortening, sugar and salt
-# cool to lukewarm
-# sprinkle yeast in warm water, stir until dissolved
-# stir in lukewarm milk mixture
-# add two beaten eggs, mace, nutmeg, and 3 cups bread flour and mix until smooth
-# stir in citron, raisins and chopped almonds, then add 2.5 cups flour
-# turn out on lightly floured board, knead until smooth and elastic
-# place in greased bowl, brush with shortening, cover. let rise in a warm place free from draft, until doubled - about 1.25 hours.
-# punch down and turn out.  divide in half. divide one half into three parts, roll out into 18 inch and braid.  form a circle or a long row on a baking sheet, brush top with melted butter.
-# divide 2/3 of remaining dough into thirds and braid it.  place this smaller braid on top of the first braid.  brush with remaining butter.  
-# take the last bit of dough and braid it.  place on top.  let rise until doubled - about 1 hour.  
-# brush with egg and water, decorate with blanched almonds.
-# bake at 375 for about 45 minutes
+* scald milk
+* stir in shortening, sugar and salt
+* cool to lukewarm
+* sprinkle yeast in warm water, stir until dissolved
+* stir in lukewarm milk mixture
+* add two beaten eggs, mace, nutmeg, and 3 cups bread flour and mix until smooth
+* stir in citron, raisins and chopped almonds, then add 2.5 cups flour
+* turn out on lightly floured board, knead until smooth and elastic
+* place in greased bowl, brush with shortening, cover. let rise in a warm place free from draft, until doubled - about 1.25 hours.
+* punch down and turn out.  divide in half. divide one half into three parts, roll out into 18 inch and braid.  form a circle or a long row on a baking sheet, brush top with melted butter.
+* divide 2/3 of remaining dough into thirds and braid it.  place this smaller braid on top of the first braid.  brush with remaining butter.  
+* take the last bit of dough and braid it.  place on top.  let rise until doubled - about 1 hour.  
+* brush with egg and water, decorate with blanched almonds.
+* bake at 375 for about 45 minutes

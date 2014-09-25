@@ -1,5 +1,3 @@
-# Honey Balsamic Vinaigrette
-
 * 8 servings
 
 lovely on summer salads
@@ -12,4 +10,4 @@ lovely on summer salads
 
 ##Method
 
-# Stir the balsamic vinegar and honey together in a bowl; slowly stream the olive oil into the mixture while whisking continuously. Season with salt and pepper. 
+* Stir the balsamic vinegar and honey together in a bowl; slowly stream the olive oil into the mixture while whisking continuously. Season with salt and pepper. 

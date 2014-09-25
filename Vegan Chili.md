@@ -1,5 +1,3 @@
-# Vegan Chili
-
 * 6 servings
 
 adapted from Cowboy Rocco and mixed with the BBC Chili con Carne recipe
@@ -28,7 +26,7 @@ adapted from Cowboy Rocco and mixed with the BBC Chili con Carne recipe
 
 ##Method
 
-# Soak and cook the beans per the instructions.
-# In a large stock pot, heat the oil and add the onions, carrots, celery and peppers with the chili, paprika, cumin and sugar and fry very gently for 8-10 minutes until deep golden, caramelised, and everything is soft.  At the very end add the garlic and cook it a few minutes.
-# Add the tomatoes, stock/water, corn and cooked beans. Bring to the boil, reduce the heat and simmer, uncovered, on the lowest setting for 30 minutes or a couple hours.
-# Stir in lime juice and cilantro just before serving. 
+* Soak and cook the beans per the instructions.
+* In a large stock pot, heat the oil and add the onions, carrots, celery and peppers with the chili, paprika, cumin and sugar and fry very gently for 8-10 minutes until deep golden, caramelised, and everything is soft.  At the very end add the garlic and cook it a few minutes.
+* Add the tomatoes, stock/water, corn and cooked beans. Bring to the boil, reduce the heat and simmer, uncovered, on the lowest setting for 30 minutes or a couple hours.
+* Stir in lime juice and cilantro just before serving. 

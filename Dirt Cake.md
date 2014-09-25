@@ -1,5 +1,3 @@
-# Dirt Cake
-
 * 20 servings
 
 Get creative with presentation and this can be a fun treat for kids
@@ -19,9 +17,9 @@ Get creative with presentation and this can be a fun treat for kids
 
 ##Method
 
-# Crush the cookies
-# Cream together butter, cream cheese until smooth and then mix in powdered sugar
-# In a separate bowl, cream together milk and pudding mix and vanilla and fold in cool whip
-# Fold the two mixtures together
-# Assemble in 9  by 13 inch dish with alternating layers of cookies and cream mixtures - begin and end with cookies (if you use a smaller dish, you can add more alternating layers.)
-# Freeze or refrigerate and serve frozen or chilled
+* Crush the cookies
+* Cream together butter, cream cheese until smooth and then mix in powdered sugar
+* In a separate bowl, cream together milk and pudding mix and vanilla and fold in cool whip
+* Fold the two mixtures together
+* Assemble in 9  by 13 inch dish with alternating layers of cookies and cream mixtures - begin and end with cookies (if you use a smaller dish, you can add more alternating layers.)
+* Freeze or refrigerate and serve frozen or chilled

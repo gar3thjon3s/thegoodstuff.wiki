@@ -1,5 +1,3 @@
-# Meatloaf Minis - Sweet & Tangy
-
 * 280 calories per serving
 * 4 servings
 
@@ -30,8 +28,8 @@ Topping Recipe
 
 ##Method
 
-# Preheat oven to 350 degrees F (175 degrees C).
-# MINI - In a large bowl, combine the egg, milk, cheese, oats and salt. Add the ground beef, mixing well, and form this mixture into four miniature meatloaves. Place these in a glass baking dish.
-# BIG DADDY - In a large bowl, combine the egg, oats and salt.  Add the meats, mix well and put it into a glass loaf pan.
-# In a separate small bowl, combine the ketchup, brown sugar and mustard. Stir thoroughly and spread over each meatloaf.
-# Bake, uncovered, at 350 degrees F (175 degrees C) for 45 minutes for the minis or 90 minutes for the big daddy.
+* Preheat oven to 350 degrees F (175 degrees C).
+* MINI - In a large bowl, combine the egg, milk, cheese, oats and salt. Add the ground beef, mixing well, and form this mixture into four miniature meatloaves. Place these in a glass baking dish.
+* BIG DADDY - In a large bowl, combine the egg, oats and salt.  Add the meats, mix well and put it into a glass loaf pan.
+* In a separate small bowl, combine the ketchup, brown sugar and mustard. Stir thoroughly and spread over each meatloaf.
+* Bake, uncovered, at 350 degrees F (175 degrees C) for 45 minutes for the minis or 90 minutes for the big daddy.

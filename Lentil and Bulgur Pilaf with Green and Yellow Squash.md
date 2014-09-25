@@ -1,5 +1,3 @@
-# Lentil and Bulgur Pilaf with Green and Yellow Squash
-
 * 6 servings
 
 Doesn't look appetizing, but tastes nice
@@ -24,6 +22,6 @@ Doesn't look appetizing, but tastes nice
 
 ##Method
 
-# Combine broth, lentils, onion, salt, allspice and pepper in a 3 qt saucepan.  Bring to boil over medium heat.  Reduce heat to low, cover, and cook for 20 minutes.
-# Add bulger and cook until the lentils and bulger are tender and the liquid is absorbed, 15-20 minutes more.  Remove from heat, and stir in lemon juice.
-# Heat oil in a large skillet over medium heat.  Add zucchini, squash, garlic, and lemon zest. Saute for 5 minutes.  Stir in parsley and cilantro (or dill).  Season with pepper.  Stir into the pilaf.  Serve hot. 
+* Combine broth, lentils, onion, salt, allspice and pepper in a 3 qt saucepan.  Bring to boil over medium heat.  Reduce heat to low, cover, and cook for 20 minutes.
+* Add bulger and cook until the lentils and bulger are tender and the liquid is absorbed, 15-20 minutes more.  Remove from heat, and stir in lemon juice.
+* Heat oil in a large skillet over medium heat.  Add zucchini, squash, garlic, and lemon zest. Saute for 5 minutes.  Stir in parsley and cilantro (or dill).  Season with pepper.  Stir into the pilaf.  Serve hot. 

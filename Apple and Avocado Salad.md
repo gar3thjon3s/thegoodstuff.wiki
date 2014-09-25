@@ -1,5 +1,3 @@
-# Apple and Avocado Salad
-
 * 2 servings
 
 what to eat when you don't like avocados :)
@@ -14,5 +12,5 @@ what to eat when you don't like avocados :)
 
 ##Method
 
-# combine the ingredients and gently fold to coat the fruit in the honey
-# probably doesn't keep well, so eat it all up 
+* combine the ingredients and gently fold to coat the fruit in the honey
+* probably doesn't keep well, so eat it all up 

@@ -1,5 +1,3 @@
-# Autumn Tea
-
 * 3 servings
 
 Perfect flavors for the fall season.  Can serve warm or cold.
@@ -16,8 +14,8 @@ Perfect flavors for the fall season.  Can serve warm or cold.
 
 ##Method
 
-# Combine tea and water, cover, and steep for 8 minutes
-# Discard the tea bags
-# Stir the sugar into the warm tea until it dissolves
-# Add the remaining ingredients
-# Serve warm or over ice
+* Combine tea and water, cover, and steep for 8 minutes
+* Discard the tea bags
+* Stir the sugar into the warm tea until it dissolves
+* Add the remaining ingredients
+* Serve warm or over ice

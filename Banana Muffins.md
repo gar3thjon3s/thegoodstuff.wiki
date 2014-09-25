@@ -1,5 +1,3 @@
-# Banana Muffins
-
 * 18 servings
 
 with chocolate chips and walnuts
@@ -21,6 +19,6 @@ with chocolate chips and walnuts
 
 ##Method
 
-# Preheat oven to 350 degrees
-# In a large bowl, combine egg, oil, yogurt, and vanilla.  Stir in dry ingredients, just until moistened.
-# Fill muffin cups 2/3 full.  Bake at 350 for 22 minutes or until a toothpick comes out clean
+* Preheat oven to 350 degrees
+* In a large bowl, combine egg, oil, yogurt, and vanilla.  Stir in dry ingredients, just until moistened.
+* Fill muffin cups 2/3 full.  Bake at 350 for 22 minutes or until a toothpick comes out clean

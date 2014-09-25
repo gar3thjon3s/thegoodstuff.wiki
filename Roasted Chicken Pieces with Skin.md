@@ -1,5 +1,3 @@
-# Roasted Chicken Pieces with Skin
-
 * 3 servings
 
 Crunchy skin is the best
@@ -12,7 +10,7 @@ Crunchy skin is the best
 
 ##Method
 
-# Preheat oven to 400
-# line the bottom of a broiler pan with foil
-# Put the chicken (meat side up) on the pan, add salt, pepper, and belize spice
-# Bake for an hour
+* Preheat oven to 400
+* line the bottom of a broiler pan with foil
+* Put the chicken (meat side up) on the pan, add salt, pepper, and belize spice
+* Bake for an hour

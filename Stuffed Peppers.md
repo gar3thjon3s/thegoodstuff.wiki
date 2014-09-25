@@ -1,5 +1,3 @@
-# Stuffed Peppers
-
 * 300 calories per serving
 * 4 servings
 
@@ -23,8 +21,8 @@ lovely
 
 ##Method
 
-# In a medium saucepan, bring water to a boil. Add rice and stir. Reduce heat, cover and simmer for 20 minutes.
-# Preheat oven to 350 degrees F (175 degrees C).
-# In a large saucepan over medium heat, brown the ground beef; onion and mushrooms. Return to heat and mix in cooked rice, garlic powder, salt and pepper and spices. Pour in tomato sauce and mix thoroughly. Let simmer for about 10 minutes. Remove from heat.
-# Spoon the meat mixture onto each half of the green peppers. Bake in the preheated oven for 45 minutes or until mixture begins to turn golden brown.  Cover after 20 minutes or so.
-# Sprinkle mozzarella cheese over the top of each stuffed pepper. Return to the oven and bake until cheese is lightly browned, about 5 to 10 minutes.
+* In a medium saucepan, bring water to a boil. Add rice and stir. Reduce heat, cover and simmer for 20 minutes.
+* Preheat oven to 350 degrees F (175 degrees C).
+* In a large saucepan over medium heat, brown the ground beef; onion and mushrooms. Return to heat and mix in cooked rice, garlic powder, salt and pepper and spices. Pour in tomato sauce and mix thoroughly. Let simmer for about 10 minutes. Remove from heat.
+* Spoon the meat mixture onto each half of the green peppers. Bake in the preheated oven for 45 minutes or until mixture begins to turn golden brown.  Cover after 20 minutes or so.
+* Sprinkle mozzarella cheese over the top of each stuffed pepper. Return to the oven and bake until cheese is lightly browned, about 5 to 10 minutes.

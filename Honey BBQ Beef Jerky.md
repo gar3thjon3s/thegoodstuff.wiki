@@ -1,5 +1,3 @@
-# Honey BBQ Beef Jerky
-
 * 100 calories per serving
 * 20 servings
 

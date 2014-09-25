@@ -1,5 +1,3 @@
-# Oatmeal Cookies
-
 * 3 servings
 
 mmmm....
@@ -17,10 +15,10 @@ mmmm....
 
 ##Method
 
-# Cream sugar and butter
-# Beat in egg and vanilla
-# Beat in flour and baking soda on low speed
-# Stir in oats and candy
-# Drop teaspoons of batter on to cookie sheet
-# Bake at 375 degrees for 8-10 minutes until edges are light brown
-# Cool 1 minute and transfer to wire rack
+* Cream sugar and butter
+* Beat in egg and vanilla
+* Beat in flour and baking soda on low speed
+* Stir in oats and candy
+* Drop teaspoons of batter on to cookie sheet
+* Bake at 375 degrees for 8-10 minutes until edges are light brown
+* Cool 1 minute and transfer to wire rack

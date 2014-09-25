@@ -1,5 +1,3 @@
-# Hamburgers
-
 * 9 servings
 
 from Amy
@@ -19,7 +17,7 @@ from Amy
 
 ##Method
 
-# mix cheese, onion, egg, ketchup, worce sauce, salt and pepper
-# crumble in the ground beef and mix by hand
-# form into 9 patties
-# grill, melt slices of cheddar on them if you like, and serve on buns
+* mix cheese, onion, egg, ketchup, worce sauce, salt and pepper
+* crumble in the ground beef and mix by hand
+* form into 9 patties
+* grill, melt slices of cheddar on them if you like, and serve on buns

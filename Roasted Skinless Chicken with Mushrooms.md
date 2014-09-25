@@ -1,5 +1,3 @@
-# Roasted Skinless Chicken with Mushrooms
-
 * 2 servings
 
 So good
@@ -12,9 +10,9 @@ So good
 
 ##Method
 
-# preheat oven to 450
-# pull skin off chicken. Rinse and pat dry. 
-# put all ingredients in stone and stir them to coat
-# cook with meaty side down 20 minutes
-# cook with meaty side up 15 minutes and turn mushrooms
-# take out the mushrooms and cook chicken 10 more minutes until 160 and juices clear
+* preheat oven to 450
+* pull skin off chicken. Rinse and pat dry. 
+* put all ingredients in stone and stir them to coat
+* cook with meaty side down 20 minutes
+* cook with meaty side up 15 minutes and turn mushrooms
+* take out the mushrooms and cook chicken 10 more minutes until 160 and juices clear

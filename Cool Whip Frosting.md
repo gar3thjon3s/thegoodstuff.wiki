@@ -1,5 +1,3 @@
-# Cool Whip Frosting
-
 * 8 servings
 
 Easy way to make flavored icing
@@ -12,6 +10,6 @@ Easy way to make flavored icing
 
 ##Method
 
-# Beat milk and pudding mix for at least 2 minutes with whisk until smooth
-# Fold in whipped topping
-# Spread over cake at once
+* Beat milk and pudding mix for at least 2 minutes with whisk until smooth
+* Fold in whipped topping
+* Spread over cake at once

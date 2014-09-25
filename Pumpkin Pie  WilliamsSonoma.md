@@ -1,5 +1,3 @@
-# Pumpkin Pie - Williams-Sonoma
-
 * 8 servings
 
 Traditional Thanksgiving dessert
@@ -23,11 +21,11 @@ Traditional Thanksgiving dessert
 
 ##Method
 
-# Preheat oven to 375 degrees
-# In bowl, whisk together brown sugar, cornstarch, salt and spices
-# Add pumpkin eggs, cream and milk; whisk to combine
-# Pour filling into pre-baked deep-dish pie crust
-# Bake until center is set, 60-65 minutes; covering edges of crust with foil after 30 minutes if it browns too quickly
-# Transfer pie to wire rack; let cool completely, at least 2 hours, before serving
-# Keep refrigerated
-# Serve with a hefty dollop of whipped cream (foo foo or cool whip)
+* Preheat oven to 375 degrees
+* In bowl, whisk together brown sugar, cornstarch, salt and spices
+* Add pumpkin eggs, cream and milk; whisk to combine
+* Pour filling into pre-baked deep-dish pie crust
+* Bake until center is set, 60-65 minutes; covering edges of crust with foil after 30 minutes if it browns too quickly
+* Transfer pie to wire rack; let cool completely, at least 2 hours, before serving
+* Keep refrigerated
+* Serve with a hefty dollop of whipped cream (foo foo or cool whip)

@@ -1,5 +1,3 @@
-# Shampoo and Conditioner
-
 * 8 servings
 
 from how to go 'poo free
@@ -12,9 +10,9 @@ from how to go 'poo free
 ##Method
 
 SHAMPOO
-# You can put this mix in a recycled shampoo bottle or spray bottle, and apply to your hair with warm water. The mix should not feel gritty, and should be a liquid. 
-# Spray or pour the mixture onto your hair and work it in. Let it sit about a minute, and then rinse. 
+* You can put this mix in a recycled shampoo bottle or spray bottle, and apply to your hair with warm water. The mix should not feel gritty, and should be a liquid. 
+* Spray or pour the mixture onto your hair and work it in. Let it sit about a minute, and then rinse. 
 
 CONDITIONER
-# You can put this mix in a recycled shampoo bottle or spray bottle.
-# Apply to wet hair, massage into scalp and rinse off with cold water. Please note, you don't always have to apply a rinse with every wash! 
+* You can put this mix in a recycled shampoo bottle or spray bottle.
+* Apply to wet hair, massage into scalp and rinse off with cold water. Please note, you don't always have to apply a rinse with every wash! 

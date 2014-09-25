@@ -1,5 +1,3 @@
-# Chicken Enchiladas
-
 * 4 servings
 
 spicy goodness
@@ -21,9 +19,9 @@ spicy goodness
 
 ##Method
 
-# boil the chicken in the stock with the garlic and jalapeno for about 15 minutes or until cooked.
-# preheat the oven to 425
-# remove the chicken and jalapenos from the broth and shred in a bowl.  add the salsa, most of the green chiles (as much as you want), and most of the black olives, and some sour cream, some cheese and cilantro.
-# spoon the mixture into the tortilla, roll it up, place it seam side down in a large glass baking dish.  repeat until the dish is full, the mixture is gone, or you run out of tortillas.
-# pour the enchilada sauce over the top, covering all the tortillas.  sprinkle leftover cheese and olives on top.
-# bake for 15 to 20 minutes until bubbly.  serve with a dollop of sour cream.
+* boil the chicken in the stock with the garlic and jalapeno for about 15 minutes or until cooked.
+* preheat the oven to 425
+* remove the chicken and jalapenos from the broth and shred in a bowl.  add the salsa, most of the green chiles (as much as you want), and most of the black olives, and some sour cream, some cheese and cilantro.
+* spoon the mixture into the tortilla, roll it up, place it seam side down in a large glass baking dish.  repeat until the dish is full, the mixture is gone, or you run out of tortillas.
+* pour the enchilada sauce over the top, covering all the tortillas.  sprinkle leftover cheese and olives on top.
+* bake for 15 to 20 minutes until bubbly.  serve with a dollop of sour cream.

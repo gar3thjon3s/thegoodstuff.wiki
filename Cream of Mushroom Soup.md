@@ -1,5 +1,3 @@
-# Cream of Mushroom Soup
-
 * 4 servings
 
 better than canned

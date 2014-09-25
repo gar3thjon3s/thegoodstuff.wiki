@@ -1,5 +1,3 @@
-# Spanish Rice
-
 * 6 servings
 
 for taco night...
@@ -18,6 +16,6 @@ for taco night...
 
 ##Method
 
-# heat the oil over medium heat
-# add the onion, peppers, dry rice and taco spice and brown it up a bit
-# add the rest of the ingredients, bring to a boil, cover and reduce heat to low and cook for 20 minutes (or whatever rice instructions say to do)
+* heat the oil over medium heat
+* add the onion, peppers, dry rice and taco spice and brown it up a bit
+* add the rest of the ingredients, bring to a boil, cover and reduce heat to low and cook for 20 minutes (or whatever rice instructions say to do)

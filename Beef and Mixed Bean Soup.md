@@ -1,5 +1,3 @@
-# Beef and Mixed Bean Soup
-
 * 12 servings
 
 makes a TON
@@ -19,11 +17,11 @@ makes a TON
 
 ##Method
 
-# Rinse and sort beans. Place beans in a large pot; add water to cover by 2 in. Bring to a boil; boil for 2 minutes. Remove from the heat; cover and let stand for 1 to 4 hours or until beans are softened.
-# Put the stew meat in the oven at 350 degrees for an hour.
-# Cut the meat into small bite sized bits after it's cooked.
-# Drain and rinse the beans, discarding liquid. 
-# Add water and beef to the beans; bring to a boil. Cover and simmer for 30 minutes.
-# Add remaining ingredients; bring to a boil. 
-# Reduce heat; cover and simmer for 1-1/2 to 2 hours or until beans are tender.
-# Gaz liked it with hot sauce in it, but I preferred it without.
+* Rinse and sort beans. Place beans in a large pot; add water to cover by 2 in. Bring to a boil; boil for 2 minutes. Remove from the heat; cover and let stand for 1 to 4 hours or until beans are softened.
+* Put the stew meat in the oven at 350 degrees for an hour.
+* Cut the meat into small bite sized bits after it's cooked.
+* Drain and rinse the beans, discarding liquid. 
+* Add water and beef to the beans; bring to a boil. Cover and simmer for 30 minutes.
+* Add remaining ingredients; bring to a boil. 
+* Reduce heat; cover and simmer for 1-1/2 to 2 hours or until beans are tender.
+* Gaz liked it with hot sauce in it, but I preferred it without.

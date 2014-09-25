@@ -1,5 +1,3 @@
-# Goulash
-
 * 350 calories per serving
 * 6 servings
 
@@ -24,8 +22,8 @@ Gaz approves of this one.  Can make veggie or non.  Serve over white or brown ri
 
 ##Method
 
-# Place the beef in a glass dish, covered, in a 300 degree oven for about 45 minutes to an hour to slowly cook it so it's tender.
-# Heat oil in a large skillet over medium-low heat, add meat (including juices), mushrooms, peppers, garlic and onion.  Cook for about 10 minutes, stirring occasionally.  Add salt part way through cooking.
-# Add zucchini, tomatoes, paprika, basil, and pepper.  Simmer over medium heat for about 20 minutes, stirring occasionally.  Be generous and creative with spices because those listed in the ingredients aren't enough.  Maybe include some thyme or ground caraway seeds or some cayenne pepper or something with a little kick.
-# Prepare rice according to instructions
-# Serve over rice
+* Place the beef in a glass dish, covered, in a 300 degree oven for about 45 minutes to an hour to slowly cook it so it's tender.
+* Heat oil in a large skillet over medium-low heat, add meat (including juices), mushrooms, peppers, garlic and onion.  Cook for about 10 minutes, stirring occasionally.  Add salt part way through cooking.
+* Add zucchini, tomatoes, paprika, basil, and pepper.  Simmer over medium heat for about 20 minutes, stirring occasionally.  Be generous and creative with spices because those listed in the ingredients aren't enough.  Maybe include some thyme or ground caraway seeds or some cayenne pepper or something with a little kick.
+* Prepare rice according to instructions
+* Serve over rice

@@ -1,5 +1,3 @@
-# Chicken n rice
-
 * 4 servings
 
 South St Louis recipe from mom
@@ -16,6 +14,6 @@ South St Louis recipe from mom
 
 ##Method
 
-# cook the rice in the broth with the spices. Caraway seed has strong flavor so don't use too much
-# add the chicken and peas and heat through
-# gaz likes it with hot sauce
+* cook the rice in the broth with the spices. Caraway seed has strong flavor so don't use too much
+* add the chicken and peas and heat through
+* gaz likes it with hot sauce

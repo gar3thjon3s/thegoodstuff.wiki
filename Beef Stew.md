@@ -1,5 +1,3 @@
-# Beef Stew
-
 * 10 servings
 
 Excellent
@@ -32,10 +30,10 @@ Excellent
 
 ##Method
 
-# In a large pot, heat oil over medium heat
-# Combine flour, garlic and pepper and lightly coat the meat
-# Cook the meat over medium heat until brown
-# Add the red wine
-# Dissolve the bouillon in boiling water
-# Add the bouillon, rosemary, parsley, and pepper to the pot.  Bring to a boil, reduce heat, cover and simmer 1 hour
-# Stir potatoes, carrots, celery, onion, mushrooms into the pot.  Dissolve cornstarch in 2 t cold water and stir into stew.  Cover and simmer 1 hour more.
+* In a large pot, heat oil over medium heat
+* Combine flour, garlic and pepper and lightly coat the meat
+* Cook the meat over medium heat until brown
+* Add the red wine
+* Dissolve the bouillon in boiling water
+* Add the bouillon, rosemary, parsley, and pepper to the pot.  Bring to a boil, reduce heat, cover and simmer 1 hour
+* Stir potatoes, carrots, celery, onion, mushrooms into the pot.  Dissolve cornstarch in 2 t cold water and stir into stew.  Cover and simmer 1 hour more.

@@ -1,5 +1,3 @@
-# Ooey Gooey Butter Cake
-
 * 12 servings
 
 A St. Louis favorite
@@ -16,10 +14,10 @@ A St. Louis favorite
 
 ##Method
 
-# Mix the butter, eggs, and cake mix together to make moist crumbs
-# Pat the mixture evenly over the bottom of a lightly greased 9 by 12 inch pan
-# Combine the cream cheese, sugar, and vanilla in a bowl and beat until smooth
-# Pour over the crumb mixture.
-# Bake at 350 for 30-35 minutes
-# Cool and cut into squares for serving.  Dust with powdered sugar.
-# Keep refrigerated.
+* Mix the butter, eggs, and cake mix together to make moist crumbs
+* Pat the mixture evenly over the bottom of a lightly greased 9 by 12 inch pan
+* Combine the cream cheese, sugar, and vanilla in a bowl and beat until smooth
+* Pour over the crumb mixture.
+* Bake at 350 for 30-35 minutes
+* Cool and cut into squares for serving.  Dust with powdered sugar.
+* Keep refrigerated.

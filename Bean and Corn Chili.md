@@ -1,5 +1,3 @@
-# Bean and Corn Chili
-
 * 368 calories per serving
 * 8 servings
 
@@ -21,5 +19,5 @@ Almost as simple to prepare as chili from a can, but tastes much better!
 
 ##Method
 
-# In a large pot over medium-high heat, cook ground beef and onion until evenly browned, stirring frequently to crumble. Drain grease. 
-# Pour in the hominy, stewed tomatoes, corn, kidney beans, ranch-style beans, and green chilies. Cover, and cook over medium heat for 1 hour, stirring occasionally.
+* In a large pot over medium-high heat, cook ground beef and onion until evenly browned, stirring frequently to crumble. Drain grease. 
+* Pour in the hominy, stewed tomatoes, corn, kidney beans, ranch-style beans, and green chilies. Cover, and cook over medium heat for 1 hour, stirring occasionally.

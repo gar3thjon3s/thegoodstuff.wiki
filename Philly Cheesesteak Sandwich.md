@@ -1,5 +1,3 @@
-# Philly Cheesesteak Sandwich
-
 * 4 servings
 
 Big willie style
@@ -15,5 +13,5 @@ Big willie style
 
 ##Method
 
-# Cook green peppers, beef, onion, and mushrooms
-# Serve on kaiser roll with provelone cheese
+* Cook green peppers, beef, onion, and mushrooms
+* Serve on kaiser roll with provelone cheese

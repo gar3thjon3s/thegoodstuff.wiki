@@ -1,5 +1,3 @@
-# Carrot Bisque
-
 * 75 calories per serving
 * 7 servings
 
@@ -21,11 +19,11 @@ spicy and sweet and very low calorie
 
 ##Method
 
-# Heat oil in a saucepan over medium heat. Add onion and a pinch of salt, saute 5 min until onion is soft. 
-# Stir in ginger, cook 1-2 min. 
-# Add curry powder, cayenne and 1/4 cup water. 
-# Cook 1-2 min, stirring to coat onion & ginger with curry mixture.
-# Add carrots, banana, 1 tsp salt and 4 cups water and bring to a boil. 
-# Reduce heat to medium low and simmer, uncovered for 25 min or until carrots are soft enough to be pierced with a fork.
-# Puree soup using an immersion blender or in batches using a regular blender. 
-# Return soup to pot and stir in coconut milk and lime juice.
+* Heat oil in a saucepan over medium heat. Add onion and a pinch of salt, saute 5 min until onion is soft. 
+* Stir in ginger, cook 1-2 min. 
+* Add curry powder, cayenne and 1/4 cup water. 
+* Cook 1-2 min, stirring to coat onion & ginger with curry mixture.
+* Add carrots, banana, 1 tsp salt and 4 cups water and bring to a boil. 
+* Reduce heat to medium low and simmer, uncovered for 25 min or until carrots are soft enough to be pierced with a fork.
+* Puree soup using an immersion blender or in batches using a regular blender. 
+* Return soup to pot and stir in coconut milk and lime juice.

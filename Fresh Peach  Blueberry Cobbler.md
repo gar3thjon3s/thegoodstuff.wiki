@@ -1,5 +1,3 @@
-# Fresh Peach & Blueberry Cobbler
-
 * 9 servings
 
 from Jane Cuba
@@ -17,9 +15,9 @@ from Jane Cuba
 
 ##Method
 
-# preheat oven to 375
-# grease 8 or 9 inch glass dish
-# mix the fruit and flour and place in bottom of dish
-# mix the sugar, oats, butter and cinnamon and sprinkle over fruit
-# bake 30-35 minutes until bubbling around the edges
-# serve with ice cream
+* preheat oven to 375
+* grease 8 or 9 inch glass dish
+* mix the fruit and flour and place in bottom of dish
+* mix the sugar, oats, butter and cinnamon and sprinkle over fruit
+* bake 30-35 minutes until bubbling around the edges
+* serve with ice cream

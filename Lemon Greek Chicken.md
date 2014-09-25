@@ -1,5 +1,3 @@
-# Lemon Greek Chicken
-
 * 550 calories per serving
 * 4 servings
 
@@ -22,9 +20,9 @@ A hearty one-dish meal tastes like it's straight from the Mediterranean.
 
 ##Method
 
-# Preheat oven to 400 degrees 
-# Combine lemon zest, juice, oil, garlic, oregano, salt, and black pepper
-# Cut potatoes into wedges, place in 9 by 13 inch baking pan
-# Add pepper, onion, mushrooms and half of the lemon mixture.  Toss to coat
-# Place chicken on top of vegetables; brush with remaining lemon mixture
-# Bake 1 hour or until chicken is no longer pink, brushing chicken and vegetables with pan juices after 30 minutes
+* Preheat oven to 400 degrees 
+* Combine lemon zest, juice, oil, garlic, oregano, salt, and black pepper
+* Cut potatoes into wedges, place in 9 by 13 inch baking pan
+* Add pepper, onion, mushrooms and half of the lemon mixture.  Toss to coat
+* Place chicken on top of vegetables; brush with remaining lemon mixture
+* Bake 1 hour or until chicken is no longer pink, brushing chicken and vegetables with pan juices after 30 minutes

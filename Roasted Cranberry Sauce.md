@@ -1,5 +1,3 @@
-# Roasted Cranberry Sauce
-
 * 6 servings
 
 Easier than boiling it.  Gaz really liked it.
@@ -13,4 +11,4 @@ Easier than boiling it.  Gaz really liked it.
 
 ##Method
 
-# Combine everything, in a 9 x 12 baking dish.  Roast at 400 degrees for 20 minutes.  Give it a stir and cook it for 10 more minutes.
+* Combine everything, in a 9 x 12 baking dish.  Roast at 400 degrees for 20 minutes.  Give it a stir and cook it for 10 more minutes.

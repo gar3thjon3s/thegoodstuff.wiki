@@ -1,5 +1,3 @@
-# Vegetarian Peanut Pasta
-
 * 339 calories per serving
 * 5 servings
 
@@ -19,5 +17,5 @@ Quick and tasty
 
 ##Method
 
-# Combine first 6 ingredients in a small saucepan.  Cook over medium heat until mixture begins to boil, stirring often; remove from heat, and set sauce aside.
-# While sauce cooks, cook pasta according to package directions, omitting salt and fat; add snow peas to pasta in last 3 minutes of cooking time.  Drain and place in a large serving bowl.  Add carrot and sauce, tossing to coat.
+* Combine first 6 ingredients in a small saucepan.  Cook over medium heat until mixture begins to boil, stirring often; remove from heat, and set sauce aside.
+* While sauce cooks, cook pasta according to package directions, omitting salt and fat; add snow peas to pasta in last 3 minutes of cooking time.  Drain and place in a large serving bowl.  Add carrot and sauce, tossing to coat.

@@ -1,5 +1,3 @@
-# French Onion Soup
-
 * 325 calories per serving
 * 6 servings
 
@@ -22,10 +20,10 @@ French bread, cut into 1 inch slices, 1 or 2 slices per bowl
 
 ##Method
 
-# Melt the butter in a large pot over low heat. Add the onions; cook, stirring occasionally for at least 1 1/2 hours.
-# When the onions are ready, add the pepper, salt, paprika and flour. Stir over low heat for 10 minutes. 
-# Pour in the beef broth and white wine. Simmer for 2 hours over low heat. Dilute with water as you go and taste along the way.
-# Taste, and adjust salt if needed.
-# Preheat your oven's broiler.  Toast one side of the French bread lightly.
-# Ladle the soup into oven-proof bowls, and place them on a baking sheet. Float a slice of French bread in each bowl (toasted side down), and top with some Swiss cheese. 
-# Broil until cheese is browned and bubbly. Serve immediately.
+* Melt the butter in a large pot over low heat. Add the onions; cook, stirring occasionally for at least 1 1/2 hours.
+* When the onions are ready, add the pepper, salt, paprika and flour. Stir over low heat for 10 minutes. 
+* Pour in the beef broth and white wine. Simmer for 2 hours over low heat. Dilute with water as you go and taste along the way.
+* Taste, and adjust salt if needed.
+* Preheat your oven's broiler.  Toast one side of the French bread lightly.
+* Ladle the soup into oven-proof bowls, and place them on a baking sheet. Float a slice of French bread in each bowl (toasted side down), and top with some Swiss cheese. 
+* Broil until cheese is browned and bubbly. Serve immediately.

@@ -1,5 +1,3 @@
-# Chilli con Carne
-
 * 513 calories per serving
 * 6 servings
 
@@ -25,7 +23,7 @@ Serve over white rice and maybe sprinkle the top with some cheese.
 
 ##Method
 
-# If you're using dried beans, put them in a bowl, cover with plenty of cold water and leave them to soak for at least 8 hours, or overnight. 
-# Drain the beans, tip into a pan and cover with fresh water. Bring to a boil and boil rapidly for 10 minutes. Drain and reserve.  
-# Brown the meat until well browned. Drain with a slotted spoon and set aside. 
-# Add the onions to the pan with the chilli, paprika, cumin and sugar and fry very gently for 8-10 minutes until deep golden and caramelised. Return the meat to the pan with the garlic, tomatoes, stock and red kidney beans. Bring to the boil, reduce the heat and simmer, uncovered, on the lowest setting for 1¼-1½ hours. Check the seasoning and serve with spoonfuls of soured cream or crème fraîche, and plenty of coriander.
+* If you're using dried beans, put them in a bowl, cover with plenty of cold water and leave them to soak for at least 8 hours, or overnight. 
+* Drain the beans, tip into a pan and cover with fresh water. Bring to a boil and boil rapidly for 10 minutes. Drain and reserve.  
+* Brown the meat until well browned. Drain with a slotted spoon and set aside. 
+* Add the onions to the pan with the chilli, paprika, cumin and sugar and fry very gently for 8-10 minutes until deep golden and caramelised. Return the meat to the pan with the garlic, tomatoes, stock and red kidney beans. Bring to the boil, reduce the heat and simmer, uncovered, on the lowest setting for 1¼-1½ hours. Check the seasoning and serve with spoonfuls of soured cream or crème fraîche, and plenty of coriander.

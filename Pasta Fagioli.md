@@ -1,5 +1,3 @@
-# Pasta Fagioli
-
 * 350 calories per serving
 * 8 servings
 
@@ -27,9 +25,9 @@ Serve with a salad and garlic bread.
 
 ##Method
 
-# In a large pot over medium heat, cook onion (and celery) in olive oil until translucent.  Stir in garlic and cook until tender.  
-# Reduce heat and stir in everything but the pasta and cheese.  Cover and simmer for an hour.
-# Cook the pasta according to package instructions (or toss into the other pot and cook for the last 20 minutes or so)
-# Serve pasta, with sauce, covered with cheese.
+* In a large pot over medium heat, cook onion (and celery) in olive oil until translucent.  Stir in garlic and cook until tender.  
+* Reduce heat and stir in everything but the pasta and cheese.  Cover and simmer for an hour.
+* Cook the pasta according to package instructions (or toss into the other pot and cook for the last 20 minutes or so)
+* Serve pasta, with sauce, covered with cheese.
 
 Note the calorie assumes you have 12 oz pasta

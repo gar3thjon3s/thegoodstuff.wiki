@@ -1,5 +1,3 @@
-# Vegetable Beef Soup
-
 * 250 calories per serving
 * 6 servings
 
@@ -24,6 +22,6 @@ Tastes just like cambell's, but it's homemade.  Can add barley or rice if you li
 
 ##Method
 
-# Cook the meat in a 300 degree oven in a covered glass dish for 45 minutes to an hour.  Cut into small chunks.
-# In a Dutch oven large pot, combine the broth, Worcestershire sauce, mustard, salt and pepper. Stir in potatoes, carrots, and meat (no juices). Bring to a boil. Reduce heat; cover and simmer for 10 minutes or until carrots are crisp-tender.
-# Stir in the remaining ingredients. Return to a boil. Reduce heat; simmer, uncovered, for 5 to 25 minutes or until the vegetables are tender and the meat is cooked through and not super chewy.
+* Cook the meat in a 300 degree oven in a covered glass dish for 45 minutes to an hour.  Cut into small chunks.
+* In a Dutch oven large pot, combine the broth, Worcestershire sauce, mustard, salt and pepper. Stir in potatoes, carrots, and meat (no juices). Bring to a boil. Reduce heat; cover and simmer for 10 minutes or until carrots are crisp-tender.
+* Stir in the remaining ingredients. Return to a boil. Reduce heat; simmer, uncovered, for 5 to 25 minutes or until the vegetables are tender and the meat is cooked through and not super chewy.

@@ -1,5 +1,3 @@
-# Paleo - Ground Turkey Dinner
-
 * 4 servings
 
 good
@@ -17,5 +15,5 @@ good
 
 ##Method
 
-# Preheat oven to 400.  Roast large chunks of sweet potato for an hour.
-# Cook the onion for a couple minutes, add the turkey until it's browned.  Add the spices and green beans.  Add a little water if you need to and cook it until the beans are cooked.  Stir in the roasted potato and cook until it's heated through.
+* Preheat oven to 400.  Roast large chunks of sweet potato for an hour.
+* Cook the onion for a couple minutes, add the turkey until it's browned.  Add the spices and green beans.  Add a little water if you need to and cook it until the beans are cooked.  Stir in the roasted potato and cook until it's heated through.

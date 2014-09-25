@@ -1,5 +1,3 @@
-# Zucchini Lasagna
-
 * 8 servings
 
 random combo of recipes that turned out good
@@ -18,14 +16,14 @@ random combo of recipes that turned out good
 
 ##Method
 
-# Preheat the oven to 375
-# Cook the pasta and drain it.  Butter a 9 x 12 pan and stir the cooked pasta into the rest of the butter.  Sprinkle some parmesan on.
-# Layer half the ricotta
-# Layer the chicken and crushed, dried mushrooms
-# Layer half the pasta sauce
-# Layer half the zucchini
-# Layer the rest of the ricotta
-# Layer the rest of the zucchini
-# Layer the rest of the pasta sauce
-# Sprinkle the top with the mozzarella and parmesan
-# Bake for 45 minutes or so, until bubbly.  Let it sit for a bit before trying to serve.
+* Preheat the oven to 375
+* Cook the pasta and drain it.  Butter a 9 x 12 pan and stir the cooked pasta into the rest of the butter.  Sprinkle some parmesan on.
+* Layer half the ricotta
+* Layer the chicken and crushed, dried mushrooms
+* Layer half the pasta sauce
+* Layer half the zucchini
+* Layer the rest of the ricotta
+* Layer the rest of the zucchini
+* Layer the rest of the pasta sauce
+* Sprinkle the top with the mozzarella and parmesan
+* Bake for 45 minutes or so, until bubbly.  Let it sit for a bit before trying to serve.

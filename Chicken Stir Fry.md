@@ -1,5 +1,3 @@
-# Chicken Stir Fry
-
 * 2 servings
 
 super easy - great for a weeknight
@@ -16,9 +14,9 @@ super easy - great for a weeknight
 
 ##Method
 
-# prepare the rice
-# heat oil in a skillet over medium heat
-# mix the ketchup, soy sauce, and black pepper together and toss in the chicken to coat
-# cook the saucy chicken over medium heat for about 5 minutes
-# add the sliced pepper and peas and cook another 5 minutes
-# serve warm over the rice with a touch of extra soy sauce if you need it
+* prepare the rice
+* heat oil in a skillet over medium heat
+* mix the ketchup, soy sauce, and black pepper together and toss in the chicken to coat
+* cook the saucy chicken over medium heat for about 5 minutes
+* add the sliced pepper and peas and cook another 5 minutes
+* serve warm over the rice with a touch of extra soy sauce if you need it

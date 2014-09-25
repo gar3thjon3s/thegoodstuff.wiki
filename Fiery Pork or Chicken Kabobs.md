@@ -1,5 +1,3 @@
-# Fiery Pork or Chicken Kabobs
-
 * 200 calories per serving
 * 4 servings
 
@@ -19,7 +17,7 @@ so freakin good
 
 ##Method
 
-# Combine the ingredients for the marinade
-# Marinate pork chunks for a couple hours and soak wooden skewers
-# Assemble kabobs
-# Broil at 450 for 16 minutes, turning every 4 minutes
+* Combine the ingredients for the marinade
+* Marinate pork chunks for a couple hours and soak wooden skewers
+* Assemble kabobs
+* Broil at 450 for 16 minutes, turning every 4 minutes

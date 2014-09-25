@@ -1,5 +1,3 @@
-# Creamed Corn
-
 * 10 servings
 
 Liz made this for Thanksgiving and it was a hit
@@ -18,4 +16,4 @@ Liz made this for Thanksgiving and it was a hit
 
 ##Method
 
-# In a skillet over medium heat, combine the corn, cream, salt, sugar, pepper and butter. Whisk together the milk and flour, and stir into the corn mixture. Cook stirring over medium heat until the mixture is thickened, and corn is cooked through. Remove from heat, and stir in the Parmesan cheese until melted. Serve hot.
+* In a skillet over medium heat, combine the corn, cream, salt, sugar, pepper and butter. Whisk together the milk and flour, and stir into the corn mixture. Cook stirring over medium heat until the mixture is thickened, and corn is cooked through. Remove from heat, and stir in the Parmesan cheese until melted. Serve hot.

@@ -1,5 +1,3 @@
-# Italian Seasoning
-
 
 Home made alternative to buying it at the shops.
 
@@ -17,5 +15,5 @@ Home made alternative to buying it at the shops.
 
 ##Method
 
-# Either mix all ingredients in a spice grinder, or put in a small bowl and crush with the back of a spoon.
-# store in an airtight jar for up to 6 months.
+* Either mix all ingredients in a spice grinder, or put in a small bowl and crush with the back of a spoon.
+* store in an airtight jar for up to 6 months.

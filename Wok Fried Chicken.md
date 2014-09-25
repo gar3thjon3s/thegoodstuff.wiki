@@ -1,5 +1,3 @@
-# Wok Fried Chicken
-
 * 2 servings
 
 Nice recipe we had at christmas in Cumbria.
@@ -19,6 +17,6 @@ Nice recipe we had at christmas in Cumbria.
 
 ##Method
 
-# Heat the oil
-# Add the chicken, cook till golden brown (3 mins)
-# Add remaining ingredients (except creme fraiche and coriander)
+* Heat the oil
+* Add the chicken, cook till golden brown (3 mins)
+* Add remaining ingredients (except creme fraiche and coriander)

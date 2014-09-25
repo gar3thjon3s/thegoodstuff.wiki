@@ -1,5 +1,3 @@
-# Lasagna - Beef, Pork & Ricotta
-
 * 675 calories per serving
 * 10 servings
 
@@ -31,22 +29,22 @@ Our interpretation of Paula Deen's recipe
 
 ##Method
 
-# Preheat oven to 350 degrees F.
-# In a large saucepan, combine meats, onion, pepper, carrot, celery, mushrooms and garlic. Cook over medium heat until meat is browned and crumbled; drain.
-# Return meat to pan and add oregano, basil, salt and pepper. Add tomatoes, tomato sauce and paste. Bring to a boil, reduce heat and simmer 30 to 45 minutes.
-# In a small bowl, combine ricotta cheese, Parmesan, parsley, and eggs.
-# Assemble lasagna in 13 by 9 by 2-inch baking pan. 
-   # 1/4 meat sauce
-   # layer of noodles
-   # 1/3 ricotta
-   # 1/4 meat sauce
-   # 1/3 mozzarella
-   # layer of noodles
-   # 1/3 ricotta
-   # 1/4 meat sauce
-   # 1/3 mozzarella
-   # layer of noodles
-   # 1/3 ricotta
-   # 1/4 meat sauce
-   # SAVE the last 13 of mozzarella for later
-# Cover and bake 35-45 minutes. Top with remaining mozzarella cheese and bake 15 minutes uncovered or until hot and bubbly. Let rest 10 minutes before serving.
+* Preheat oven to 350 degrees F.
+* In a large saucepan, combine meats, onion, pepper, carrot, celery, mushrooms and garlic. Cook over medium heat until meat is browned and crumbled; drain.
+* Return meat to pan and add oregano, basil, salt and pepper. Add tomatoes, tomato sauce and paste. Bring to a boil, reduce heat and simmer 30 to 45 minutes.
+* In a small bowl, combine ricotta cheese, Parmesan, parsley, and eggs.
+* Assemble lasagna in 13 by 9 by 2-inch baking pan. 
+   * 1/4 meat sauce
+   * layer of noodles
+   * 1/3 ricotta
+   * 1/4 meat sauce
+   * 1/3 mozzarella
+   * layer of noodles
+   * 1/3 ricotta
+   * 1/4 meat sauce
+   * 1/3 mozzarella
+   * layer of noodles
+   * 1/3 ricotta
+   * 1/4 meat sauce
+   * SAVE the last 13 of mozzarella for later
+* Cover and bake 35-45 minutes. Top with remaining mozzarella cheese and bake 15 minutes uncovered or until hot and bubbly. Let rest 10 minutes before serving.

@@ -1,5 +1,3 @@
-# Chicken broth
-
 * 10 servings
 
 Mmmm
@@ -18,7 +16,7 @@ Mmmm
 
 ##Method
 
-# boil everything for about 2 hours
-# cool and strain out the chunks
-# put in fridge overnight
-# skim off the fat and pack for freezing
+* boil everything for about 2 hours
+* cool and strain out the chunks
+* put in fridge overnight
+* skim off the fat and pack for freezing

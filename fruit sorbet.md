@@ -1,5 +1,3 @@
-# fruit sorbet
-
 * 6 servings
 
 raw. dairy-free. delicious.
@@ -12,6 +10,6 @@ raw. dairy-free. delicious.
 
 ##Method
 
-# cut the fruit into small chunks.  cut up 2 of the bananas.  freeze for several hours.
-# blend all fruit (fresh and frozen) and add coconut milk if you want
-# freeze again until desired firmness
+* cut the fruit into small chunks.  cut up 2 of the bananas.  freeze for several hours.
+* blend all fruit (fresh and frozen) and add coconut milk if you want
+* freeze again until desired firmness

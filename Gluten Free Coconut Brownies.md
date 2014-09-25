@@ -1,5 +1,3 @@
-# Gluten Free Coconut Brownies
-
 * 18 servings
 
 These are really good!
@@ -18,5 +16,5 @@ These are really good!
 
 ##Method
 
-# Pre-heat oven to 325 degrees. Grease a 9 x 9 pan.
-# In a large bowl measure out all ingredients and mix until combined. Pour into prepared pan and bake 25-30 minutes until the middle has puffed up completely.
+* Pre-heat oven to 325 degrees. Grease a 9 x 9 pan.
+* In a large bowl measure out all ingredients and mix until combined. Pour into prepared pan and bake 25-30 minutes until the middle has puffed up completely.

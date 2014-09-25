@@ -1,5 +1,3 @@
-# Roasted Corn on the Cob
-
 * 1 servings
 
 Freakin easy and GOOD
@@ -10,5 +8,5 @@ Freakin easy and GOOD
 
 ##Method
 
-# bake in oven at 350 for 30-35 minutes
-# peel back the husk and use it as your handle
+* bake in oven at 350 for 30-35 minutes
+* peel back the husk and use it as your handle

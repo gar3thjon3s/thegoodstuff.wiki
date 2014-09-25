@@ -1,5 +1,3 @@
-# Rhubarb Pudding Cake
-
 * 250 calories per serving
 * 9 servings
 
@@ -26,8 +24,8 @@ TOPPING:
 
 ##Method
 
-# Preheat oven to 350 degrees
-# Place rhubarb and fruit in a greased 8-in. square baking pan. There should be enough to cover the bottom of the pan in a single layer.
-# In a small bowl, mix flour, sugar, milk, butter, baking powder, salt and vanilla (mixture will be stiff). Spread over rhubarb. 
-# For topping, combine sugar and cornstarch. Sprinkle over dough. Pour water over all; do not stir. Sprinkle cinnamon on top. 
-# Bake at 350 degrees F for 55-65 minutes or until pudding tests done.  It will still be bubbling, but a knife should come out clean.
+* Preheat oven to 350 degrees
+* Place rhubarb and fruit in a greased 8-in. square baking pan. There should be enough to cover the bottom of the pan in a single layer.
+* In a small bowl, mix flour, sugar, milk, butter, baking powder, salt and vanilla (mixture will be stiff). Spread over rhubarb. 
+* For topping, combine sugar and cornstarch. Sprinkle over dough. Pour water over all; do not stir. Sprinkle cinnamon on top. 
+* Bake at 350 degrees F for 55-65 minutes or until pudding tests done.  It will still be bubbling, but a knife should come out clean.

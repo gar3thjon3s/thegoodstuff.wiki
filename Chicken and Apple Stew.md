@@ -1,5 +1,3 @@
-# Chicken and Apple Stew
-
 * 4 servings
 
 unique, holiday-ish, forgiving, delish

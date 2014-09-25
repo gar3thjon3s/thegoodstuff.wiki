@@ -1,5 +1,3 @@
-# Roast Beef Salad
-
 * 2 servings
 
 delightful combination

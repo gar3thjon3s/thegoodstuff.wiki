@@ -1,5 +1,3 @@
-# Pizza Sauce
-
 * 6 servings
 
 Can add onion, pepper, carrot, mushrooms, etc to make it chunkier
@@ -19,5 +17,5 @@ Can add onion, pepper, carrot, mushrooms, etc to make it chunkier
 
 ##Method
 
-# Mix ingredients and heat through
-# Use it as a dipping sauce, pizza sauce or in a casserole or calzone
+* Mix ingredients and heat through
+* Use it as a dipping sauce, pizza sauce or in a casserole or calzone

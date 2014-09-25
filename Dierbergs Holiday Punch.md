@@ -1,5 +1,3 @@
-# Dierbergs Holiday Punch
-
 * 60 servings
 
 "Vary the colour and flavour with the holiday"
@@ -16,7 +14,7 @@
 
 ##Method
 
-# In 10-quart punch bowl, dissolve sugar and drink mix in cold water
-# Stir in pineapple juice
-# Slowly add gingerale. May be spked with rum or vodka if desired
-# Just before serving, add ice
+* In 10-quart punch bowl, dissolve sugar and drink mix in cold water
+* Stir in pineapple juice
+* Slowly add gingerale. May be spked with rum or vodka if desired
+* Just before serving, add ice

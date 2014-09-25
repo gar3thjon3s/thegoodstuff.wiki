@@ -1,5 +1,3 @@
-# Lentil and Chorizo Stew
-
 * 6 servings
 
 nice one-dish meal - serve with a salad
@@ -24,7 +22,7 @@ nice with sour cream
 
 ##Method
 
-# In a large, deep skillet with a lid, brown the meat for 4 or 5 minutes, add the garlic and the rest of the veggies and cook for 4 or 5 minutes 
-# Pour off any excess grease from the sausage, then add the lentils and water/broth. Season with turmeric, curry powder, and cumin. 
-# Bring to a boil over high heat, then reduce heat to medium-low, cover, and simmer until the lentils are tender, about 40 or 50 minutes. 
-# Season to taste with salt and pepper before serving.
+* In a large, deep skillet with a lid, brown the meat for 4 or 5 minutes, add the garlic and the rest of the veggies and cook for 4 or 5 minutes 
+* Pour off any excess grease from the sausage, then add the lentils and water/broth. Season with turmeric, curry powder, and cumin. 
+* Bring to a boil over high heat, then reduce heat to medium-low, cover, and simmer until the lentils are tender, about 40 or 50 minutes. 
+* Season to taste with salt and pepper before serving.

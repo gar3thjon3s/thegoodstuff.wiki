@@ -1,5 +1,3 @@
-# Tex-Mex Tomato Soup
-
 * 138 calories per serving
 * 6 servings
 
@@ -24,11 +22,11 @@ Low calorie and super great flavor
 
 ##Method
 
-# Steam carrots, celery and bell pepper in microwave 5 minutes or until just tender
-# Heat oil in pot over medium heat
-# Add onion and saute 5 minutes or until translucent
-# Add steamed vegetables and season with salt.  Saute an additional 5 minutes or until slightly caramelized
-# Add tomatoes, water, beans, cilantro, and hot sauce
-# Stir to blend, bring to a simmer, reduce heat to low, and cook 25 to 30 minutes
-# Add lime juice and top with chips and a dollop of sour cream right before serving
+* Steam carrots, celery and bell pepper in microwave 5 minutes or until just tender
+* Heat oil in pot over medium heat
+* Add onion and saute 5 minutes or until translucent
+* Add steamed vegetables and season with salt.  Saute an additional 5 minutes or until slightly caramelized
+* Add tomatoes, water, beans, cilantro, and hot sauce
+* Stir to blend, bring to a simmer, reduce heat to low, and cook 25 to 30 minutes
+* Add lime juice and top with chips and a dollop of sour cream right before serving
 

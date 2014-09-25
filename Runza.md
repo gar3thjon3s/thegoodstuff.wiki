@@ -1,5 +1,3 @@
-# Runza
-
 * 6 servings
 
 Similar to a meat pie.  Tasty treat I learned about in Nebraska.
@@ -19,11 +17,11 @@ Similar to a meat pie.  Tasty treat I learned about in Nebraska.
 
 ##Method
 
-# Prepare filling.  Brown beef, onions and garlic in skillet.  Add cabbage mix, salt and pepper; cook until cabbage is wilted.
-# Preheat oven to 350 degrees 
-# Roll dough into six 6-inch squares
-# Top each square with 1/3 C of meat filling.  
-# Fold into triangles or rectangles.  Pinch edges tightly to seal and place on baking stone or greased baking sheet.
-# On stoneware, bake 30-40 minutes (20-30 minutes on baking sheet) or until golden brown
-# Melt butter over the top once removing them from the oven (optional)
-# Serve with mustard or brown sauce
+* Prepare filling.  Brown beef, onions and garlic in skillet.  Add cabbage mix, salt and pepper; cook until cabbage is wilted.
+* Preheat oven to 350 degrees 
+* Roll dough into six 6-inch squares
+* Top each square with 1/3 C of meat filling.  
+* Fold into triangles or rectangles.  Pinch edges tightly to seal and place on baking stone or greased baking sheet.
+* On stoneware, bake 30-40 minutes (20-30 minutes on baking sheet) or until golden brown
+* Melt butter over the top once removing them from the oven (optional)
+* Serve with mustard or brown sauce

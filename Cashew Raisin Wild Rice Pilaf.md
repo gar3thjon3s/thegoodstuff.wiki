@@ -1,5 +1,3 @@
-# Cashew Raisin Wild Rice Pilaf
-
 * 275 calories per serving
 * 12 servings
 
@@ -21,7 +19,7 @@ makes a TON
 
 ##Method
 
-# In a small saucepan bring 3 cups salted water to a boil. Add wild rice, reduce heat, cover and simmer for 45 minutes. Drain and set aside.
-# In a large saucepan over medium-high heat, saute the long grain rice, onion, carrot and raisins for 3 to 5 minutes or until onion is tender in the olive oil. 
-# Pour in the broth and bring to a boil. Reduce heat to low, cover pan and simmer for 20 to 25 minutes.
-# When the rice/raisin mixture is finished simmering (rice is cooked), stir in cooked wild rice, peas and cashews and heat through.
+* In a small saucepan bring 3 cups salted water to a boil. Add wild rice, reduce heat, cover and simmer for 45 minutes. Drain and set aside.
+* In a large saucepan over medium-high heat, saute the long grain rice, onion, carrot and raisins for 3 to 5 minutes or until onion is tender in the olive oil. 
+* Pour in the broth and bring to a boil. Reduce heat to low, cover pan and simmer for 20 to 25 minutes.
+* When the rice/raisin mixture is finished simmering (rice is cooked), stir in cooked wild rice, peas and cashews and heat through.

@@ -1,5 +1,3 @@
-# Sausage soup
-
 * 5 servings
 
 Hearty winter soup
@@ -20,6 +18,6 @@ Hearty winter soup
 
 ##Method
 
-# in a soup pot cook the meat and first 3 veg until meat is cooked and veg is soft
-# add the remaining ingredients and bring to boil
-# cover for 10 min until pasta is cooked
+* in a soup pot cook the meat and first 3 veg until meat is cooked and veg is soft
+* add the remaining ingredients and bring to boil
+* cover for 10 min until pasta is cooked

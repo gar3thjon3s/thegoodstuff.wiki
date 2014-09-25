@@ -1,5 +1,3 @@
-# Vinaigrette Salad Dressing
-
 * 4 servings
 
 Excellent on a salad with grilled chicken, seasonal fruit (strawberries or oranges), toasted nuts (walnuts or pecans).
@@ -16,5 +14,5 @@ Excellent on a salad with grilled chicken, seasonal fruit (strawberries or orang
 
 ##Method
 
-# combine all ingredients in a blender
-# enjoy
+* combine all ingredients in a blender
+* enjoy

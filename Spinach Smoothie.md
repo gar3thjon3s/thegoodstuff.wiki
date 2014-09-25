@@ -1,5 +1,3 @@
-# Spinach Smoothie
-
 * 1 servings
 
 shockingly good
@@ -14,6 +12,6 @@ shockingly good
 
 ##Method
 
-# put it all in the blender and whip it up
-# give it some fun name to make the color more appealing
-# enjoy
+* put it all in the blender and whip it up
+* give it some fun name to make the color more appealing
+* enjoy

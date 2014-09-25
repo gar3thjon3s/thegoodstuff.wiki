@@ -1,5 +1,3 @@
-# Margarita Pie
-
 * 8 servings
 
 Refreshing summer dessert for an adult gathering
@@ -15,6 +13,6 @@ Refreshing summer dessert for an adult gathering
 
 ##Method
 
-# Combine condensed milk, tequila, and triple sec.
-# Add lime juice.  Fold in whipped cream. (Can add few drops of green food coloring to make it more appetizing)
-# Pour into pie shell and freeze 4 to 5 hours.
+* Combine condensed milk, tequila, and triple sec.
+* Add lime juice.  Fold in whipped cream. (Can add few drops of green food coloring to make it more appetizing)
+* Pour into pie shell and freeze 4 to 5 hours.
