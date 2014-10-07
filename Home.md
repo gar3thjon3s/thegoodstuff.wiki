@@ -218,6 +218,7 @@
 * [Potatoes au gratin](Potatoes au gratin)
 * [Potato salad](Potato salad)
 * [Pot Roast](Pot Roast)
+* [Pound Cake](Pound Cake)
 * [Pulled pork sammies](Pulled pork sammies)
 * [Pumpkin Cookie - Libby's Great American](Pumpkin Cookie  Libbys Great American)
 * [Pumpkin Pie - Eagle Brand](Pumpkin Pie  Eagle Brand)
