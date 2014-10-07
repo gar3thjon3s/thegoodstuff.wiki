@@ -113,6 +113,7 @@
 ## G
 
 * [Ginger Biscuits](Ginger Biscuits)
+* [Ginger Cake](Ginger Cake)
 * [Ginger-Peanut Pork Tenderloin](GingerPeanut Pork Tenderloin)
 * [Gingery Carrot Salad](Gingery Carrot Salad)
 * [Gluten Free Coconut Brownies](Gluten Free Coconut Brownies)
