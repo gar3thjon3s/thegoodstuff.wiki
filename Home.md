@@ -255,6 +255,7 @@
 * [Sausage soup](Sausage soup)
 * [Shampoo and Conditioner](Shampoo and Conditioner)
 * [Shepherd's Pie (Vegan)](Shepherds Pie Vegan)
+* [Slow Cooker Vegetarian Chili](Slow Cooker Vegetarian Chili)
 * [Spaghetti and Meatballs](Spaghetti and Meatballs)
 * [Spaghetti Squash Boats](Spaghetti Squash Boats)
 * [Spanish Rice](Spanish Rice)
