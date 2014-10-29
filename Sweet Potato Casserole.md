@@ -1,4 +1,4 @@
-* 10 servings
+* 6 servings
 
 Side for Thanksgiving (not a real holiday).
 
