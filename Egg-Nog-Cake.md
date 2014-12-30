@@ -15,7 +15,7 @@ Glazed Icing
 * 1/2 cup (4 oz) powdered sugar
 * 1 1/2 tablespoons spiced rum
 
-Heat the oven to 160°C. Line an 8x5 loaf pan with parchment so that the extra hangs over the sides. Coat the parchment and exposed sides of the pan with nonstick cooking spray. (Or just butter a glass loaf pan)
+Heat the oven to 150 or 160°C. Line an 8x5 loaf pan with parchment so that the extra hangs over the sides. Coat the parchment and exposed sides of the pan with nonstick cooking spray. (Or just butter a glass loaf pan)
 
 In a standing mixer with a whisk attachment or with a hand mixer, whisk the double cream and rum at high speed until it doubles in volume, 6-8 minutes. Keep it in the refrigerator until ready to use.
 
