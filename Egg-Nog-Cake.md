@@ -1,18 +1,19 @@
 Makes 1 loaf (about 12 servings)
-1/4 cup double cream
-1/4 cup spiced rum
-1 1/2 cups (7 oz) all-purpose flour
-1 1/2 teaspoons baking powder
-1/2 teaspoon salt
-1/4 teaspoon nutmeg
-1/2 cup (4 oz/1 stick) butter, softened to room temperature
-1 cup (7 oz) white granulated sugar
-3 large eggs
-1 teaspoon vanilla extract
+
+* 1/4 cup double cream
+* 1/4 cup spiced rum
+* 1 1/2 cups (7 oz) all-purpose flour
+* 1 1/2 teaspoons baking powder
+* 1/2 teaspoon salt
+* 1/4 teaspoon nutmeg
+* 1/2 cup (4 oz/1 stick) butter, softened to room temperature
+* 1 cup (7 oz) white granulated sugar
+* 3 large eggs
+* 1 teaspoon vanilla extract
 
 Glazed Icing
-1/2 cup (4 oz) powdered sugar
-1 1/2 tablespoons spiced rum
+* 1/2 cup (4 oz) powdered sugar
+* 1 1/2 tablespoons spiced rum
 
 Heat the oven to 160°C. Line an 8x5 loaf pan with parchment so that the extra hangs over the sides. Coat the parchment and exposed sides of the pan with nonstick cooking spray. (Or just butter a glass loaf pan)
 
