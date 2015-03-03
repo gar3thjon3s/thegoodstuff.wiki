@@ -95,10 +95,8 @@
 
 * [Fiery Pork or Chicken Kabobs](Fiery Pork or Chicken Kabobs)
 * [Four Layer Dessert](Four Layer Dessert)
-* [French Onion Skillet Chops](French Onion Skillet Chops)
 * [French Onion Soup](French Onion Soup)
 * [Fresh Peach & Blueberry Cobbler](Fresh Peach  Blueberry Cobbler)
-* [Fresh Spinach and Ham Bake](Fresh Spinach and Ham Bake)
 * [Fresh spinach n ham bake](Fresh spinach n ham bake)
 * [fruit sorbet](fruit sorbet)
 
