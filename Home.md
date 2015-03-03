@@ -46,6 +46,7 @@
 * [Cheesy Ham Cups](Cheesy Ham Cups)
 * [Cheesy Onion Rice Bake](Cheesy Onion Rice Bake)
 * [Chicken and Apple Stew](Chicken and Apple Stew)
+* [Chicken and Mushroom Casserole](Chicken and Mushroom Casserole)
 * [Chicken broth](Chicken broth)
 * [Chicken Enchiladas](Chicken Enchiladas)
 * [Chicken Fingers](Chicken Fingers)
