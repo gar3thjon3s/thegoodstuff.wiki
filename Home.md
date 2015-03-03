@@ -42,7 +42,6 @@
 * [Cajun Jambalaya](Cajun Jambalaya)
 * [Caramel Haystacks](Caramel Haystacks)
 * [Caramel Popcorn](Caramel Popcorn)
-* [Cashew Raisin Wild Rice Pilaf](Cashew Raisin Wild Rice Pilaf)
 * [Cheese Sauce](Cheese Sauce)
 * [Cheesy Ham Cups](Cheesy Ham Cups)
 * [Cheesy Onion Rice Bake](Cheesy Onion Rice Bake)
