@@ -164,6 +164,7 @@
 * [Mexican Chicken Kiev](Mexican Chicken Kiev)
 * [Moroccan Vegetable Couscous](Moroccan Vegetable Couscous)
 * [Mushroom Casserole](Mushroom Casserole)
+* [Mushroom Meatloaf](Mushroom Meatloaf)
 
 ## N
 
