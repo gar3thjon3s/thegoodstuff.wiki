@@ -11,6 +11,6 @@
 * 1/2 cup shredded cheese, optional
 * ketchup and brown sugar glaze
 
-# Sautee the veggies until they are soft
-# Combine everything but the glaze. Form into meatloaf shape in the middle of a larger glass pan. Put the glaze on the top.
-# Bake for an hour or so at 350F or 175C
+1. Sautee the veggies until they are soft
+1. Combine everything but the glaze. Form into meatloaf shape in the middle of a larger glass pan. Put the glaze on the top.
+1. Bake for an hour or so at 350F or 175C
