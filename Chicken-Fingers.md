@@ -1,6 +1,3 @@
-* 6 servings
-
-Serve with honey mustard sauce
 
 ## Ingredients
 
