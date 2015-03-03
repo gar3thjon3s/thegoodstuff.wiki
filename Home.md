@@ -221,7 +221,6 @@
 
 ## R
 
-* [Ramps (Wild Leeks)](Ramps Wild Leeks)
 * [Raspberry Oatmeal Bars](Raspberry Oatmeal Bars)
 * [Red beans and rice](Red beans and rice)
 * [Refried beans](Refried beans)
