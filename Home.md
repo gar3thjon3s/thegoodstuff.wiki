@@ -134,7 +134,6 @@
 * [Iced Roll-out Cookies](Iced Rollout Cookies)
 * [Individual Cherry Cheesecakes](Individual Cherry Cheesecakes)
 * [Italian Jambalaya](Italian Jambalaya)
-* [Italian Pork Sandwiches](Italian Pork Sandwiches)
 * [Italian Seasoning](Italian Seasoning)
 * [Italian Wedding Soup](Italian Wedding Soup)
 
