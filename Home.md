@@ -23,7 +23,6 @@
 * [Banana Cream Pie](Banana Cream Pie)
 * [Banana Muffins](Banana Muffins)
 * [Basil Pesto](Basil Pesto)
-* [BBQ Chicken Wraps](BBQ Chicken Wraps)
 * [Bean and Corn Chili](Bean and Corn Chili)
 * [Beef and Mixed Bean Soup](Beef and Mixed Bean Soup)
 * [Beef Stew](Beef Stew)
