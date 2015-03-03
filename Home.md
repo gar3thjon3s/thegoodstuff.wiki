@@ -151,8 +151,6 @@
 * [Layered Enchiladas](Layered Enchiladas)
 * [Lemon Curd](Lemon Curd)
 * [Lemon Greek Chicken](Lemon Greek Chicken)
-* [Lentil and Bulgur Pilaf with Green and Yellow Squash](Lentil and Bulgur Pilaf with Green and Yellow Squash)
-* [Lentil and Chorizo Stew](Lentil and Chorizo Stew)
 * [Lime Chicken Stir Fry](Lime Chicken Stir Fry)
 
 ## M
