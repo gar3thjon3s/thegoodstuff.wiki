@@ -33,7 +33,6 @@
 * [Black Beans](Black Beans)
 * [Black Bean Salad](Black Bean Salad)
 * [Blueberry Muffins](Blueberry Muffins)
-* [Blueberry Oat Bran Muffins](Blueberry Oat Bran Muffins)
 * [Bok Choy Soup](Bok Choy Soup)
 * [Breakfast Potatoes](Breakfast Potatoes)
 * [Broiled BBQ Chicken](Broiled BBQ Chicken)
