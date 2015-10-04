@@ -5,27 +5,27 @@ Our interpretation of Paula Deen's recipe
 
 ## Ingredients
 
-1 pounds ground lean beef
-1 pound ground pork
-1 pound fresh mushrooms, diced
-1 onion, diced
-1 green pepper, diced
-1/2 cup grated or diced carrots
-1/3 cup celery, diced
-2 cloves garlic, minced
-2 teaspoons ground oregano
-1 teaspoon ground basil
-1/4 teaspoon salt
-1/4 teaspoon pepper
-14.5-oz can diced tomatoes with basil, garlic, and oregano
-30 oz canned tomato sauce
-12 oz canned tomato paste
-15 oz container ricotta cheese
-5 oz grated Parmigianno-Reggiano
-2 teaspoons dried parsley leaves
-2 large eggs, lightly beaten
-9-12 oven-ready lasagna noodles
-16 oz shredded mozzarella
+* 1 pounds ground lean beef
+* 1 pound ground pork
+* 1 pound fresh mushrooms, diced
+* 1 onion, diced
+* 1 green pepper, diced
+* 1/2 cup grated or diced carrots
+* 1/3 cup celery, diced
+* 2 cloves garlic, minced
+* 2 teaspoons ground oregano
+* 1 teaspoon ground basil
+* 1/4 teaspoon salt
+* 1/4 teaspoon pepper
+* 14.5-oz can diced tomatoes with basil, garlic, and oregano
+* 30 oz canned tomato sauce
+* 12 oz canned tomato paste
+* 15 oz container ricotta cheese
+* 5 oz grated Parmigianno-Reggiano
+* 2 teaspoons dried parsley leaves
+* 2 large eggs, lightly beaten
+* 9-12 oven-ready lasagna noodles
+* 16 oz shredded mozzarella
 
 ##Method
 
