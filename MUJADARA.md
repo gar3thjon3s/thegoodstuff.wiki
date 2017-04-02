@@ -27,3 +27,7 @@
 1. Chop cilantro or parsley finely.
 1. When rice is cooked through, pour contents of pot into big serving platter. Mix rice and lentils gently. Top with chopped herbs and caramelized onions. Taste and adjust flavours - dish may need more salt, as for your liking.
 1. Serve with more herbs on the side, individual lemon wedges and, if you're eating dairy, labaneh. It will be a magical dish!
+
+## Nutrition
+
+Makes 6 (2 cup) servings servings of 360 Cals 17g protein
